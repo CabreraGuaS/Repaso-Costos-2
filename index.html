@@ -667,6 +667,81 @@
     </div>
     
     <script>
+        // ==================== PREGUNTAS PRACTICAS ====================
+        const PREGUNTAS_PRACTICAS = {
+            1: {
+                1: [
+                    {context:"EMPRESA 'TEXTIL ARGENTINA' - Presupuesta 50,000 u. Inv. inicial: 3,000 u. Inv. final: 8,000 u.",text:"¿Cuántas unidades debe PRODUCIR?",options:["a) 50,000 u","b) 55,000 u","c) 45,000 u","d) 58,000 u"],correct:1,explanation:"Unidades a Producir = 50,000 + 8,000 - 3,000 = 55,000 unidades.",calculation:"Ventas: 50,000\n+ Inv. final: 8,000\n- Inv. inicial: 3,000\n= 55,000 u"},
+                    {context:"EMPRESA 'PANIFICADORA DEL SUR'",text:"¿Cuál es el 'HILO CONDUCTOR' del presupuesto integral?",options:["a) Costos fijos","b) PRESUPUESTO DE VENTAS (unidades)","c) Presupuesto de caja","d) Inversión"],correct:1,explanation:"El PRESUPUESTO DE VENTAS en UNIDADES es fundamental.",calculation:"Unidades → Producción\n→ Materiales, MOD, CIF"},
+                    {context:"EMPRESA 'MUEBLES CÓRDOBA'",text:"¿Cuál es la diferencia entre presupuestos operativos y financieros?",options:["a) Operativos=ingresos","b) Operativos=devengado, Financieros=percibido","c) No hay diferencia","d) Operativos=mensuales"],correct:1,explanation:"OPERATIVOS: Devengado (resultado). FINANCIEROS: Percibido (flujo efectivo).",calculation:"Operativos → ER\nFinancieros → Caja"},
+                    {context:"EMPRESA 'CONFECCIONES LUXE' - Costo real $220K, Presupuestado $200K",text:"¿Cuál es la VARIACIÓN?",options:["a) $20,000 Favorable","b) $20,000 Desfavorable","c) Neutral","d) $10,000"],correct:1,explanation:"Variación = $220K - $200K = $20K DESFAVORABLE.",calculation:"Costo real > Costo presup\n= DESFAVORABLE"},
+                    {context:"FÁBRICA 'ACEROS'",text:"¿Cuándo una variación es DESFAVORABLE?",options:["a) Costo muy alto","b) AUMENTA costos O REDUCE ingresos","c) Presupuesto pequeño","d) Siempre"],correct:1,explanation:"DESFAVORABLE: Reduce utilidad.",calculation:"D = Utilidad baja\nF = Utilidad sube"}
+                ],
+                2: [
+                    {context:"EMPRESA 'BEBIDAS PREMIUM' - Presupuesta 60,000 litros, CMg $2.50. Vende 50,000 litros.",text:"¿IMPACTO por volumen menor?",options:["a) $15,000 D","b) $25,000 D","c) $25,000 F","d) $50,000 D"],correct:1,explanation:"10,000 litros × $2.50 = $25,000 DESFAVORABLE.",calculation:"Dif: 60K - 50K = 10K\n× $2.50 = $25,000 D"},
+                    {context:"DISTRIBUIDORA 'LOGÍSTICA' - Compra $500K. Paga 50% contado, 50% en 30 días.",text:"¿FLUJO DE EFECTIVO en presupuestación?",options:["a) $500,000","b) $250,000","c) $750,000","d) $0"],correct:1,explanation:"Solo el 50% se paga este mes.",calculation:"Presup: $500K\nCaja (50%): $250K"},
+                    {context:"EMPRESA 'CONFECCIONES' - CF $400K, CMg $30/u, Presupuesto 20,000 u",text:"¿PUNTO DE EQUILIBRIO?",options:["a) 10,000 u","b) 13,333 u","c) 16,667 u","d) 20,000 u"],correct:1,explanation:"PE = $400,000 ÷ $30 = 13,333 unidades.",calculation:"PE = $400K ÷ $30\n = 13,333 u"},
+                    {context:"FÁBRICA 'ACEROS' - Variación de cantidad en MOD",text:"¿RESPONSABLE?",options:["a) Gerente Compras","b) JEFE DE PLANTA","c) Gerente Ventas","d) Controller"],correct:1,explanation:"JEFE DE PLANTA controla productividad y capacitación.",calculation:"Cantidad → Jefe Planta\nPrecio → Gerente Compras"},
+                    {context:"PANADERÍA - Consumo 20,000 kg. Inv. inicial 1,500 kg. Inv. final 2,500 kg.",text:"¿COMPRA DE HARINA?",options:["a) 18,000 kg","b) 19,000 kg","c) 21,000 kg","d) 23,000 kg"],correct:2,explanation:"20,000 + 2,500 - 1,500 = 21,000 kg.",calculation:"Compra = 20K + 2.5K - 1.5K\n = 21,000 kg"}
+                ],
+                3: [
+                    {context:"TEXTIL - Venta real $1.2M vs Presup $1M. Costo variable real 65% vs Presup 60%. CF real $200K vs $180K",text:"¿VARIACIÓN DE UTILIDAD OPERATIVA?",options:["a) +$20,000 F","b) -$20,000 D","c) $0","d) +$50,000 F"],correct:1,explanation:"Utilidad Presupuestada = $1M - $600K - $180K = $220K. Real = $1.2M - $780K - $200K = $220K. Variación $0.",calculation:"Presup: $220K\nReal: $220K\nVar: $0"},
+                    {context:"FÁBRICA 'AUTO-PARTES' - Modifica presupuesto a mitad de año por inflación (30% -> 60%)",text:"¿Qué TIPO de presupuesto aplica?",options:["a) Estático","b) PRESUPUESTO FLEXIBLE / REVISADO","c) Base Cero","d) Kaizen"],correct:1,explanation:"Se requiere ajustar la base por cambios en variables macroeconómicas.",calculation:"Ajuste por inflación\n= Presupuesto Flexible"},
+                    {context:"EMPRESA 'ELECTRO' - Presupuesto Base Cero (PBC)",text:"¿CARACTERÍSTICA PRINCIPAL?",options:["a) Suma % año anterior","b) JUSTIFICA CADA GASTO desde cero","c) Solo para ventas","d) No usa costos fijos"],correct:1,explanation:"PBC exige justificar todo requerimiento de recursos desde una base cero.",calculation:"Sin arrastre histórico\nJustificación total"},
+                    {context:"LÁCTEOS - Producción real 45,000 u. Presupuestado 50,000 u. Costo fijo total $500K.",text:"¿VARIACIÓN DE VOLUMEN de CF?",options:["a) $0","b) $50,000 D","c) $50,000 F","d) $25,000 D"],correct:1,explanation:"Subutilización de capacidad instalada genera variación desfavorable por menor absorción.",calculation:"Subabsorción\n= (50K - 45K) * Tasa CF"},
+                    {context:"CONSULTORA - Presupuesto de Tesorería proyecta déficit en Mes 3",text:"¿MEDIDA PREVENTIVA recomendada?",options:["a) Reducir ventas","b) Negociar línea de crédito o adelantar cobros","c) Aumentar CF","d) No hacer nada"],correct:1,explanation:"El presupuesto financiero anticipa brechas de liquidez para gestionarlas anticipadamente.",calculation:"Déficit proyectado\n→ Financiamiento previo"}
+                ]
+            },
+            2: {
+                1: [
+                    {context:"FÁBRICA 'PLÁSTICOS' - Estándar: 2 kg/u a $10/kg. Real: 2.2 kg/u a $10/kg para 1,000 u.",text:"¿VARIACIÓN EFICIENCIA/CANTIDAD?",options:["a) $2,000 F","b) $2,000 D","c) $0","d) $1,000 D"],correct:1,explanation:"(2.2 - 2.0) kg × 1,000 u × $10/kg = $2,000 Desfavorable.",calculation:"(2,200 kg - 2,000 kg) × $10\n= $2,000 D"},
+                    {context:"EMPRESA 'QUÍMICA'",text:"¿Qué representa un COSTO ESTÁNDAR?",options:["a) El costo histórico","b) El costo QUE DEBERÍA SER en condiciones eficientes","c) El precio de mercado","d) Un promedio"],correct:1,explanation:"El costo estándar es un patrón de medida de eficiencia técnica y económica.",calculation:"Costo Objetivo = Estándar"},
+                    {context:"MECÁNICA - Estándar: 3 hrs MOD/u. Real: 2.8 hrs MOD/u.",text:"¿EFICIENCIA DE MANO DE OBRA?",options:["a) Desfavorable","b) FAVORABLE","c) Neutra","d) No computable"],correct:1,explanation:"Se usaron menos horas que las presupuestadas por unidad.",calculation:"Real (2.8) < Estándar (3.0)\n= FAVORABLE"},
+                    {context:"TEXTIL - Precio estándar $5/m. Precio real $4.5/m. Compra: 5,000 m.",text:"¿VARIACIÓN PRECIO?",options:["a) $2,500 D","b) $2,500 F","c) $500 F","d) $500 D"],correct:1,explanation:"($4.5 - $5.0) × 5,000 m = $2,500 Favorable.",calculation:"($4.50 - $5.00) × 5,000\n= -$2,500 (F)"},
+                    {context:"FÁBRICA - Tarifa real MOD $12/hr. Tarifa estándar $10/hr. Horas reales: 1,000 hrs.",text:"¿VARIACIÓN TARIFA?",options:["a) $2,000 F","b) $2,000 D","c) $10,000 D","d) $1,000 F"],correct:1,explanation:"($12 - $10) × 1,000 hrs = $2,000 Desfavorable.",calculation:"($12 - $10) × 1,000\n= $2,000 D"}
+                ],
+                2: [
+                    {context:"METALÚRGICA - Horas presup. 10,000. Horas reales 9,500. CIF Fijos presup. $100K. CIF Fijos reales $102K.",text:"¿VARIACIÓN PRESUPUESTO DE CIF FIJOS?",options:["a) $2,000 D","b) $2,000 F","c) $5,000 D","d) $7,000 D"],correct:0,explanation:"Real ($102K) - Presupuestado ($100K) = $2,000 Desfavorable.",calculation:"$102,000 - $100,000\n= $2,000 D"},
+                    {context:"EMPRESA 'CALZADO' - Estándar Cuero: 1.5 m² a $20/m². Real: 1,400 m² a $22/m² para producir 1,000 pares.",text:"¿VARIACIÓN PRECIO Y CANTIDAD?",options:["a) P: $2,800 D, C: $2,000 F","b) P: $2,000 F, C: $2,800 D","c) P: $1,000 D, C: $1,000 F","d) P: $0, C: $0"],correct:0,explanation:"Var Precio: ($22-$20)*1,400 = $2,800 D. Var Cantidad: (1,400 - 1,500)*$20 = -$2,000 F.",calculation:"Var P = $2,800 D\nVar C = $2,000 F"},
+                    {context:"ALIMENTICIA - Mezcla de MP: Estándar A=60%, B=40%. Real A=50%, B=50%. MP 'B' es más costosa.",text:"¿IMPACTO DE VARIACIÓN MEZCLA?",options:["a) Favorable","b) DESFAVORABLE","c) Sin impacto","d) Solo en volumen"],correct:1,explanation:"Aumentó la proporción de la materia prima más cara.",calculation:"Mayor % MP cara\n= Var Mezcla D"},
+                    {context:"FÁBRICA - Estándar MOD: 2 hrs a $15/hr. Real: 2.1 hrs a $14/hr.",text:"¿VARIACIÓN TOTAL MOD por unidad?",options:["a) $0.60 F","b) $0.60 D","c) $1.00 D","d) $0.40 F"],correct:0,explanation:"Costo Estándar/u = 2 * 15 = $30. Costo Real/u = 2.1 * 14 = $29.40. Dif = $0.60 Favorable.",calculation:"Estándar: $30.00\nReal: $29.40\nVar Total: $0.60 F"},
+                    {context:"FÁBRICA - Tasa de aplicación de CIF basada en Hs Hombre.",text:"¿Si aumenta la eficiencia de la mano de obra?",options:["a) Aumenta CIF aplicado","b) Disminuye CIF aplicado","c) No cambia","d) Faltan datos"],correct:1,explanation:"Al usar menos horas, se aplican menos CIF a la producción.",calculation:"Menos horas real\n→ Menor CIF aplicado"}
+                ],
+                3: [
+                    {context:"EMPRESA 'INDUSTRIAL' - Análisis 3 Variaciones de CIF: Presupuesto, Eficiencia, Capacidad.",text:"¿Qué mide la VARIACIÓN CAPACIDAD?",options:["a) Desperdicio de material","b) Utilización de la capacidad instalada fija","c) Precio de insumos","d) Salarios de supervisores"],correct:1,explanation:"La variación capacidad/volumen refleja la sub o sobre-absorción de costos fijos.",calculation:"(Hs Presup - Hs Estándar en Prod. Real) × Tasa Fija"},
+                    {context:"FÁBRICA DE MOTORES - Producción real 800 u. Presupuestado 1,000 u. Horas est/u = 5. Tasa CIF Fijo = $4/hr.",text:"¿VARIACIÓN CAPACIDAD?",options:["a) $4,000 D","b) $4,000 F","c) $8,000 D","d) $8,000 F"],correct:0,explanation:"Hs Presup = 5,000. Hs Aplicadas = 800 * 5 = 4,000. Dif = (5,000 - 4,000) * $4 = $4,000 Desfavorable por subabsorción.",calculation:"(5,000 - 4,000) × $4\n= $4,000 D"},
+                    {context:"EMPRESA 'ENVASE' - Scrap/Mermas por encima de la tolerancia estándar",text:"¿A qué cuenta se imputer la variación anormal?",options:["a) Mayor costo de producto terminado","b) Resultado del ejercicio (Pérdida)","c) Activo Fijo","d) Pasivo"],correct:1,explanation:"Ineficiencias extraordinarias o desperdicios no tolerados van a R-.",calculation:"Mermas Anormales\n→ Resultado del Período"},
+                    {context:"FÁBRICA - Sistema de Costeo Absorvente vs Variable bajo Costo Estándar",text:"¿Dónde se registran las variaciones en el Estado de Resultados?",options:["a) Ajustando el Costo de Mercaderías Vendidas","b) No se registran","c) En el Patrimonio Neto","d) Como Ingreso Bruto"],correct:0,explanation:"Las variaciones de la producción vendida se descargan en el CMV para llevarlo a valor real.",calculation:"CMV Estándar +/- Variaciones\n= CMV Real"},
+                    {context:"QUÍMICA - Variación Rendimiento de Materiales",text:"¿Cuándo surge?",options:["a) Cuando cambia el precio","b) Cuando el insumo total obtenido difiere del peso/volumen esperado de la mezcla","c) Por horas extras","d) Por fletes"],correct:1,explanation:"El rendimiento evalúa la cantidad física final obtenida del proceso químico vs formulación.",calculation:"Entrada MP vs Salida Producto"}
+                ]
+            },
+            3: {
+                1: [
+                    {context:"EMPRESA 'COMERCIAL' - Precio Venta $100, Costo Variable $60, Costos Fijos $200,000.",text:"¿PUNTO DE EQUILIBRIO en Unidades?",options:["a) 2,000 u","b) 3,333 u","c) 5,000 u","d) 8,000 u"],correct:2,explanation:"Margen de Contribución Unitario = $100 - $60 = $40. PE = $200,000 / $40 = 5,000 unidades.",calculation:"MCU = $100 - $60 = $40\nPE = $200,000 / $40 = 5,000 u"},
+                    {context:"EMPRESA 'MUEBLES'",text:"¿Qué es el MARGEN DE CONTRIBUCIÓN?",options:["a) Ventas - Costos Fijos","b) VENTAS - COSTOS VARIABLES","c) Utilidad Neta","d) Precio * Cantidad"],correct:1,explanation:"Es el excedente para cubrir Costos Fijos y generar Utilidad.",calculation:"MC = Ingresos - Costos Variables"},
+                    {context:"DISTRIBUIDORA - Ventas Actuales 10,000 u. Punto de Equilibrio 7,000 u.",text:"¿MARGEN DE SEGURIDAD?",options:["a) 30%","b) 3,000 u (30%)","c) 70%","d) 17,000 u"],correct:1,explanation:"MS = Ventas Actuales - PE = 10,000 - 7,000 = 3,000 u (30%).",calculation:"MS = 10,000 - 7,000\n= 3,000 u (30%)"},
+                    {context:"FÁBRICA - Si los Costos Fijos AUMENTAN...",text:"¿Qué sucede con el Punto de Equilibrio?",options:["a) Disminuye","b) AUMENTA","c) Permanece igual","d) Se vuelve cero"],correct:1,explanation:"Se requieren más ventas para cubrir una estructura fija mayor.",calculation:"Mayor CF → Mayor PE"},
+                    {context:"SERVICIOS - Ratio de Margen de Contribución = 40%. Costos Fijos $80,000.",text:"¿PUNTO DE EQUILIBRIO en PESOS?",options:["a) $200,000","b) $320,000","c) $80,000","d) $120,000"],correct:0,explanation:"PE ($) = CF / Ratio MC = $80,000 / 0.40 = $200,000.",calculation:"PE ($) = $80,000 / 0.40\n= $200,000"}
+                ],
+                2: [
+                    {context:"EMPRESA MULTIPRODUCTO - Prod A: MC $20 (60% mezcla), Prod B: MC $50 (40% mezcla). CF = $320,000.",text:"¿PUNTO DE EQUILIBRIO PONDERADO en Unidades Totales?",options:["a) 10,000 u","b) 8,000 u","c) 12,000 u","d) 6,400 u"],correct:0,explanation:"MCU Ponderado = (20*0.6) + (50*0.4) = 12 + 20 = $32. PE = 320,000 / 32 = 10,000 unidades.",calculation:"MC Ponderado = $32\nPE = $320K / $32 = 10,000 u"},
+                    {context:"EMPRESA 'IND' - Utilidad Objetivo deseada = $60,000. CF = $120,000. MCU = $30. Tax = 0%.",text:"¿Ventas requeridas en UNIDADES?",options:["a) 4,000 u","b) 6,000 u","c) 2,000 u","d) 8,000 u"],correct:1,explanation:"Unidades = (CF + Utilidad Target) / MCU = (120,000 + 60,000) / 30 = 6,000 u.",calculation:"Unidades = $180,000 / $30\n= 6,000 u"},
+                    {context:"TECNOLÓGICA - Apalancamiento Operativo (GAO) = 4. Ventas aumentan 10%.",text:"¿Porcentaje de incremento en la UTILIDAD OPERATIVA?",options:["a) 10%","b) 40%","c) 4%","d) 25%"],correct:1,explanation:"% Δ Utilidad = GAO * % Δ Ventas = 4 * 10% = 40%.",calculation:"4 × 10% = 40%"},
+                    {context:"TEXTIL - Precio $200, CV $120, CF $300,000. Impuesto a las ganancias = 30%. Utilidad Neta deseada = $70,000.",text:"¿UNIDADES a vender?",options:["a) 5,000 u","b) 4,000 u","c) 3,750 u","d) 6,000 u"],correct:0,explanation:"Utilidad Antes Imp. = 70,000 / (1-0.3) = $100,000. Q = (300,000 + 100,000) / (200-120) = 400,000 / 80 = 5,000 u.",calculation:"UAI = $100,000\nQ = $400K / $80 = 5,000 u"},
+                    {context:"EMPRESA - Alto Grado de Apalancamiento Operativo (GAO)",text:"¿Qué indica sobre su estructura de costos?",options:["a) Predominio de Costos Variables","b) PREDOMINIO DE COSTOS FIJOS","c) Bajos costos totales","d) Alto margen de seguridad"],correct:1,explanation:"Un alto GAO significa mayor proporción de costos fijos, aumentando el riesgo pero potenciando utilidades a mayor volumen.",calculation:"Estructura Fija Alta = GAO Alto"}
+                ],
+                3: [
+                    {context:"EMPRESA 'BIENESTAR' - Vende 2 productos (A y B). Si la mezcla cambia desplazándose hacia el producto con MENOR Margen de Contribución...",text:"¿Qué ocurre con el Punto de Equilibrio Global?",options:["a) Disminuye","b) AUMENTA","c) Permanece constante","d) Se vuelve negativo"],correct:1,explanation:"Al caer el MCU promedio ponderado, se necesitan vender más unidades totales para cubrir la misma estructura fija.",calculation:"Menor MC Promedio\n→ Mayor PE Global"},
+                    {context:"MODELO CVU - Supuestos restrictivos del modelo tradicional",text:"¿Cuál de los siguientes es un SUPUESTO del modelo?",options:["a) El precio varía según el volumen","b) Los costos variables unitarios cambian por economías de escala","c) El comportamiento de ingresos y costos es LINEAL en el rango relevante","d) Existen inventarios finales crecientes"],correct:2,explanation:"El análisis CVU asume linealidad en ingresos y costos dentro del rango relevante de actividad.",calculation:"Linealidad = Rango Relevante"},
+                    {context:"EMPRESA 'METAL' - Punto de Cierre Financiero (PE de Caja)",text:"¿Diferencia con el Punto de Equilibrio Económico?",options:["a) Excluye Costos Variables","b) EXCLUYEN ERGOGACIONES NO DESEMBOLSABLES (ej. Depreciaciones)","c) Incluye Utilidad Deseada","d) Es siempre mayor"],correct:1,explanation:"El punto de cierre evalúa el volumen para no incurrir en déficit monetario, descartando costos no erogables.",calculation:"PE Caja = (CF - Depreciaciones) / MCU"},
+                    {context:"EMPRESA - Ventas $1,000,000, CV $600,000, CF $300,000. Utilidad $100,000.",text:"¿Calcular el GRADO DE APALANCAMIENTO OPERATIVO (GAO)?",options:["a) 4.0","b) 2.5","c) 3.0","d) 1.5"],correct:0,explanation:"GAO = Margen de Contribución / Utilidad Operativa = ($1,000,000 - $600,000) / $100,000 = $400,000 / $100,000 = 4.0.",calculation:"MC = $400,000\nUtilidad = $100,000\nGAO = 4.0"},
+                    {context:"EMPRESA 'FARMACÉUTICA' - Análisis de Sensibilidad CVU",text:"¿Si el precio disminuye 10% y el volumen aumenta 15%?",options:["a) La utilidad siempre sube","b) Depende de la magnitud del Margen de Contribución original","c) El punto de equilibrio disminuye","d) Los costos fijos bajan"],correct:1,explanation:"El efecto neto dependerá del ratio de margen de contribución inicial y la elasticidad precio-demanda.",calculation:"Δ Utilidad = f(MC original, Elasticidad)"}
+                ]
+            },
+            4: { 1: [], 2: [], 3: [] },
+            5: { 1: [], 2: [], 3: [] }
+        };
+
         // ==================== VARIABLES GLOBALES ====================
         let currentPlayer = null;
         let players = {};
@@ -759,7 +834,6 @@
             document.getElementById('playerXP').textContent = currentPlayer.xp + " XP";
             document.getElementById('playerLevel').textContent = currentPlayer.level;
             
-            // Contar únicamente unidades evaluables completadas (1 a 3)
             const activeCompleted = currentPlayer.completedLevels.filter(l => l <= 3).length;
             document.getElementById('playerProgress').textContent = activeCompleted + "/3";
             document.getElementById('playerAvatar').textContent = currentPlayer.avatar;
@@ -775,7 +849,6 @@
                 const level = LEVELS[i];
                 const isCompleted = currentPlayer.completedLevels.includes(i);
                 
-                // CONDICIÓN MODIFICADA: Desbloqueo progresivo para niveles habilitados
                 const isLocked = !level.enabled || (i > 1 && !currentPlayer.completedLevels.includes(i - 1));
                 
                 const progress = currentPlayer.levelProgress[i] || { 1: false, 2: false, 3: false };
@@ -976,20 +1049,19 @@
             const questions = PREGUNTAS_PRACTICAS[currentLevel][currentDifficulty];
             const correctCount = answers.filter((ans, idx) => ans === questions[idx].correct).length;
             
-            currentPlayer.xp += levelXP;
+            const earnedXP = XP_VALUES[currentDifficulty] || 0;
+            currentPlayer.xp += earnedXP;
             
             if (!currentPlayer.levelProgress[currentLevel]) {
                 currentPlayer.levelProgress[currentLevel] = { 1: false, 2: false, 3: false };
             }
             
-            // Aprobar con al menos 3 correctas (60%)
             if (correctCount >= 3) {
                 currentPlayer.levelProgress[currentLevel][currentDifficulty] = true;
                 
-                // REGLA: Con completar AL MENOS UNA dificultad, el nivel cuenta como superado y desbloquea el siguiente
                 if (!currentPlayer.completedLevels.includes(currentLevel)) {
                     currentPlayer.completedLevels.push(currentLevel);
-                    currentPlayer.completedLevels.sort();
+                    currentPlayer.completedLevels.sort((a, b) => a - b);
                 }
             }
             
@@ -1001,7 +1073,7 @@
             savePlayers();
             
             document.getElementById('levelResultTitle').textContent = `${LEVELS[currentLevel].name.toUpperCase()}`;
-            document.getElementById('finalScore').textContent = levelXP + " XP";
+            document.getElementById('finalScore').textContent = earnedXP + " XP";
             document.getElementById('correctCount').textContent = correctCount;
             
             let medal = '🎉', msg = '';
@@ -1085,84 +1157,9 @@
             document.getElementById('errorMsg').style.display = 'none';
             document.getElementById('successMsg').style.display = 'none';
         }
-        
-        loadPlayers();
-    </script>
 
-    <script>
-        const PREGUNTAS_PRACTICAS = {
-            1: {
-                1: [
-                    {context:"EMPRESA 'TEXTIL ARGENTINA' - Presupuesta 50,000 u. Inv. inicial: 3,000 u. Inv. final: 8,000 u.",text:"¿Cuántas unidades debe PRODUCIR?",options:["a) 50,000 u","b) 55,000 u","c) 45,000 u","d) 58,000 u"],correct:1,explanation:"Unidades a Producir = 50,000 + 8,000 - 3,000 = 55,000 unidades.",calculation:"Ventas: 50,000\n+ Inv. final: 8,000\n- Inv. inicial: 3,000\n= 55,000 u"},
-                    {context:"EMPRESA 'PANIFICADORA DEL SUR'",text:"¿Cuál es el 'HILO CONDUCTOR' del presupuesto integral?",options:["a) Costos fijos","b) PRESUPUESTO DE VENTAS (unidades)","c) Presupuesto de caja","d) Inversión"],correct:1,explanation:"El PRESUPUESTO DE VENTAS en UNIDADES es fundamental.",calculation:"Unidades → Producción\n→ Materiales, MOD, CIF"},
-                    {context:"EMPRESA 'MUEBLES CÓRDOBA'",text:"¿Cuál es la diferencia entre presupuestos operativos y financieros?",options:["a) Operativos=ingresos","b) Operativos=devengado, Financieros=percibido","c) No hay diferencia","d) Operativos=mensuales"],correct:1,explanation:"OPERATIVOS: Devengado (resultado). FINANCIEROS: Percibido (flujo efectivo).",calculation:"Operativos → ER\nFinancieros → Caja"},
-                    {context:"EMPRESA 'CONFECCIONES LUXE' - Costo real $220K, Presupuestado $200K",text:"¿Cuál es la VARIACIÓN?",options:["a) $20,000 Favorable","b) $20,000 Desfavorable","c) Neutral","d) $10,000"],correct:1,explanation:"Variación = $220K - $200K = $20K DESFAVORABLE.",calculation:"Costo real > Costo presup\n= DESFAVORABLE"},
-                    {context:"FÁBRICA 'ACEROS'",text:"¿Cuándo una variación es DESFAVORABLE?",options:["a) Costo muy alto","b) AUMENTA costos O REDUCE ingresos","c) Presupuesto pequeño","d) Siempre"],correct:1,explanation:"DESFAVORABLE: Reduce utilidad.",calculation:"D = Utilidad baja\nF = Utilidad sube"}
-                ],
-                2: [
-                    {context:"EMPRESA 'BEBIDAS PREMIUM' - Presupuesta 60,000 litros, CMg $2.50. Vende 50,000 litros.",text:"¿IMPACTO por volumen menor?",options:["a) $15,000 D","b) $25,000 D","c) $25,000 F","d) $50,000 D"],correct:1,explanation:"10,000 litros × $2.50 = $25,000 DESFAVORABLE.",calculation:"Dif: 60K - 50K = 10K\n× $2.50 = $25,000 D"},
-                    {context:"DISTRIBUIDORA 'LOGÍSTICA' - Compra $500K. Paga 50% contado, 50% en 30 días.",text:"¿FLUJO DE EFECTIVO en presupuestación?",options:["a) $500,000","b) $250,000","c) $750,000","d) $0"],correct:1,explanation:"Solo el 50% se paga este mes.",calculation:"Presup: $500K\nCaja (50%): $250K"},
-                    {context:"EMPRESA 'CONFECCIONES' - CF $400K, CMg $30/u, Presupuesto 20,000 u",text:"¿PUNTO DE EQUILIBRIO?",options:["a) 10,000 u","b) 13,333 u","c) 16,667 u","d) 20,000 u"],correct:1,explanation:"PE = $400,000 ÷ $30 = 13,333 unidades.",calculation:"PE = $400K ÷ $30\n = 13,333 u"},
-                    {context:"FÁBRICA 'ACEROS' - Variación de cantidad en MOD",text:"¿RESPONSABLE?",options:["a) Gerente Compras","b) JEFE DE PLANTA","c) Gerente Ventas","d) Controller"],correct:1,explanation:"JEFE DE PLANTA controla productividad y capacitación.",calculation:"Cantidad → Jefe Planta\nPrecio → Gerente Compras"},
-                    {context:"PANADERÍA - Consumo 20,000 kg. Inv. inicial 1,500 kg. Inv. final 2,500 kg.",text:"¿COMPRA DE HARINA?",options:["a) 18,000 kg","b) 19,000 kg","c) 21,000 kg","d) 23,000 kg"],correct:2,explanation:"20,000 + 2,500 - 1,500 = 21,000 kg.",calculation:"Compra = 20K + 2.5K - 1.5K\n = 21,000 kg"}
-                ],
-                3: [
-                    {context:"TEXTIL - Venta real $1.2M vs Presup $1M. Costo variable real 65% vs Presup 60%. CF real $200K vs $180K",text:"¿VARIACIÓN DE UTILIDAD OPERATIVA?",options:["a) +$20,000 F","b) -$20,000 D","c) $0","d) +$50,000 F"],correct:1,explanation:"Utilidad Presupuestada = $1M - $600K - $180K = $220K. Real = $1.2M - $780K - $200K = $220K. Variación $0.",calculation:"Presup: $220K\nReal: $220K\nVar: $0"},
-                    {context:"FÁBRICA 'AUTO-PARTES' - Modifica presupuesto a mitad de año por inflación (30% -> 60%)",text:"¿Qué TIPO de presupuesto aplica?",options:["a) Estático","b) PRESUPUESTO FLEXIBLE / REVISADO","c) Base Cero","d) Kaizen"],correct:1,explanation:"Se requiere ajustar la base por cambios en variables macroeconómicas.",calculation:"Ajuste por inflación\n= Presupuesto Flexible"},
-                    {context:"EMPRESA 'ELECTRO' - Presupuesto Base Cero (PBC)",text:"¿CARACTERÍSTICA PRINCIPAL?",options:["a) Suma % año anterior","b) JUSTIFICA CADA GASTO desde cero","c) Solo para ventas","d) No usa costos fijos"],correct:1,explanation:"PBC exige justificar todo requerimiento de recursos desde una base cero.",calculation:"Sin arrastre histórico\nJustificación total"},
-                    {context:"LÁCTEOS - Producción real 45,000 u. Presupuestado 50,000 u. Costo fijo total $500K.",text:"¿VARIACIÓN DE VOLUMEN de CF?",options:["a) $0","b) $50,000 D","c) $50,000 F","d) $25,000 D"],correct:1,explanation:"Subutilización de capacidad instalada genera variación desfavorable por menor absorción.",calculation:"Subabsorción\n= (50K - 45K) * Tasa CF"},
-                    {context:"CONSULTORA - Presupuesto de Tesorería proyecta déficit en Mes 3",text:"¿MEDIDA PREVENTIVA recomendada?",options:["a) Reducir ventas","b) Negociar línea de crédito o adelantar cobros","c) Aumentar CF","d) No hacer nada"],correct:1,explanation:"El presupuesto financiero anticipa brechas de liquidez para gestionarlas anticipadamente.",calculation:"Déficit proyectado\n→ Financiamiento previo"}
-                ]
-            },
-            2: {
-                1: [
-                    {context:"FÁBRICA 'PLÁSTICOS' - Estándar: 2 kg/u a $10/kg. Real: 2.2 kg/u a $10/kg para 1,000 u.",text:"¿VARIACIÓN EFICIENCIA/CANTIDAD?",options:["a) $2,000 F","b) $2,000 D","c) $0","d) $1,000 D"],correct:1,explanation:"(2.2 - 2.0) kg × 1,000 u × $10/kg = $2,000 Desfavorable.",calculation:"(2,200 kg - 2,000 kg) × $10\n= $2,000 D"},
-                    {context:"EMPRESA 'QUÍMICA'",text:"¿Qué representa un COSTO ESTÁNDAR?",options:["a) El costo histórico","b) El costo QUE DEBERÍA SER en condiciones eficientes","c) El precio de mercado","d) Un promedio"],correct:1,explanation:"El costo estándar es un patrón de medida de eficiencia técnica y económica.",calculation:"Costo Objetivo = Estándar"},
-                    {context:"MECÁNICA - Estándar: 3 hrs MOD/u. Real: 2.8 hrs MOD/u.",text:"¿EFICIENCIA DE MANO DE OBRA?",options:["a) Desfavorable","b) FAVORABLE","c) Neutra","d) No computable"],correct:1,explanation:"Se usaron menos horas que las presupuestadas por unidad.",calculation:"Real (2.8) < Estándar (3.0)\n= FAVORABLE"},
-                    {context:"TEXTIL - Precio estándar $5/m. Precio real $4.5/m. Compra: 5,000 m.",text:"¿VARIACIÓN PRECIO?",options:["a) $2,500 D","b) $2,500 F","c) $500 F","d) $500 D"],correct:1,explanation:"($4.5 - $5.0) × 5,000 m = $2,500 Favorable.",calculation:"($4.50 - $5.00) × 5,000\n= -$2,500 (F)"},
-                    {context:"FÁBRICA - Tarifa real MOD $12/hr. Tarifa estándar $10/hr. Horas reales: 1,000 hrs.",text:"¿VARIACIÓN TARIFA?",options:["a) $2,000 F","b) $2,000 D","c) $10,000 D","d) $1,000 F"],correct:1,explanation:"($12 - $10) × 1,000 hrs = $2,000 Desfavorable.",calculation:"($12 - $10) × 1,000\n= $2,000 D"}
-                ],
-                2: [
-                    {context:"METALÚRGICA - Horas presup. 10,000. Horas reales 9,500. CIF Fijos presup. $100K. CIF Fijos reales $102K.",text:"¿VARIACIÓN PRESUPUESTO DE CIF FIJOS?",options:["a) $2,000 D","b) $2,000 F","c) $5,000 D","d) $7,000 D"],correct:0,explanation:"Real ($102K) - Presupuestado ($100K) = $2,000 Desfavorable.",calculation:"$102,000 - $100,000\n= $2,000 D"},
-                    {context:"EMPRESA 'CALZADO' - Estándar Cuero: 1.5 m² a $20/m². Real: 1,400 m² a $22/m² para producir 1,000 pares.",text:"¿VARIACIÓN PRECIO Y CANTIDAD?",options:["a) P: $2,800 D, C: $2,000 F","b) P: $2,000 F, C: $2,800 D","c) P: $1,000 D, C: $1,000 F","d) P: $0, C: $0"],correct:0,explanation:"Var Precio: ($22-$20)*1,400 = $2,800 D. Var Cantidad: (1,400 - 1,500)*$20 = -$2,000 F.",calculation:"Var P = $2,800 D\nVar C = $2,000 F"},
-                    {context:"ALIMENTICIA - Mezcla de MP: Estándar A=60%, B=40%. Real A=50%, B=50%. MP 'B' es más costosa.",text:"¿IMPACTO DE VARIACIÓN MEZCLA?",options:["a) Favorable","b) DESFAVORABLE","c) Sin impacto","d) Solo en volumen"],correct:1,explanation:"Aumentó la proporción de la materia prima más cara.",calculation:"Mayor % MP cara\n= Var Mezcla D"},
-                    {context:"FÁBRICA - Estándar MOD: 2 hrs a $15/hr. Real: 2.1 hrs a $14/hr.",text:"¿VARIACIÓN TOTAL MOD por unidad?",options:["a) $0.60 F","b) $0.60 D","c) $1.00 D","d) $0.40 F"],correct:0,explanation:"Costo Estándar/u = 2 * 15 = $30. Costo Real/u = 2.1 * 14 = $29.40. Dif = $0.60 Favorable.",calculation:"Estándar: $30.00\nReal: $29.40\nVar Total: $0.60 F"},
-                    {context:"FÁBRICA - Tasa de aplicación de CIF basada en Hs Hombre.",text:"¿Si aumenta la eficiencia de la mano de obra?",options:["a) Aumenta CIF aplicado","b) Disminuye CIF aplicado","c) No cambia","d) Faltan datos"],correct:1,explanation:"Al usar menos horas, se aplican menos CIF a la producción.",calculation:"Menos horas real\n→ Menor CIF aplicado"}
-                ],
-                3: [
-                    {context:"EMPRESA 'INDUSTRIAL' - Análisis 3 Variaciones de CIF: Presupuesto, Eficiencia, Capacidad.",text:"¿Qué mide la VARIACIÓN CAPACIDAD?",options:["a) Desperdicio de material","b) Utilización de la capacidad instalada fija","c) Precio de insumos","d) Salarios de supervisores"],correct:1,explanation:"La variación capacidad/volumen refleja la sub o sobre-absorción de costos fijos.",calculation:"(Hs Presup - Hs Estándar en Prod. Real) × Tasa Fija"},
-                    {context:"FÁBRICA DE MOTORES - Producción real 800 u. Presupuestado 1,000 u. Horas est/u = 5. Tasa CIF Fijo = $4/hr.",text:"¿VARIACIÓN CAPACIDAD?",options:["a) $4,000 D","b) $4,000 F","c) $8,000 D","d) $8,000 F"],correct:2,explanation:"Hs Presup = 5,000. Hs Aplicadas = 800 * 5 = 4,000. Dif = 1,000 hrs * $4 = $4,000 subabsorción... Espera: (5,000 - 4,000)*$4 = $4,000 D.",calculation:"(5,000 - 4,000) × $4\n= $4,000 D"},
-                    {context:"EMPRESA 'ENVASE' - Scrap/Mermas por encima de la tolerancia estándar",text:"¿A qué cuenta se imputer la variación anormal?",options:["a) Mayor costo de producto terminado","b) Resultado del ejercicio (Pérdida)","c) Activo Fijo","d) Pasivo"],correct:1,explanation:"Ineficiencias extraordinarias o desperdicios no tolerados van a R-.",calculation:"Mermas Anormales\n→ Resultado del Período"},
-                    {context:"FÁBRICA - Sistema de Costeo Absorvente vs Variable bajo Costo Estándar",text:"¿Dónde se registran las variaciones en el Estado de Resultados?",options:["a) Ajustando el Costo de Mercaderías Vendidas","b) No se registran","c) En el Patrimonio Neto","d) Como Ingreso Bruto"],correct:0,explanation:"Las variaciones de la producción vendida se descargan en el CMV para llevarlo a valor real.",calculation:"CMV Estándar +/- Variaciones\n= CMV Real"},
-                    {context:"QUÍMICA - Variación Rendimiento de Materiales",text:"¿Cuándo surge?",options:["a) Cuando cambia el precio","b) Cuando el insumo total obtenido difiere del peso/volumen esperado de la mezcla","c) Por horas extras","d) Por fletes"],correct:1,explanation:"El rendimiento evalúa la cantidad física final obtenida del proceso químico vs formulación.",calculation:"Entrada MP vs Salida Producto"}
-                ]
-            },
-            3: {
-                1: [
-                    {context:"EMPRESA 'COMERCIAL' - Precio Venta $100, Costo Variable $60, Costos Fijos $200,000.",text:"¿PUNTO DE EQUILIBRIO en Unidades?",options:["a) 2,000 u","b) 3,333 u","c) 5,000 u","d) 8,000 u"],correct:2,explanation:"Margen de Contribución Unitario = $100 - $60 = $40. PE = $200,000 / $40 = 5,000 unidades.",calculation:"MCU = $100 - $60 = $40\nPE = $200,000 / $40 = 5,000 u"},
-                    {context:"EMPRESA 'MUEBLES'",text:"¿Qué es el MARGEN DE CONTRIBUCIÓN?",options:["a) Ventas - Costos Fijos","b) VENTAS - COSTOS VARIABLES","c) Utilidad Neta","d) Precio * Cantidad"],correct:1,explanation:"Es el excedente para cubrir Costos Fijos y generar Utilidad.",calculation:"MC = Ingresos - Costos Variables"},
-                    {context:"DISTRIBUIDORA - Ventas Actuales 10,000 u. Punto de Equilibrio 7,000 u.",text:"¿MARGEN DE SEGURIDAD?",options:["a) 30%","b) 3,000 u (30%)","c) 70%","d) 17,000 u"],correct:1,explanation:"MS = Ventas Actuales - PE = 10,000 - 7,000 = 3,000 u (30%).",calculation:"MS = 10,000 - 7,000\n= 3,000 u (30%)"},
-                    {context:"FÁBRICA - Si los Costos Fijos AUMENTAN...",text:"¿Qué sucede con el Punto de Equilibrio?",options:["a) Disminuye","b) AUMENTA","c) Permanece igual","d) Se vuelve cero"],correct:1,explanation:"Se requieren más ventas para cubrir una estructura fija mayor.",calculation:"Mayor CF → Mayor PE"},
-                    {context:"SERVICIOS - Ratio de Margen de Contribución = 40%. Costos Fijos $80,000.",text:"¿PUNTO DE EQUILIBRIO en PESOS?",options:["a) $200,000","b) $320,000","c) $80,000","d) $120,000"],correct:0,explanation:"PE ($) = CF / Ratio MC = $80,000 / 0.40 = $200,000.",calculation:"PE ($) = $80,000 / 0.40\n= $200,000"}
-                ],
-                2: [
-                    {context:"EMPRESA MULTIPRODUCTO - Prod A: MC $20 (60% mezcla), Prod B: MC $50 (40% mezcla). CF = $320,000.",text:"¿PUNTO DE EQUILIBRIO PONDERADO en Unidades Totales?",options:["a) 10,000 u","b) 8,000 u","c) 12,000 u","d) 6,400 u"],correct:0,explanation:"MCU Ponderado = (20*0.6) + (50*0.4) = 12 + 20 = $32. PE = 320,000 / 32 = 10,000 unidades.",calculation:"MC Ponderado = $32\nPE = $320K / $32 = 10,000 u"},
-                    {context:"EMPRESA 'IND' - Utilidad Objetivo deseada = $60,000. CF = $120,000. MCU = $30. Tax = 0%.",text:"¿Ventas requeridas en UNIDADES?",options:["a) 4,000 u","b) 6,000 u","c) 2,000 u","d) 8,000 u"],correct:1,explanation:"Unidades = (CF + Utilidad Target) / MCU = (120,000 + 60,000) / 30 = 6,000 u.",calculation:"Unidades = $180,000 / $30\n= 6,000 u"},
-                    {context:"TECNOLÓGICA - Apalancamiento Operativo (GAO) = 4. Ventas aumentan 10%.",text:"¿Porcentaje de incremento en la UTILIDAD OPERATIVA?",options:["a) 10%","b) 40%","c) 4%","d) 25%"],correct:1,explanation:"% Δ Utilidad = GAO * % Δ Ventas = 4 * 10% = 40%.",calculation:"4 × 10% = 40%"},
-                    {context:"TEXTIL - Precio $200, CV $120, CF $300,000. Impuesto a las ganancias = 30%. Utilidad Neta deseada = $70,000.",text:"¿UNIDADES a vender?",options:["a) 5,000 u","b) 4,000 u","c) 3,750 u","d) 6,000 u"],correct:0,explanation:"Utilidad Antes Imp. = 70,000 / (1-0.3) = $100,000. Q = (300,000 + 100,000) / (200-120) = 400,000 / 80 = 5,000 u.",calculation:"UAI = $100,000\nQ = $400K / $80 = 5,000 u"},
-                    {context:"EMPRESA - Alto Grado de Apalancamiento Operativo (GAO)",text:"¿Qué indica sobre su estructura de costos?",options:["a) Predominio de Costos Variables","b) PREDOMINIO DE COSTOS FIJOS","c) Bajos costos totales","d) Alto margen de seguridad"],correct:1,explanation:"Un alto GAO significa mayor proporción de costos fijos, aumentando el riesgo pero potenciando utilidades a mayor volumen.",calculation:"Estructura Fija Alta = GAO Alto"}
-                ],
-                3: [
-                    {context:"EMPRESA 'BIENESTAR' - Vende 2 productos (A y B). Si la mezcla cambia desplazándose hacia el producto con MENOR Margen de Contribución...",text:"¿Qué ocurre con el Punto de Equilibrio Global?",options:["a) Disminuye","b) AUMENTA","c) Permanece constante","d) Se vuelve negativo"],correct:1,explanation:"Al caer el MCU promedio ponderado, se necesitan vender más unidades totales para cubrir la misma estructura fija.",calculation:"Menor MC Promedio\n→ Mayor PE Global"},
-                    {context:"MODELO CVU - Supuestos restrictivos del modelo tradicional",text:"¿Cuál de los siguientes es un SUPUESTO del modelo?",options:["a) El precio varía según el volumen","b) Los costos variables unitarios cambian por economías de escala","c) El comportamiento de ingresos y costos es LINEAL en el rango relevante","d) Existen inventarios finales crecientes"],correct:2,explanation:"El análisis CVU asume linealidad en ingresos y costos dentro del rango relevante de actividad.",calculation:"Linealidad = Rango Relevante"},
-                    {context:"EMPRESA 'METAL' - Punto de Cierre Financiero (PE de Caja)",text:"¿Diferencia con el Punto de Equilibrio Económico?",options:["a) Excluye Costos Variables","b) EXCLUYEN ERGOGACIONES NO DESEMBOLSABLES (ej. Depreciaciones)","c) Incluye Utilidad Deseada","d) Es siempre mayor"],correct:1,explanation:"El punto de cierre evalúa el volumen para no incurrir en déficit monetario, descartando costos no erogables.",calculation:"PE Caja = (CF - Depreciaciones) / MCU"},
-                    {context:"EMPRESA - Ventas $1,000,000, CV $600,000, CF $300,000. Utilidad $100,000.",text:"¿Calcular el GRADO DE APALANCAMIENTO OPERATIVO (GAO)?",options:["a) 4.0","b) 2.5","c) 3.0","d) 1.5"],correct:0,explanation:"GAO = Margen de Contribución / Utilidad Operativa = ($1,000,000 - $600,000) / $100,000 = $400,000 / $100,000 = 4.0.",calculation:"MC = $400,000\nUtilidad = $100,000\nGAO = 4.0"},
-                    {context:"EMPRESA 'FARMACÉUTICA' - Análisis de Sensibilidad CVU",text:"¿Si el precio disminuye 10% y el volumen aumenta 15%?",options:["a) La utilidad siempre sube","b) Depende de la magnitud del Margen de Contribución original","c) El punto de equilibrio disminuye","d) Los costos fijos bajan"],correct:1,explanation:"El efecto neto dependerá del ratio de margen de contribución inicial y la elasticidad precio-demanda.",calculation:"Δ Utilidad = f(MC original, Elasticidad)"}
-                ]
-            },
-            4: { 1: [], 2: [], 3: [] },
-            5: { 1: [], 2: [], 3: [] }
-        };
+        // Inicializar carga de datos
+        loadPlayers();
     </script>
 </body>
 </html>
