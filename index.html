@@ -13,24 +13,25 @@
         
         body {
             font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
-            background: #0d131a;
+            background: #DCE5E7;
             background-image: 
-                radial-gradient(at 0% 0%, rgba(16, 185, 129, 0.15) 0px, transparent 50%),
-                radial-gradient(at 100% 100%, rgba(14, 165, 233, 0.15) 0px, transparent 50%);
+                radial-gradient(at 0% 0%, rgba(175, 243, 55, 0.15) 0px, transparent 50%),
+                radial-gradient(at 100% 100%, rgba(205, 180, 219, 0.2) 0px, transparent 50%);
             min-height: 100vh;
             padding: 20px;
-            color: #f8fafc;
+            color: #1C373E;
         }
         
         .container {
             max-width: 1000px;
             margin: 0 auto;
-            background: rgba(15, 23, 42, 0.85);
+            background: #1C373E;
             backdrop-filter: blur(12px);
             border-radius: 20px;
             padding: 35px;
-            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6), 0 0 20px rgba(16, 185, 129, 0.2);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3), 0 0 20px rgba(175, 243, 55, 0.15);
             border: 1px solid rgba(255, 255, 255, 0.1);
+            color: #F4F7F6;
         }
         
         .header {
@@ -42,7 +43,7 @@
         
         .header h1 {
             font-size: 2.8em;
-            background: linear-gradient(135deg, #10b981 0%, #0ea5e9 100%);
+            background: linear-gradient(135deg, #AEF337 0%, #CDB4DB 100%);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
             font-weight: 800;
@@ -51,22 +52,22 @@
         }
         
         .header p {
-            color: #94a3b8;
+            color: #B2C8CC;
             font-size: 1.1em;
         }
         
         .login-screen {
-            background: rgba(30, 41, 59, 0.7);
+            background: rgba(18, 38, 43, 0.7);
             padding: 40px;
             border-radius: 16px;
             max-width: 480px;
             margin: 40px auto;
-            border: 1px solid rgba(16, 185, 129, 0.3);
+            border: 1px solid rgba(175, 243, 55, 0.3);
             box-shadow: 0 10px 30px rgba(0,0,0,0.3);
         }
         
         .login-screen h2 {
-            color: #f8fafc;
+            color: #F4F7F6;
             text-align: center;
             margin-bottom: 25px;
             font-size: 1.8em;
@@ -78,7 +79,7 @@
         
         .form-group label {
             display: block;
-            color: #cbd5e1;
+            color: #B2C8CC;
             margin-bottom: 8px;
             font-weight: 600;
             font-size: 0.95em;
@@ -87,40 +88,40 @@
         .form-group input {
             width: 100%;
             padding: 14px 16px;
-            border: 1px solid #334155;
+            border: 1px solid #2D525C;
             border-radius: 10px;
             font-size: 1em;
-            background: #0f172a;
+            background: #12262B;
             color: #fff;
             transition: all 0.3s ease;
         }
         
         .form-group input:focus {
             outline: none;
-            border-color: #10b981;
-            box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.3);
+            border-color: #AEF337;
+            box-shadow: 0 0 0 3px rgba(175, 243, 55, 0.3);
         }
         
         .error-message {
-            color: #f87171;
-            background: rgba(239, 68, 68, 0.1);
+            color: #FF8BA7;
+            background: rgba(255, 139, 167, 0.1);
             padding: 10px;
             border-radius: 8px;
             text-align: center;
             margin-bottom: 15px;
             font-weight: 600;
-            border: 1px solid rgba(239, 68, 68, 0.2);
+            border: 1px solid rgba(255, 139, 167, 0.2);
         }
         
         .success-message {
-            color: #34d399;
-            background: rgba(16, 185, 129, 0.1);
+            color: #AEF337;
+            background: rgba(175, 243, 55, 0.1);
             padding: 10px;
             border-radius: 8px;
             text-align: center;
             margin-bottom: 15px;
             font-weight: 600;
-            border: 1px solid rgba(16, 185, 129, 0.2);
+            border: 1px solid rgba(175, 243, 55, 0.2);
         }
         
         .screen {
@@ -135,11 +136,11 @@
             display: flex;
             justify-content: space-between;
             align-items: center;
-            background: linear-gradient(135deg, #064e3b 0%, #0f766e 100%);
+            background: linear-gradient(135deg, #12262B 0%, #294D56 100%);
             padding: 22px 30px;
             border-radius: 16px;
             margin-bottom: 30px;
-            border: 1px solid rgba(16, 185, 129, 0.4);
+            border: 1px solid rgba(175, 243, 55, 0.4);
             box-shadow: 0 10px 25px rgba(0,0,0,0.2);
         }
         
@@ -153,7 +154,7 @@
         }
         
         .stat-label {
-            color: #6ee7b7;
+            color: #AEF337;
             font-size: 0.8em;
             font-weight: 700;
             letter-spacing: 1px;
@@ -179,38 +180,40 @@
             padding: 14px 28px;
             font-size: 0.95em;
             border: none;
-            background: linear-gradient(135deg, #0ea5e9 0%, #0284c7 100%);
-            color: white;
+            background: linear-gradient(135deg, #AEF337 0%, #88C425 100%);
+            color: #12262B;
             border-radius: 10px;
             cursor: pointer;
             transition: all 0.25s ease;
             font-weight: 700;
             letter-spacing: 0.5px;
-            box-shadow: 0 4px 15px rgba(14, 165, 233, 0.4);
+            box-shadow: 0 4px 15px rgba(175, 243, 55, 0.3);
         }
         
         button:hover {
             transform: translateY(-2px);
-            box-shadow: 0 8px 25px rgba(14, 165, 233, 0.6);
+            box-shadow: 0 8px 25px rgba(175, 243, 55, 0.5);
         }
         
         .btn-success {
-            background: linear-gradient(135deg, #10b981 0%, #059669 100%);
-            box-shadow: 0 4px 15px rgba(16, 185, 129, 0.4);
+            background: linear-gradient(135deg, #AEF337 0%, #88C425 100%);
+            color: #12262B;
+            box-shadow: 0 4px 15px rgba(175, 243, 55, 0.3);
         }
         
         .btn-success:hover {
-            box-shadow: 0 8px 25px rgba(16, 185, 129, 0.6);
+            box-shadow: 0 8px 25px rgba(175, 243, 55, 0.5);
         }
         
         .btn-secondary {
-            background: rgba(51, 65, 85, 0.8);
+            background: rgba(205, 180, 219, 0.15);
+            color: #F4F7F6;
             box-shadow: none;
-            border: 1px solid #475569;
+            border: 1px solid #CDB4DB;
         }
         
         .btn-secondary:hover {
-            background: #475569;
+            background: rgba(205, 180, 219, 0.3);
             box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
         }
         
@@ -222,7 +225,7 @@
         }
         
         .level-card {
-            background: rgba(30, 41, 59, 0.6);
+            background: rgba(18, 38, 43, 0.6);
             padding: 24px;
             border-radius: 16px;
             border: 1px solid rgba(255, 255, 255, 0.08);
@@ -235,20 +238,20 @@
         
         .level-card:hover:not(.locked) {
             transform: translateY(-5px);
-            border-color: #10b981;
-            box-shadow: 0 10px 30px rgba(16, 185, 129, 0.25);
-            background: rgba(30, 41, 59, 0.9);
+            border-color: #AEF337;
+            box-shadow: 0 10px 30px rgba(175, 243, 55, 0.2);
+            background: rgba(18, 38, 43, 0.9);
         }
         
         .level-card.completed {
-            background: rgba(16, 185, 129, 0.1);
-            border-color: rgba(16, 185, 129, 0.4);
+            background: rgba(175, 243, 55, 0.08);
+            border-color: rgba(175, 243, 55, 0.4);
         }
         
         .level-card.locked {
             opacity: 0.55;
             cursor: not-allowed;
-            background: rgba(15, 23, 42, 0.4);
+            background: rgba(18, 38, 43, 0.3);
             border-color: rgba(255, 255, 255, 0.05);
         }
         
@@ -258,32 +261,32 @@
         }
         
         .level-title {
-            color: #38bdf8;
+            color: #CDB4DB;
             font-weight: 700;
             margin-bottom: 8px;
             font-size: 1.15em;
         }
         
         .level-progress {
-            color: #94a3b8;
+            color: #B2C8CC;
             font-size: 0.85em;
             margin: 12px 0;
         }
         
         .badge {
             display: inline-block;
-            background: rgba(16, 185, 129, 0.2);
-            color: #6ee7b7;
+            background: rgba(175, 243, 55, 0.2);
+            color: #AEF337;
             padding: 6px 14px;
             border-radius: 20px;
             font-size: 0.8em;
             font-weight: 700;
             margin-top: 8px;
-            border: 1px solid rgba(16, 185, 129, 0.3);
+            border: 1px solid rgba(175, 243, 55, 0.3);
         }
         
         .progress-bar-small {
-            background: #0f172a;
+            background: #12262B;
             border-radius: 10px;
             overflow: hidden;
             height: 8px;
@@ -292,14 +295,14 @@
         }
         
         .progress-fill {
-            background: linear-gradient(90deg, #10b981 0%, #0ea5e9 100%);
+            background: linear-gradient(90deg, #AEF337 0%, #CDB4DB 100%);
             height: 100%;
             width: 0%;
             transition: width 0.4s ease;
         }
         
         .question-header {
-            background: rgba(30, 41, 59, 0.8);
+            background: rgba(18, 38, 43, 0.8);
             padding: 20px;
             border-radius: 14px;
             margin-bottom: 20px;
@@ -318,7 +321,7 @@
         }
         
         .meta-label {
-            color: #94a3b8;
+            color: #B2C8CC;
             font-size: 0.8em;
             font-weight: 700;
         }
@@ -326,13 +329,13 @@
         .meta-value {
             font-size: 1.5em;
             font-weight: 800;
-            color: #38bdf8;
+            color: #CDB4DB;
         }
         
         .progress-bar {
             width: 100%;
             height: 10px;
-            background: #0f172a;
+            background: #12262B;
             border-radius: 10px;
             overflow: hidden;
             margin-bottom: 25px;
@@ -341,25 +344,25 @@
         
         .progress-fill-main {
             height: 100%;
-            background: linear-gradient(90deg, #10b981 0%, #38bdf8 100%);
+            background: linear-gradient(90deg, #AEF337 0%, #CDB4DB 100%);
             width: 0%;
             transition: width 0.4s ease;
         }
         
         .case-context {
-            background: rgba(30, 41, 59, 0.7);
+            background: rgba(18, 38, 43, 0.7);
             padding: 20px;
-            border-left: 4px solid #10b981;
+            border-left: 4px solid #AEF337;
             margin-bottom: 25px;
             border-radius: 8px;
-            color: #e2e8f0;
+            color: #E0EAEB;
             line-height: 1.7;
             font-size: 0.98em;
         }
         
         .question-text {
             font-size: 1.25em;
-            color: #f8fafc;
+            color: #F4F7F6;
             margin-bottom: 22px;
             font-weight: 700;
             line-height: 1.5;
@@ -375,9 +378,9 @@
         }
         
         .difficulty-basic {
-            background: rgba(16, 185, 129, 0.2);
-            color: #34d399;
-            border: 1px solid rgba(16, 185, 129, 0.3);
+            background: rgba(175, 243, 55, 0.2);
+            color: #AEF337;
+            border: 1px solid rgba(175, 243, 55, 0.3);
         }
         
         .difficulty-medium {
@@ -387,9 +390,9 @@
         }
         
         .difficulty-hard {
-            background: rgba(239, 68, 68, 0.2);
-            color: #f87171;
-            border: 1px solid rgba(239, 68, 68, 0.3);
+            background: rgba(255, 139, 167, 0.2);
+            color: #FF8BA7;
+            border: 1px solid rgba(255, 139, 167, 0.3);
         }
         
         .options {
@@ -402,48 +405,48 @@
         .option {
             padding: 16px 20px;
             border: 1px solid rgba(255, 255, 255, 0.1);
-            background: rgba(30, 41, 59, 0.5);
+            background: rgba(18, 38, 43, 0.5);
             border-radius: 12px;
             cursor: pointer;
             transition: all 0.25s ease;
-            color: #cbd5e1;
+            color: #B2C8CC;
             font-weight: 500;
         }
         
         .option:hover {
-            border-color: #10b981;
-            background: rgba(16, 185, 129, 0.1);
+            border-color: #AEF337;
+            background: rgba(175, 243, 55, 0.1);
             color: #fff;
             transform: translateX(4px);
         }
         
         .option.selected {
-            border-color: #10b981;
-            background: rgba(16, 185, 129, 0.2);
+            border-color: #AEF337;
+            background: rgba(175, 243, 55, 0.2);
             color: #fff;
-            box-shadow: 0 0 15px rgba(16, 185, 129, 0.3);
+            box-shadow: 0 0 15px rgba(175, 243, 55, 0.2);
         }
         
         .option.correct {
-            border-color: #10b981 !important;
-            background: rgba(16, 185, 129, 0.2) !important;
-            color: #34d399 !important;
+            border-color: #AEF337 !important;
+            background: rgba(175, 243, 55, 0.2) !important;
+            color: #AEF337 !important;
         }
         
         .option.incorrect {
-            border-color: #ef4444 !important;
-            background: rgba(239, 68, 68, 0.2) !important;
-            color: #f87171 !important;
+            border-color: #FF8BA7 !important;
+            background: rgba(255, 139, 167, 0.2) !important;
+            color: #FF8BA7 !important;
         }
         
         .explanation {
-            background: rgba(30, 41, 59, 0.9);
-            border: 1px solid #10b981;
+            background: rgba(18, 38, 43, 0.9);
+            border: 1px solid #AEF337;
             padding: 22px;
             border-radius: 12px;
             margin: 20px 0;
             display: none;
-            color: #e2e8f0;
+            color: #E0EAEB;
             line-height: 1.7;
         }
         
@@ -452,24 +455,24 @@
         }
         
         .explanation h4 {
-            color: #38bdf8;
+            color: #CDB4DB;
             margin-bottom: 10px;
             font-size: 1.1em;
         }
         
         .explanation p {
-            color: #cbd5e1;
+            color: #B2C8CC;
             margin-bottom: 10px;
         }
         
         .calculation {
-            background: #0f172a;
+            background: #12262B;
             padding: 15px;
             border-radius: 8px;
             margin: 10px 0;
             font-family: monospace;
-            color: #38bdf8;
-            border-left: 3px solid #10b981;
+            color: #CDB4DB;
+            border-left: 3px solid #AEF337;
         }
         
         .buttons {
@@ -481,8 +484,8 @@
         }
         
         .score-box {
-            background: rgba(30, 41, 59, 0.8);
-            border: 1px solid rgba(16, 185, 129, 0.3);
+            background: rgba(18, 38, 43, 0.8);
+            border: 1px solid rgba(175, 243, 55, 0.3);
             padding: 30px;
             border-radius: 16px;
             margin: 20px 0;
@@ -492,7 +495,7 @@
         .score-number {
             font-size: 3.2em;
             font-weight: 800;
-            color: #38bdf8;
+            color: #CDB4DB;
             margin: 10px 0;
         }
         
@@ -560,7 +563,7 @@
                         <button onclick="selectAvatar('🛡️')" class="btn-secondary" style="font-size: 1.5em; padding: 10px;">🛡️</button>
                         <button onclick="selectAvatar('👨‍💼')" class="btn-secondary" style="font-size: 1.5em; padding: 10px;">👨‍💼</button>
                     </div>
-                    <div style="text-align: center; margin-top: 15px; color: #6ee7b7; font-weight: bold;">
+                    <div style="text-align: center; margin-top: 15px; color: #AEF337; font-weight: bold;">
                         Avatar seleccionado: <span id="selectedAvatar">⚔️</span>
                     </div>
                 </div>
@@ -592,7 +595,7 @@
                 <div class="avatar-display" id="playerAvatar">⚔️</div>
             </div>
             
-            <h2 style="color: #f8fafc; margin: 30px 0 15px 0; text-align: center; font-size: 1.5em;">SELECCIONA UN NIVEL</h2>
+            <h2 style="color: #F4F7F6; margin: 30px 0 15px 0; text-align: center; font-size: 1.5em;">SELECCIONA UN NIVEL</h2>
             
             <div class="map-container" id="levelMap"></div>
             
@@ -640,24 +643,24 @@
         </div>
         
         <div class="screen" id="resultsScreen">
-            <h2 id="levelResultTitle" style="color: #f8fafc; text-align: center; font-size: 2em; margin-bottom: 20px;">¡NIVEL COMPLETADO!</h2>
+            <h2 id="levelResultTitle" style="color: #F4F7F6; text-align: center; font-size: 2em; margin-bottom: 20px;">¡NIVEL COMPLETADO!</h2>
             <div class="medal" id="medalDisplay">🎉</div>
             
             <div class="score-box">
-                <div style="color: #94a3b8; font-weight: 700;">EXPERIENCIA OBTENIDA</div>
+                <div style="color: #B2C8CC; font-weight: 700;">EXPERIENCIA OBTENIDA</div>
                 <div class="score-number" id="finalScore">0 XP</div>
-                <p style="font-size: 1.1em;">Respuestas correctas: <strong id="correctCount" style="color: #34d399;">0</strong>/5</p>
-                <p id="performanceMsg" style="margin-top: 15px; color: #cbd5e1; font-weight: 600;"></p>
+                <p style="font-size: 1.1em;">Respuestas correctas: <strong id="correctCount" style="color: #AEF337;">0</strong>/5</p>
+                <p id="performanceMsg" style="margin-top: 15px; color: #B2C8CC; font-weight: 600;"></p>
             </div>
             
-            <div style="background: rgba(30, 41, 59, 0.7); padding: 20px; border-radius: 12px; margin: 20px 0; border: 1px solid rgba(255, 255, 255, 0.1);">
-                <h3 style="color: #38bdf8; margin-bottom: 15px;">📊 RESUMEN GENERAL</h3>
-                <p style="color: #cbd5e1; margin: 8px 0;"><strong>Total XP:</strong> <span id="totalXPResult">0</span></p>
-                <p style="color: #cbd5e1; margin: 8px 0;"><strong>Niveles Evaluables Completados:</strong> <span id="levelsCompletedResult">0/3</span></p>
-                <p style="color: #cbd5e1; margin: 8px 0;"><strong>Nivel de Perfil:</strong> <span id="avatarLevelResult">1</span></p>
+            <div style="background: rgba(18, 38, 43, 0.7); padding: 20px; border-radius: 12px; margin: 20px 0; border: 1px solid rgba(255, 255, 255, 0.1);">
+                <h3 style="color: #CDB4DB; margin-bottom: 15px;">📊 RESUMEN GENERAL</h3>
+                <p style="color: #B2C8CC; margin: 8px 0;"><strong>Total XP:</strong> <span id="totalXPResult">0</span></p>
+                <p style="color: #B2C8CC; margin: 8px 0;"><strong>Niveles Evaluables Completados:</strong> <span id="levelsCompletedResult">0/3</span></p>
+                <p style="color: #B2C8CC; margin: 8px 0;"><strong>Nivel de Perfil:</strong> <span id="avatarLevelResult">1</span></p>
             </div>
             
-            <div id="leaderboardResult" style="background: rgba(30, 41, 59, 0.7); padding: 20px; border-radius: 12px; margin: 25px 0; border: 1px solid rgba(255, 255, 255, 0.1);"></div>
+            <div id="leaderboardResult" style="background: rgba(18, 38, 43, 0.7); padding: 20px; border-radius: 12px; margin: 25px 0; border: 1px solid rgba(255, 255, 255, 0.1);"></div>
             
             <div class="buttons" style="margin-top: 30px;">
                 <button class="btn-secondary" onclick="backToMap()">← VOLVER AL MAPA</button>
@@ -797,11 +800,11 @@
                 
                 let badgeHTML = '';
                 if (!level.enabled) {
-                    badgeHTML = '<div class="badge" style="background: rgba(239,68,68,0.2); color:#f87171; border-color:rgba(239,68,68,0.3);">🔒 NO ENTRA</div>';
+                    badgeHTML = '<div class="badge" style="background: rgba(255,139,167,0.2); color:#FF8BA7; border-color:rgba(255,139,167,0.3);">🔒 NO ENTRA</div>';
                 } else if (isCompleted) {
-                    badgeHTML = '<div class="badge" style="background: rgba(16,185,129,0.2); color:#34d399; border-color:rgba(16,185,129,0.3);">👑 COMPLETADO</div>';
+                    badgeHTML = '<div class="badge" style="background: rgba(175,243,55,0.2); color:#AEF337; border-color:rgba(175,243,55,0.3);">👑 COMPLETADO</div>';
                 } else if (isLocked) {
-                    badgeHTML = '<div class="badge" style="background: rgba(100,116,139,0.2); color:#94a3b8; border-color:rgba(100,116,139,0.3);">🔒 BLOQUEADO</div>';
+                    badgeHTML = '<div class="badge" style="background: rgba(178,200,204,0.2); color:#B2C8CC; border-color:rgba(178,200,204,0.3);">🔒 BLOQUEADO</div>';
                 } else {
                     badgeHTML = '<div class="badge">▶️ JUGAR</div>';
                 }
@@ -809,14 +812,14 @@
                 card.innerHTML = `
                     <div class="level-icon">${level.icon}</div>
                     <div class="level-title">Nivel ${i}</div>
-                    <div style="color: #cbd5e1; margin: 8px 0; font-weight: 600; font-size: 0.95em;">${level.name}</div>
+                    <div style="color: #B2C8CC; margin: 8px 0; font-weight: 600; font-size: 0.95em;">${level.name}</div>
                     
                     ${level.enabled ? `
                     <div class="progress-bar-small">
                         <div class="progress-fill" style="width: ${progressPercent}%;"></div>
                     </div>
                     <div class="level-progress">${completedDiff}/3 dificultades<br>${badges}</div>
-                    ` : '<div style="color:#64748b; font-size:0.8em; margin: 15px 0;">Unidad fuera de temario</div>'}
+                    ` : '<div style="color:#B2C8CC; font-size:0.8em; margin: 15px 0;">Unidad fuera de temario</div>'}
                     
                     ${badgeHTML}
                 `;
@@ -837,17 +840,17 @@
         function showDifficultyScreen() {
             const diffScreen = document.createElement('div');
             diffScreen.innerHTML = `
-                <div style="background: rgba(30, 41, 59, 0.95); padding: 35px; border-radius: 16px; max-width: 480px; margin: 40px auto; border: 1px solid rgba(16, 185, 129, 0.4); text-align: center; box-shadow: 0 20px 40px rgba(0,0,0,0.5);">
-                    <h2 style="color: #f8fafc; margin-bottom: 10px;">⚔️ Elige Dificultad</h2>
-                    <p style="color: #94a3b8; margin-bottom: 25px; font-weight: 500;">${LEVELS[currentLevel].name}</p>
+                <div style="background: rgba(18, 38, 43, 0.95); padding: 35px; border-radius: 16px; max-width: 480px; margin: 40px auto; border: 1px solid rgba(175, 243, 55, 0.4); text-align: center; box-shadow: 0 20px 40px rgba(0,0,0,0.5);">
+                    <h2 style="color: #F4F7F6; margin-bottom: 10px;">⚔️ Elige Dificultad</h2>
+                    <p style="color: #B2C8CC; margin-bottom: 25px; font-weight: 500;">${LEVELS[currentLevel].name}</p>
                     
                     <button class="btn-success" onclick="startLevelWithDifficulty(1)" style="width: 100%; margin: 8px 0; padding: 14px;">
                         🟢 BÁSICO (+100 XP)
                     </button>
-                    <button class="btn-success" onclick="startLevelWithDifficulty(2)" style="width: 100%; margin: 8px 0; background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%); padding: 14px;">
+                    <button class="btn-success" onclick="startLevelWithDifficulty(2)" style="width: 100%; margin: 8px 0; background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%); color: #fff; padding: 14px;">
                         🟠 INTERMEDIO (+200 XP)
                     </button>
-                    <button class="btn-success" onclick="startLevelWithDifficulty(3)" style="width: 100%; margin: 8px 0; background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%); padding: 14px;">
+                    <button class="btn-success" onclick="startLevelWithDifficulty(3)" style="width: 100%; margin: 8px 0; background: linear-gradient(135deg, #FF8BA7 0%, #E65C7B 100%); color: #fff; padding: 14px;">
                         🔴 AVANZADO (+300 XP)
                     </button>
                     
@@ -899,7 +902,7 @@
             
             if (q.context) {
                 document.getElementById('caseContext').style.display = 'block';
-                document.getElementById('caseContext').innerHTML = `<strong style="color:#38bdf8;">📌 CASO DE ESTUDIO:</strong><br>${q.context}`;
+                document.getElementById('caseContext').innerHTML = `<strong style="color:#CDB4DB;">📌 CASO DE ESTUDIO:</strong><br>${q.context}`;
             } else {
                 document.getElementById('caseContext').style.display = 'none';
             }
@@ -1041,7 +1044,7 @@
         function updateLeaderboardDisplay() {
             const sorted = Object.values(players).sort((a, b) => b.xp - a.xp);
             const container = document.getElementById('leaderboardResult');
-            let html = '<h3 style="color: #38bdf8; margin-bottom: 15px;">🏆 RANKING DE JUGADORES</h3>';
+            let html = '<h3 style="color: #CDB4DB; margin-bottom: 15px;">🏆 RANKING DE JUGADORES</h3>';
             sorted.slice(0, 5).forEach((player, index) => {
                 let medal = '';
                 if (index === 0) medal = '🥇';
@@ -1049,9 +1052,9 @@
                 else if (index === 2) medal = '🥉';
                 else medal = '🎮';
                 html += `
-                    <div style="display: flex; justify-content: space-between; padding: 10px; border-bottom: 1px solid rgba(255,255,255,0.05); color: #cbd5e1;">
+                    <div style="display: flex; justify-content: space-between; padding: 10px; border-bottom: 1px solid rgba(255,255,255,0.05); color: #B2C8CC;">
                         <div><strong>${medal} #${index + 1} ${player.avatar} ${player.name}</strong></div>
-                        <div><strong style="color:#34d399;">${player.xp} XP</strong> (Niv. ${player.level})</div>
+                        <div><strong style="color:#AEF337;">${player.xp} XP</strong> (Niv. ${player.level})</div>
                     </div>
                 `;
             });
