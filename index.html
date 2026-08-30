@@ -3,1163 +3,600 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>⚔️ Costos II REPASO - Aventura Académica</title>
+    <title>Aventura de Contabilidad de Gestión</title>
     <style>
+        :root {
+            --bg-primary: #0f172a;
+            --bg-secondary: #1e293b;
+            --bg-card: #334155;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+            --accent: #38bdf8;
+            --accent-hover: #0284c7;
+            --success: #22c55e;
+            --error: #ef4444;
+            --warning: #f59e0b;
+        }
+
         * {
+            box-sizing: border-box;
             margin: 0;
             padding: 0;
-            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
         }
-        
+
         body {
-            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
-            background: #090d16;
-            background-image: 
-                radial-gradient(at 0% 0%, rgba(99, 102, 241, 0.15) 0px, transparent 50%),
-                radial-gradient(at 100% 100%, rgba(168, 85, 247, 0.15) 0px, transparent 50%);
+            background-color: var(--bg-primary);
+            color: var(--text-main);
             min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
             padding: 20px;
-            color: #f8fafc;
         }
-        
+
         .container {
-            max-width: 1000px;
-            margin: 0 auto;
-            background: rgba(15, 23, 42, 0.85);
-            backdrop-filter: blur(12px);
-            border-radius: 20px;
-            padding: 35px;
-            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6), 0 0 20px rgba(99, 102, 241, 0.2);
-            border: 1px solid rgba(255, 255, 255, 0.1);
-        }
-        
-        .header {
-            text-align: center;
-            margin-bottom: 35px;
-            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-            padding-bottom: 25px;
-        }
-        
-        .header h1 {
-            font-size: 2.8em;
-            background: linear-gradient(135deg, #a855f7 0%, #6366f1 100%);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            font-weight: 800;
-            letter-spacing: -0.5px;
-            margin-bottom: 8px;
-        }
-        
-        .header p {
-            color: #94a3b8;
-            font-size: 1.1em;
-        }
-        
-        .login-screen {
-            background: rgba(30, 41, 59, 0.7);
-            padding: 40px;
-            border-radius: 16px;
-            max-width: 480px;
-            margin: 40px auto;
-            border: 1px solid rgba(99, 102, 241, 0.3);
-            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
-        }
-        
-        .login-screen h2 {
-            color: #f8fafc;
-            text-align: center;
-            margin-bottom: 25px;
-            font-size: 1.8em;
-        }
-        
-        .form-group {
-            margin-bottom: 22px;
-        }
-        
-        .form-group label {
-            display: block;
-            color: #cbd5e1;
-            margin-bottom: 8px;
-            font-weight: 600;
-            font-size: 0.95em;
-        }
-        
-        .form-group input {
             width: 100%;
-            padding: 14px 16px;
-            border: 1px solid #334155;
-            border-radius: 10px;
-            font-size: 1em;
-            background: #0f172a;
-            color: #fff;
-            transition: all 0.3s ease;
+            max-width: 800px;
+            background-color: var(--bg-secondary);
+            border-radius: 16px;
+            padding: 30px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+            position: relative;
+            overflow: hidden;
         }
-        
-        .form-group input:focus {
-            outline: none;
-            border-color: #6366f1;
-            box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.3);
-        }
-        
-        .error-message {
-            color: #f87171;
-            background: rgba(239, 68, 68, 0.1);
-            padding: 10px;
-            border-radius: 8px;
-            text-align: center;
-            margin-bottom: 15px;
-            font-weight: 600;
-            border: 1px solid rgba(239, 68, 68, 0.2);
-        }
-        
-        .success-message {
-            color: #34d399;
-            background: rgba(16, 185, 129, 0.1);
-            padding: 10px;
-            border-radius: 8px;
-            text-align: center;
-            margin-bottom: 15px;
-            font-weight: 600;
-            border: 1px solid rgba(16, 185, 129, 0.2);
-        }
-        
+
         .screen {
             display: none;
+            animation: fadeIn 0.3s ease-in-out;
         }
-        
+
         .screen.active {
             display: block;
         }
-        
-        .player-info {
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        h1, h2, h3 {
+            margin-bottom: 20px;
+            color: var(--text-main);
+            text-align: center;
+        }
+
+        p {
+            color: var(--text-muted);
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+
+        /* Form Controls */
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            color: var(--text-main);
+        }
+
+        input[type="text"] {
+            width: 100%;
+            padding: 12px;
+            border-radius: 8px;
+            border: 1px solid var(--bg-card);
+            background-color: var(--bg-primary);
+            color: var(--text-main);
+            font-size: 16px;
+        }
+
+        .avatar-selection {
+            display: flex;
+            justify-content: space-around;
+            margin-bottom: 25px;
+        }
+
+        .avatar-option {
+            font-size: 2.5rem;
+            cursor: pointer;
+            border: 2px solid transparent;
+            border-radius: 50%;
+            padding: 10px;
+            transition: all 0.2s;
+        }
+
+        .avatar-option.selected {
+            border-color: var(--accent);
+            background-color: var(--bg-card);
+            transform: scale(1.1);
+        }
+
+        .btn {
+            background-color: var(--accent);
+            color: var(--bg-primary);
+            font-weight: bold;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+            cursor: pointer;
+            width: 100%;
+            font-size: 16px;
+            transition: background-color 0.2s;
+        }
+
+        .btn:hover {
+            background-color: var(--accent-hover);
+        }
+
+        .btn:disabled {
+            background-color: var(--bg-card);
+            color: var(--text-muted);
+            cursor: not-allowed;
+        }
+
+        /* Header / Stats */
+        .user-header {
             display: flex;
             justify-content: space-between;
             align-items: center;
-            background: linear-gradient(135deg, #1e1b4b 0%, #312e81 100%);
-            padding: 22px 30px;
-            border-radius: 16px;
-            margin-bottom: 30px;
-            border: 1px solid rgba(99, 102, 241, 0.4);
-            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            padding-bottom: 15px;
+            border-bottom: 1px solid var(--bg-card);
+            margin-bottom: 20px;
         }
-        
-        .player-stats {
+
+        .user-info {
             display: flex;
-            gap: 35px;
+            align-items: center;
+            gap: 10px;
         }
-        
-        .stat {
-            text-align: center;
-        }
-        
-        .stat-label {
-            color: #a5b4fc;
-            font-size: 0.8em;
-            font-weight: 700;
-            letter-spacing: 1px;
-        }
-        
-        .stat-value {
-            font-size: 1.8em;
-            font-weight: 800;
-            color: #ffffff;
-            margin-top: 2px;
-        }
-        
-        .avatar-display {
-            text-align: center;
-            font-size: 3.2em;
-            background: rgba(255, 255, 255, 0.05);
-            padding: 10px 20px;
-            border-radius: 16px;
-            border: 1px solid rgba(255, 255, 255, 0.1);
-        }
-        
-        button {
-            padding: 14px 28px;
-            font-size: 0.95em;
-            border: none;
-            background: linear-gradient(135deg, #6366f1 0%, #4f46e5 100%);
-            color: white;
+
+        .progress-bar-container {
+            width: 100%;
+            background-color: var(--bg-primary);
             border-radius: 10px;
-            cursor: pointer;
-            transition: all 0.25s ease;
-            font-weight: 700;
-            letter-spacing: 0.5px;
-            box-shadow: 0 4px 15px rgba(99, 102, 241, 0.4);
+            height: 12px;
+            margin-top: 5px;
+            overflow: hidden;
         }
-        
-        button:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 8px 25px rgba(99, 102, 241, 0.6);
+
+        .progress-bar {
+            height: 100%;
+            background-color: var(--accent);
+            width: 0%;
+            transition: width 0.3s;
         }
-        
-        .btn-success {
-            background: linear-gradient(135deg, #10b981 0%, #059669 100%);
-            box-shadow: 0 4px 15px rgba(16, 185, 129, 0.4);
-        }
-        
-        .btn-success:hover {
-            box-shadow: 0 8px 25px rgba(16, 185, 129, 0.6);
-        }
-        
-        .btn-secondary {
-            background: rgba(51, 65, 85, 0.8);
-            box-shadow: none;
-            border: 1px solid #475569;
-        }
-        
-        .btn-secondary:hover {
-            background: #475569;
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
-        }
-        
-        .map-container {
+
+        /* Level Grid */
+        .level-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-            gap: 20px;
-            margin: 30px 0;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
         }
-        
+
         .level-card {
-            background: rgba(30, 41, 59, 0.6);
-            padding: 24px;
-            border-radius: 16px;
-            border: 1px solid rgba(255, 255, 255, 0.08);
+            background-color: var(--bg-card);
+            border-radius: 12px;
+            padding: 20px;
             text-align: center;
             cursor: pointer;
-            transition: all 0.3s ease;
-            position: relative;
-            backdrop-filter: blur(5px);
+            transition: transform 0.2s;
+            border: 2px solid transparent;
         }
-        
+
         .level-card:hover:not(.locked) {
             transform: translateY(-5px);
-            border-color: #6366f1;
-            box-shadow: 0 10px 30px rgba(99, 102, 241, 0.25);
-            background: rgba(30, 41, 59, 0.9);
+            border-color: var(--accent);
         }
-        
-        .level-card.completed {
-            background: rgba(16, 185, 129, 0.1);
-            border-color: rgba(16, 185, 129, 0.4);
-        }
-        
+
         .level-card.locked {
-            opacity: 0.55;
+            opacity: 0.5;
             cursor: not-allowed;
-            background: rgba(15, 23, 42, 0.4);
-            border-color: rgba(255, 255, 255, 0.05);
         }
-        
-        .level-icon {
-            font-size: 2.8em;
-            margin-bottom: 12px;
-        }
-        
-        .level-title {
-            color: #38bdf8;
-            font-weight: 700;
-            margin-bottom: 8px;
-            font-size: 1.15em;
-        }
-        
-        .level-progress {
-            color: #94a3b8;
-            font-size: 0.85em;
-            margin: 12px 0;
-        }
-        
-        .badge {
-            display: inline-block;
-            background: rgba(99, 102, 241, 0.2);
-            color: #a5b4fc;
-            padding: 6px 14px;
-            border-radius: 20px;
-            font-size: 0.8em;
-            font-weight: 700;
-            margin-top: 8px;
-            border: 1px solid rgba(99, 102, 241, 0.3);
-        }
-        
-        .progress-bar-small {
-            background: #0f172a;
-            border-radius: 10px;
-            overflow: hidden;
-            height: 8px;
-            margin: 12px 0;
-            border: 1px solid rgba(255, 255, 255, 0.05);
-        }
-        
-        .progress-fill {
-            background: linear-gradient(90deg, #6366f1 0%, #a855f7 100%);
-            height: 100%;
-            width: 0%;
-            transition: width 0.4s ease;
-        }
-        
-        .question-header {
-            background: rgba(30, 41, 59, 0.8);
-            padding: 20px;
-            border-radius: 14px;
-            margin-bottom: 20px;
-            border: 1px solid rgba(255, 255, 255, 0.1);
-        }
-        
-        .question-meta {
-            display: flex;
-            justify-content: space-between;
-            flex-wrap: wrap;
-            gap: 15px;
-        }
-        
-        .meta-item {
-            text-align: center;
-        }
-        
-        .meta-label {
-            color: #94a3b8;
-            font-size: 0.8em;
-            font-weight: 700;
-        }
-        
-        .meta-value {
-            font-size: 1.5em;
-            font-weight: 800;
-            color: #38bdf8;
-        }
-        
-        .progress-bar {
-            width: 100%;
-            height: 10px;
-            background: #0f172a;
-            border-radius: 10px;
-            overflow: hidden;
-            margin-bottom: 25px;
-            border: 1px solid rgba(255, 255, 255, 0.05);
-        }
-        
-        .progress-fill-main {
-            height: 100%;
-            background: linear-gradient(90deg, #38bdf8 0%, #6366f1 100%);
-            width: 0%;
-            transition: width 0.4s ease;
-        }
-        
-        .case-context {
-            background: rgba(30, 41, 59, 0.7);
-            padding: 20px;
-            border-left: 4px solid #6366f1;
-            margin-bottom: 25px;
-            border-radius: 8px;
-            color: #e2e8f0;
-            line-height: 1.7;
-            font-size: 0.98em;
-        }
-        
-        .question-text {
-            font-size: 1.25em;
-            color: #f8fafc;
-            margin-bottom: 22px;
-            font-weight: 700;
-            line-height: 1.5;
-        }
-        
-        .difficulty-badge {
-            display: inline-block;
-            padding: 6px 14px;
-            border-radius: 20px;
-            font-weight: 700;
-            font-size: 0.85em;
-            margin-bottom: 15px;
-        }
-        
-        .difficulty-basic {
-            background: rgba(16, 185, 129, 0.2);
-            color: #34d399;
-            border: 1px solid rgba(16, 185, 129, 0.3);
-        }
-        
-        .difficulty-medium {
-            background: rgba(245, 158, 11, 0.2);
-            color: #fbbf24;
-            border: 1px solid rgba(245, 158, 11, 0.3);
-        }
-        
-        .difficulty-hard {
-            background: rgba(239, 68, 68, 0.2);
-            color: #f87171;
-            border: 1px solid rgba(239, 68, 68, 0.3);
-        }
-        
-        .options {
-            display: flex;
-            flex-direction: column;
-            gap: 12px;
-            margin-bottom: 25px;
-        }
-        
-        .option {
-            padding: 16px 20px;
-            border: 1px solid rgba(255, 255, 255, 0.1);
-            background: rgba(30, 41, 59, 0.5);
-            border-radius: 12px;
-            cursor: pointer;
-            transition: all 0.25s ease;
-            color: #cbd5e1;
-            font-weight: 500;
-        }
-        
-        .option:hover {
-            border-color: #6366f1;
-            background: rgba(99, 102, 241, 0.1);
-            color: #fff;
-            transform: translateX(4px);
-        }
-        
-        .option.selected {
-            border-color: #6366f1;
-            background: rgba(99, 102, 241, 0.2);
-            color: #fff;
-            box-shadow: 0 0 15px rgba(99, 102, 241, 0.3);
-        }
-        
-        .option.correct {
-            border-color: #10b981 !important;
-            background: rgba(16, 185, 129, 0.2) !important;
-            color: #34d399 !important;
-        }
-        
-        .option.incorrect {
-            border-color: #ef4444 !important;
-            background: rgba(239, 68, 68, 0.2) !important;
-            color: #f87171 !important;
-        }
-        
-        .explanation {
-            background: rgba(30, 41, 59, 0.9);
-            border: 1px solid #6366f1;
-            padding: 22px;
-            border-radius: 12px;
+
+        /* Quiz area */
+        .options-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 10px;
             margin: 20px 0;
-            display: none;
-            color: #e2e8f0;
-            line-height: 1.7;
         }
-        
-        .explanation.show {
-            display: block;
-        }
-        
-        .explanation h4 {
-            color: #38bdf8;
-            margin-bottom: 10px;
-            font-size: 1.1em;
-        }
-        
-        .explanation p {
-            color: #cbd5e1;
-            margin-bottom: 10px;
-        }
-        
-        .calculation {
-            background: #0f172a;
+
+        .option-btn {
+            background-color: var(--bg-card);
+            color: var(--text-main);
+            border: 1px solid transparent;
             padding: 15px;
             border-radius: 8px;
-            margin: 10px 0;
+            text-align: left;
+            cursor: pointer;
+            font-size: 15px;
+            transition: all 0.2s;
+        }
+
+        .option-btn:hover {
+            border-color: var(--accent);
+        }
+
+        .option-btn.correct {
+            background-color: var(--success);
+            color: white;
+        }
+
+        .option-btn.wrong {
+            background-color: var(--error);
+            color: white;
+        }
+
+        .feedback-box {
+            background-color: var(--bg-primary);
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 15px;
+            display: none;
+        }
+
+        .calculation-box {
+            background-color: #00000033;
+            padding: 10px;
             font-family: monospace;
-            color: #38bdf8;
-            border-left: 3px solid #6366f1;
-        }
-        
-        .buttons {
-            display: flex;
-            gap: 15px;
-            margin-top: 25px;
-            justify-content: center;
-            flex-wrap: wrap;
-        }
-        
-        .score-box {
-            background: rgba(30, 41, 59, 0.8);
-            border: 1px solid rgba(99, 102, 241, 0.3);
-            padding: 30px;
-            border-radius: 16px;
-            margin: 20px 0;
-            text-align: center;
-        }
-        
-        .score-number {
-            font-size: 3.2em;
-            font-weight: 800;
-            color: #38bdf8;
-            margin: 10px 0;
-        }
-        
-        .medal {
-            font-size: 4em;
-            margin: 15px 0;
-            text-align: center;
-            animation: bounce 0.6s ease infinite;
-        }
-        
-        @keyframes bounce {
-            0%, 100% { transform: translateY(0); }
-            50% { transform: translateY(-15px); }
-        }
-        
-        @media (max-width: 700px) {
-            .container {
-                padding: 20px;
-            }
-            
-            .header h1 {
-                font-size: 2em;
-            }
-            
-            .player-info {
-                flex-direction: column;
-                gap: 20px;
-            }
-            
-            .player-stats {
-                width: 100%;
-                justify-content: space-around;
-            }
-            
-            .map-container {
-                grid-template-columns: 1fr;
-            }
+            border-radius: 4px;
+            margin-top: 10px;
+            white-space: pre-line;
         }
     </style>
 </head>
 <body>
-    <div class="container">
-        <div class="header">
-            <h1>⚔️ COSTOS II RPG</h1>
-            <p>Aventura Académica - Domina la gestión para convertirte en Maestro de Costos</p>
-        </div>
+
+<div class="container">
+    <!-- Pantalla Login -->
+    <div id="login-screen" class="screen active">
+        <h1>Contabilidad de Gestión</h1>
+        <p style="text-align: center;">Configura tu perfil para comenzar el entrenamiento.</p>
         
-        <div class="screen active" id="loginScreen">
-            <div class="login-screen">
-                <h2>🎮 Perfil de Jugador</h2>
-                <div id="errorMsg" class="error-message" style="display:none;"></div>
-                <div id="successMsg" class="success-message" style="display:none;"></div>
-                
-                <div class="form-group">
-                    <label>Nombre de Estudiante:</label>
-                    <input type="text" id="playerName" placeholder="Ej: Guada" maxlength="20">
-                </div>
-                
-                <div class="form-group">
-                    <label>Elige tu Avatar:</label>
-                    <div style="display: flex; gap: 10px; justify-content: center; margin-top: 10px;">
-                        <button onclick="selectAvatar('⚔️')" class="btn-secondary" style="font-size: 1.5em; padding: 10px;">⚔️</button>
-                        <button onclick="selectAvatar('🧙')" class="btn-secondary" style="font-size: 1.5em; padding: 10px;">🧙</button>
-                        <button onclick="selectAvatar('🗡️')" class="btn-secondary" style="font-size: 1.5em; padding: 10px;">🗡️</button>
-                        <button onclick="selectAvatar('🛡️')" class="btn-secondary" style="font-size: 1.5em; padding: 10px;">🛡️</button>
-                        <button onclick="selectAvatar('👨‍💼')" class="btn-secondary" style="font-size: 1.5em; padding: 10px;">👨‍💼</button>
-                    </div>
-                    <div style="text-align: center; margin-top: 15px; color: #a5b4fc; font-weight: bold;">
-                        Avatar seleccionado: <span id="selectedAvatar">⚔️</span>
-                    </div>
-                </div>
-                
-                <button class="btn-success" onclick="loginPlayer()" style="width: 100%; margin-top: 20px;">INGRESAR AL JUEGO</button>
-            </div>
+        <div class="form-group">
+            <label for="username">Nombre de Usuario:</label>
+            <input type="text" id="username" placeholder="Escribe tu nombre..." autocomplete="off">
         </div>
-        
-        <div class="screen" id="mapScreen">
-            <div class="player-info">
-                <div class="player-stats">
-                    <div class="stat">
-                        <div class="stat-label">JUGADOR</div>
-                        <div class="stat-value" id="playerDisplayName">-</div>
-                    </div>
-                    <div class="stat">
-                        <div class="stat-label">EXPERIENCIA</div>
-                        <div class="stat-value" id="playerXP">0 XP</div>
-                    </div>
-                    <div class="stat">
-                        <div class="stat-label">NIVEL</div>
-                        <div class="stat-value" id="playerLevel">1</div>
-                    </div>
-                    <div class="stat">
-                        <div class="stat-label">PROGRESO</div>
-                        <div class="stat-value" id="playerProgress">0/3</div>
-                    </div>
-                </div>
-                <div class="avatar-display" id="playerAvatar">⚔️</div>
-            </div>
-            
-            <h2 style="color: #f8fafc; margin: 30px 0 15px 0; text-align: center; font-size: 1.5em;">SELECCIONA UN NIVEL</h2>
-            
-            <div class="map-container" id="levelMap"></div>
-            
-            <button class="btn-secondary" onclick="logoutPlayer()" style="width: 100%; margin-top: 30px;">CERRAR SESIÓN</button>
+
+        <label>Elige tu Avatar:</label>
+        <div class="avatar-selection">
+            <div class="avatar-option selected" data-avatar="📊">📊</div>
+            <div class="avatar-option" data-avatar="📈">📈</div>
+            <div class="avatar-option" data-avatar="💼">💼</div>
+            <div class="avatar-option" data-avatar="🧠">🧠</div>
         </div>
-        
-        <div class="screen" id="questionScreen">
-            <div class="question-header">
-                <div class="question-meta">
-                    <div class="meta-item">
-                        <div class="meta-label">NIVEL</div>
-                        <div class="meta-value" id="currentLevelDisplay">1</div>
-                    </div>
-                    <div class="meta-item">
-                        <div class="meta-label">PREGUNTA</div>
-                        <div class="meta-value" id="questionNumber">1/5</div>
-                    </div>
-                    <div class="meta-item">
-                        <div class="meta-label">RECOMPENSA</div>
-                        <div class="meta-value" id="levelXP">0 XP</div>
-                    </div>
+
+        <button class="btn" onclick="iniciarSesion()">Iniciar Aventura</button>
+    </div>
+
+    <!-- Pantalla Dashboard / Niveles -->
+    <div id="dashboard-screen" class="screen">
+        <div class="user-header">
+            <div class="user-info">
+                <span id="display-avatar" style="font-size: 2rem;">📊</span>
+                <div>
+                    <h3 id="display-username" style="margin:0; text-align:left;">Usuario</h3>
+                    <small id="display-level" style="color: var(--accent);">Nivel 1 - Novato</small>
                 </div>
             </div>
-            
-            <div class="progress-bar">
-                <div class="progress-fill-main" id="progressFill"></div>
-            </div>
-            
-            <div id="difficultyDisplay" style="text-align: center; margin-bottom: 15px;"></div>
-            <div id="caseContext" class="case-context" style="display:none;"></div>
-            <div class="question-text" id="questionText"></div>
-            <div class="options" id="optionsContainer"></div>
-            
-            <div class="explanation" id="explanation">
-                <h4>💡 EXPLICACIÓN TÉCNICA</h4>
-                <p id="explanationText"></p>
-                <div id="calculationSteps"></div>
-            </div>
-            
-            <div class="buttons">
-                <button class="btn-secondary" onclick="backToMap()">← VOLVER</button>
-                <button class="btn-success" id="submitBtn" onclick="submitAnswer()">RESPONDER</button>
-                <button onclick="nextQuestion()" id="nextBtn" style="display:none;">SIGUIENTE →</button>
+            <div style="text-align: right;">
+                <span id="display-xp" style="font-weight: bold; font-size: 1.2rem;">0 XP</span>
+                <div class="progress-bar-container" style="width: 100px;">
+                    <div id="xp-bar" class="progress-bar"></div>
+                </div>
             </div>
         </div>
-        
-        <div class="screen" id="resultsScreen">
-            <h2 id="levelResultTitle" style="color: #f8fafc; text-align: center; font-size: 2em; margin-bottom: 20px;">¡NIVEL COMPLETADO!</h2>
-            <div class="medal" id="medalDisplay">🎉</div>
-            
-            <div class="score-box">
-                <div style="color: #94a3b8; font-weight: 700;">EXPERIENCIA OBTENIDA</div>
-                <div class="score-number" id="finalScore">0 XP</div>
-                <p style="font-size: 1.1em;">Respuestas correctas: <strong id="correctCount" style="color: #34d399;">0</strong>/5</p>
-                <p id="performanceMsg" style="margin-top: 15px; color: #cbd5e1; font-weight: 600;"></p>
-            </div>
-            
-            <div style="background: rgba(30, 41, 59, 0.7); padding: 20px; border-radius: 12px; margin: 20px 0; border: 1px solid rgba(255, 255, 255, 0.1);">
-                <h3 style="color: #38bdf8; margin-bottom: 15px;">📊 RESUMEN GENERAL</h3>
-                <p style="color: #cbd5e1; margin: 8px 0;"><strong>Total XP:</strong> <span id="totalXPResult">0</span></p>
-                <p style="color: #cbd5e1; margin: 8px 0;"><strong>Niveles Evaluables Completados:</strong> <span id="levelsCompletedResult">0/3</span></p>
-                <p style="color: #cbd5e1; margin: 8px 0;"><strong>Nivel de Perfil:</strong> <span id="avatarLevelResult">1</span></p>
-            </div>
-            
-            <div id="leaderboardResult" style="background: rgba(30, 41, 59, 0.7); padding: 20px; border-radius: 12px; margin: 25px 0; border: 1px solid rgba(255, 255, 255, 0.1);"></div>
-            
-            <div class="buttons" style="margin-top: 30px;">
-                <button class="btn-secondary" onclick="backToMap()">← VOLVER AL MAPA</button>
-                <button class="btn-success" id="nextLevelBtn" style="display:none;" onclick="goToNextLevel()">SIGUIENTE DIFICULTAD →</button>
-            </div>
+
+        <h2>Selecciona un Nivel</h2>
+        <div class="level-grid" id="level-grid">
+            <!-- Renderizado dinámico de niveles -->
+        </div>
+        <button class="btn" style="margin-top: 20px; background-color: var(--bg-card);" onclick="cerrarSesion()">Cerrar Sesión</button>
+    </div>
+
+    <!-- Pantalla Quiz -->
+    <div id="quiz-screen" class="screen">
+        <div class="user-header">
+            <button onclick="volverDashboard()" style="background:none; border:none; color:var(--accent); cursor:pointer; font-weight:bold;">← Volver</button>
+            <span id="quiz-level-title" style="font-weight: bold;">Nivel X</span>
+            <span id="quiz-progress">1 / 5</span>
+        </div>
+
+        <h3 id="question-text" style="text-align: left; margin-top: 10px;">Pregunta...</h3>
+        <div class="options-grid" id="options-container">
+            <!-- Renderizado dinámico de opciones -->
+        </div>
+
+        <div id="feedback-box" class="feedback-box">
+            <div id="feedback-text"></div>
+            <div id="calculation-text" class="calculation-box"></div>
+            <button class="btn" id="next-btn" style="margin-top: 15px;" onclick="siguientePregunta()">Siguiente Pregunta</button>
         </div>
     </div>
-    
-    <script>
-        // ==================== PREGUNTAS PRACTICAS ====================
-        const PREGUNTAS_PRACTICAS = {
-            1: {
-                1: [
-                    {context:"EMPRESA 'TEXTIL ARGENTINA' - Presupuesta 50,000 u. Inv. inicial: 3,000 u. Inv. final: 8,000 u.",text:"¿Cuántas unidades debe PRODUCIR?",options:["a) 50,000 u","b) 55,000 u","c) 45,000 u","d) 58,000 u"],correct:1,explanation:"Unidades a Producir = 50,000 + 8,000 - 3,000 = 55,000 unidades.",calculation:"Ventas: 50,000\n+ Inv. final: 8,000\n- Inv. inicial: 3,000\n= 55,000 u"},
-                    {context:"EMPRESA 'PANIFICADORA DEL SUR'",text:"¿Cuál es el 'HILO CONDUCTOR' del presupuesto integral?",options:["a) Costos fijos","b) PRESUPUESTO DE VENTAS (unidades)","c) Presupuesto de caja","d) Inversión"],correct:1,explanation:"El PRESUPUESTO DE VENTAS en UNIDADES es fundamental.",calculation:"Unidades → Producción\n→ Materiales, MOD, CIF"},
-                    {context:"EMPRESA 'MUEBLES CÓRDOBA'",text:"¿Cuál es la diferencia entre presupuestos operativos y financieros?",options:["a) Operativos=ingresos","b) Operativos=devengado, Financieros=percibido","c) No hay diferencia","d) Operativos=mensuales"],correct:1,explanation:"OPERATIVOS: Devengado (resultado). FINANCIEROS: Percibido (flujo efectivo).",calculation:"Operativos → ER\nFinancieros → Caja"},
-                    {context:"EMPRESA 'CONFECCIONES LUXE' - Costo real $220K, Presupuestado $200K",text:"¿Cuál es la VARIACIÓN?",options:["a) $20,000 Favorable","b) $20,000 Desfavorable","c) Neutral","d) $10,000"],correct:1,explanation:"Variación = $220K - $200K = $20K DESFAVORABLE.",calculation:"Costo real > Costo presup\n= DESFAVORABLE"},
-                    {context:"FÁBRICA 'ACEROS'",text:"¿Cuándo una variación es DESFAVORABLE?",options:["a) Costo muy alto","b) AUMENTA costos O REDUCE ingresos","c) Presupuesto pequeño","d) Siempre"],correct:1,explanation:"DESFAVORABLE: Reduce utilidad.",calculation:"D = Utilidad baja\nF = Utilidad sube"}
-                ],
-                2: [
-                    {context:"EMPRESA 'BEBIDAS PREMIUM' - Presupuesta 60,000 litros, CMg $2.50. Vende 50,000 litros.",text:"¿IMPACTO por volumen menor?",options:["a) $15,000 D","b) $25,000 D","c) $25,000 F","d) $50,000 D"],correct:1,explanation:"10,000 litros × $2.50 = $25,000 DESFAVORABLE.",calculation:"Dif: 60K - 50K = 10K\n× $2.50 = $25,000 D"},
-                    {context:"DISTRIBUIDORA 'LOGÍSTICA' - Compra $500K. Paga 50% contado, 50% en 30 días.",text:"¿FLUJO DE EFECTIVO en presupuestación?",options:["a) $500,000","b) $250,000","c) $750,000","d) $0"],correct:1,explanation:"Solo el 50% se paga este mes.",calculation:"Presup: $500K\nCaja (50%): $250K"},
-                    {context:"EMPRESA 'CONFECCIONES' - CF $400K, CMg $30/u, Presupuesto 20,000 u",text:"¿PUNTO DE EQUILIBRIO?",options:["a) 10,000 u","b) 13,333 u","c) 16,667 u","d) 20,000 u"],correct:1,explanation:"PE = $400,000 ÷ $30 = 13,333 unidades.",calculation:"PE = $400K ÷ $30\n = 13,333 u"},
-                    {context:"FÁBRICA 'ACEROS' - Variación de cantidad en MOD",text:"¿RESPONSABLE?",options:["a) Gerente Compras","b) JEFE DE PLANTA","c) Gerente Ventas","d) Controller"],correct:1,explanation:"JEFE DE PLANTA controla productividad y capacitación.",calculation:"Cantidad → Jefe Planta\nPrecio → Gerente Compras"},
-                    {context:"PANADERÍA - Consumo 20,000 kg. Inv. inicial 1,500 kg. Inv. final 2,500 kg.",text:"¿COMPRA DE HARINA?",options:["a) 18,000 kg","b) 19,000 kg","c) 21,000 kg","d) 23,000 kg"],correct:2,explanation:"20,000 + 2,500 - 1,500 = 21,000 kg.",calculation:"Compra = 20K + 2.5K - 1.5K\n = 21,000 kg"}
-                ],
-                3: [
-                    {context:"TEXTIL - Venta real $1.2M vs Presup $1M. Costo variable real 65% vs Presup 60%. CF real $200K vs $180K",text:"¿VARIACIÓN DE UTILIDAD OPERATIVA?",options:["a) +$20,000 F","b) -$20,000 D","c) $0","d) +$50,000 F"],correct:1,explanation:"Utilidad Presupuestada = $1M - $600K - $180K = $220K. Real = $1.2M - $780K - $200K = $220K. Variación $0.",calculation:"Presup: $220K\nReal: $220K\nVar: $0"},
-                    {context:"FÁBRICA 'AUTO-PARTES' - Modifica presupuesto a mitad de año por inflación (30% -> 60%)",text:"¿Qué TIPO de presupuesto aplica?",options:["a) Estático","b) PRESUPUESTO FLEXIBLE / REVISADO","c) Base Cero","d) Kaizen"],correct:1,explanation:"Se requiere ajustar la base por cambios en variables macroeconómicas.",calculation:"Ajuste por inflación\n= Presupuesto Flexible"},
-                    {context:"EMPRESA 'ELECTRO' - Presupuesto Base Cero (PBC)",text:"¿CARACTERÍSTICA PRINCIPAL?",options:["a) Suma % año anterior","b) JUSTIFICA CADA GASTO desde cero","c) Solo para ventas","d) No usa costos fijos"],correct:1,explanation:"PBC exige justificar todo requerimiento de recursos desde una base cero.",calculation:"Sin arrastre histórico\nJustificación total"},
-                    {context:"LÁCTEOS - Producción real 45,000 u. Presupuestado 50,000 u. Costo fijo total $500K.",text:"¿VARIACIÓN DE VOLUMEN de CF?",options:["a) $0","b) $50,000 D","c) $50,000 F","d) $25,000 D"],correct:1,explanation:"Subutilización de capacidad instalada genera variación desfavorable por menor absorción.",calculation:"Subabsorción\n= (50K - 45K) * Tasa CF"},
-                    {context:"CONSULTORA - Presupuesto de Tesorería proyecta déficit en Mes 3",text:"¿MEDIDA PREVENTIVA recomendada?",options:["a) Reducir ventas","b) Negociar línea de crédito o adelantar cobros","c) Aumentar CF","d) No hacer nada"],correct:1,explanation:"El presupuesto financiero anticipa brechas de liquidez para gestionarlas anticipadamente.",calculation:"Déficit proyectado\n→ Financiamiento previo"}
-                ]
-            },
-            2: {
-                1: [
-                    {context:"FÁBRICA 'PLÁSTICOS' - Estándar: 2 kg/u a $10/kg. Real: 2.2 kg/u a $10/kg para 1,000 u.",text:"¿VARIACIÓN EFICIENCIA/CANTIDAD?",options:["a) $2,000 F","b) $2,000 D","c) $0","d) $1,000 D"],correct:1,explanation:"(2.2 - 2.0) kg × 1,000 u × $10/kg = $2,000 Desfavorable.",calculation:"(2,200 kg - 2,000 kg) × $10\n= $2,000 D"},
-                    {context:"EMPRESA 'QUÍMICA'",text:"¿Qué representa un COSTO ESTÁNDAR?",options:["a) El costo histórico","b) El costo QUE DEBERÍA SER en condiciones eficientes","c) El precio de mercado","d) Un promedio"],correct:1,explanation:"El costo estándar es un patrón de medida de eficiencia técnica y económica.",calculation:"Costo Objetivo = Estándar"},
-                    {context:"MECÁNICA - Estándar: 3 hrs MOD/u. Real: 2.8 hrs MOD/u.",text:"¿EFICIENCIA DE MANO DE OBRA?",options:["a) Desfavorable","b) FAVORABLE","c) Neutra","d) No computable"],correct:1,explanation:"Se usaron menos horas que las presupuestadas por unidad.",calculation:"Real (2.8) < Estándar (3.0)\n= FAVORABLE"},
-                    {context:"TEXTIL - Precio estándar $5/m. Precio real $4.5/m. Compra: 5,000 m.",text:"¿VARIACIÓN PRECIO?",options:["a) $2,500 D","b) $2,500 F","c) $500 F","d) $500 D"],correct:1,explanation:"($4.5 - $5.0) × 5,000 m = $2,500 Favorable.",calculation:"($4.50 - $5.00) × 5,000\n= -$2,500 (F)"},
-                    {context:"FÁBRICA - Tarifa real MOD $12/hr. Tarifa estándar $10/hr. Horas reales: 1,000 hrs.",text:"¿VARIACIÓN TARIFA?",options:["a) $2,000 F","b) $2,000 D","c) $10,000 D","d) $1,000 F"],correct:1,explanation:"($12 - $10) × 1,000 hrs = $2,000 Desfavorable.",calculation:"($12 - $10) × 1,000\n= $2,000 D"}
-                ],
-                2: [
-                    {context:"METALÚRGICA - Horas presup. 10,000. Horas reales 9,500. CIF Fijos presup. $100K. CIF Fijos reales $102K.",text:"¿VARIACIÓN PRESUPUESTO DE CIF FIJOS?",options:["a) $2,000 D","b) $2,000 F","c) $5,000 D","d) $7,000 D"],correct:0,explanation:"Real ($102K) - Presupuestado ($100K) = $2,000 Desfavorable.",calculation:"$102,000 - $100,000\n= $2,000 D"},
-                    {context:"EMPRESA 'CALZADO' - Estándar Cuero: 1.5 m² a $20/m². Real: 1,400 m² a $22/m² para producir 1,000 pares.",text:"¿VARIACIÓN PRECIO Y CANTIDAD?",options:["a) P: $2,800 D, C: $2,000 F","b) P: $2,000 F, C: $2,800 D","c) P: $1,000 D, C: $1,000 F","d) P: $0, C: $0"],correct:0,explanation:"Var Precio: ($22-$20)*1,400 = $2,800 D. Var Cantidad: (1,400 - 1,500)*$20 = -$2,000 F.",calculation:"Var P = $2,800 D\nVar C = $2,000 F"},
-                    {context:"ALIMENTICIA - Mezcla de MP: Estándar A=60%, B=40%. Real A=50%, B=50%. MP 'B' es más costosa.",text:"¿IMPACTO DE VARIACIÓN MEZCLA?",options:["a) Favorable","b) DESFAVORABLE","c) Sin impacto","d) Solo en volumen"],correct:1,explanation:"Aumentó la proporción de la materia prima más cara.",calculation:"Mayor % MP cara\n= Var Mezcla D"},
-                    {context:"FÁBRICA - Estándar MOD: 2 hrs a $15/hr. Real: 2.1 hrs a $14/hr.",text:"¿VARIACIÓN TOTAL MOD por unidad?",options:["a) $0.60 F","b) $0.60 D","c) $1.00 D","d) $0.40 F"],correct:0,explanation:"Costo Estándar/u = 2 * 15 = $30. Costo Real/u = 2.1 * 14 = $29.40. Dif = $0.60 Favorable.",calculation:"Estándar: $30.00\nReal: $29.40\nVar Total: $0.60 F"},
-                    {context:"FÁBRICA - Tasa de aplicación de CIF basada en Hs Hombre.",text:"¿Si aumenta la eficiencia de la mano de obra?",options:["a) Aumenta CIF aplicado","b) Disminuye CIF aplicado","c) No cambia","d) Faltan datos"],correct:1,explanation:"Al usar menos horas, se aplican menos CIF a la producción.",calculation:"Menos horas real\n→ Menor CIF aplicado"}
-                ],
-                3: [
-                    {context:"EMPRESA 'INDUSTRIAL' - Análisis 3 Variaciones de CIF: Presupuesto, Eficiencia, Capacidad.",text:"¿Qué mide la VARIACIÓN CAPACIDAD?",options:["a) Desperdicio de material","b) Utilización de la capacidad instalada fija","c) Precio de insumos","d) Salarios de supervisores"],correct:1,explanation:"La variación capacidad/volumen refleja la sub o sobre-absorción de costos fijos.",calculation:"(Hs Presup - Hs Estándar en Prod. Real) × Tasa Fija"},
-                    {context:"FÁBRICA DE MOTORES - Producción real 800 u. Presupuestado 1,000 u. Horas est/u = 5. Tasa CIF Fijo = $4/hr.",text:"¿VARIACIÓN CAPACIDAD?",options:["a) $4,000 D","b) $4,000 F","c) $8,000 D","d) $8,000 F"],correct:0,explanation:"Hs Presup = 5,000. Hs Aplicadas = 800 * 5 = 4,000. Dif = (5,000 - 4,000) * $4 = $4,000 Desfavorable por subabsorción.",calculation:"(5,000 - 4,000) × $4\n= $4,000 D"},
-                    {context:"EMPRESA 'ENVASE' - Scrap/Mermas por encima de la tolerancia estándar",text:"¿A qué cuenta se imputer la variación anormal?",options:["a) Mayor costo de producto terminado","b) Resultado del ejercicio (Pérdida)","c) Activo Fijo","d) Pasivo"],correct:1,explanation:"Ineficiencias extraordinarias o desperdicios no tolerados van a R-.",calculation:"Mermas Anormales\n→ Resultado del Período"},
-                    {context:"FÁBRICA - Sistema de Costeo Absorvente vs Variable bajo Costo Estándar",text:"¿Dónde se registran las variaciones en el Estado de Resultados?",options:["a) Ajustando el Costo de Mercaderías Vendidas","b) No se registran","c) En el Patrimonio Neto","d) Como Ingreso Bruto"],correct:0,explanation:"Las variaciones de la producción vendida se descargan en el CMV para llevarlo a valor real.",calculation:"CMV Estándar +/- Variaciones\n= CMV Real"},
-                    {context:"QUÍMICA - Variación Rendimiento de Materiales",text:"¿Cuándo surge?",options:["a) Cuando cambia el precio","b) Cuando el insumo total obtenido difiere del peso/volumen esperado de la mezcla","c) Por horas extras","d) Por fletes"],correct:1,explanation:"El rendimiento evalúa la cantidad física final obtenida del proceso químico vs formulación.",calculation:"Entrada MP vs Salida Producto"}
-                ]
-            },
-            3: {
-                1: [
-                    {context:"EMPRESA 'COMERCIAL' - Precio Venta $100, Costo Variable $60, Costos Fijos $200,000.",text:"¿PUNTO DE EQUILIBRIO en Unidades?",options:["a) 2,000 u","b) 3,333 u","c) 5,000 u","d) 8,000 u"],correct:2,explanation:"Margen de Contribución Unitario = $100 - $60 = $40. PE = $200,000 / $40 = 5,000 unidades.",calculation:"MCU = $100 - $60 = $40\nPE = $200,000 / $40 = 5,000 u"},
-                    {context:"EMPRESA 'MUEBLES'",text:"¿Qué es el MARGEN DE CONTRIBUCIÓN?",options:["a) Ventas - Costos Fijos","b) VENTAS - COSTOS VARIABLES","c) Utilidad Neta","d) Precio * Cantidad"],correct:1,explanation:"Es el excedente para cubrir Costos Fijos y generar Utilidad.",calculation:"MC = Ingresos - Costos Variables"},
-                    {context:"DISTRIBUIDORA - Ventas Actuales 10,000 u. Punto de Equilibrio 7,000 u.",text:"¿MARGEN DE SEGURIDAD?",options:["a) 30%","b) 3,000 u (30%)","c) 70%","d) 17,000 u"],correct:1,explanation:"MS = Ventas Actuales - PE = 10,000 - 7,000 = 3,000 u (30%).",calculation:"MS = 10,000 - 7,000\n= 3,000 u (30%)"},
-                    {context:"FÁBRICA - Si los Costos Fijos AUMENTAN...",text:"¿Qué sucede con el Punto de Equilibrio?",options:["a) Disminuye","b) AUMENTA","c) Permanece igual","d) Se vuelve cero"],correct:1,explanation:"Se requieren más ventas para cubrir una estructura fija mayor.",calculation:"Mayor CF → Mayor PE"},
-                    {context:"SERVICIOS - Ratio de Margen de Contribución = 40%. Costos Fijos $80,000.",text:"¿PUNTO DE EQUILIBRIO en PESOS?",options:["a) $200,000","b) $320,000","c) $80,000","d) $120,000"],correct:0,explanation:"PE ($) = CF / Ratio MC = $80,000 / 0.40 = $200,000.",calculation:"PE ($) = $80,000 / 0.40\n= $200,000"}
-                ],
-                2: [
-                    {context:"EMPRESA MULTIPRODUCTO - Prod A: MC $20 (60% mezcla), Prod B: MC $50 (40% mezcla). CF = $320,000.",text:"¿PUNTO DE EQUILIBRIO PONDERADO en Unidades Totales?",options:["a) 10,000 u","b) 8,000 u","c) 12,000 u","d) 6,400 u"],correct:0,explanation:"MCU Ponderado = (20*0.6) + (50*0.4) = 12 + 20 = $32. PE = 320,000 / 32 = 10,000 unidades.",calculation:"MC Ponderado = $32\nPE = $320K / $32 = 10,000 u"},
-                    {context:"EMPRESA 'IND' - Utilidad Objetivo deseada = $60,000. CF = $120,000. MCU = $30. Tax = 0%.",text:"¿Ventas requeridas en UNIDADES?",options:["a) 4,000 u","b) 6,000 u","c) 2,000 u","d) 8,000 u"],correct:1,explanation:"Unidades = (CF + Utilidad Target) / MCU = (120,000 + 60,000) / 30 = 6,000 u.",calculation:"Unidades = $180,000 / $30\n= 6,000 u"},
-                    {context:"TECNOLÓGICA - Apalancamiento Operativo (GAO) = 4. Ventas aumentan 10%.",text:"¿Porcentaje de incremento en la UTILIDAD OPERATIVA?",options:["a) 10%","b) 40%","c) 4%","d) 25%"],correct:1,explanation:"% Δ Utilidad = GAO * % Δ Ventas = 4 * 10% = 40%.",calculation:"4 × 10% = 40%"},
-                    {context:"TEXTIL - Precio $200, CV $120, CF $300,000. Impuesto a las ganancias = 30%. Utilidad Neta deseada = $70,000.",text:"¿UNIDADES a vender?",options:["a) 5,000 u","b) 4,000 u","c) 3,750 u","d) 6,000 u"],correct:0,explanation:"Utilidad Antes Imp. = 70,000 / (1-0.3) = $100,000. Q = (300,000 + 100,000) / (200-120) = 400,000 / 80 = 5,000 u.",calculation:"UAI = $100,000\nQ = $400K / $80 = 5,000 u"},
-                    {context:"EMPRESA - Alto Grado de Apalancamiento Operativo (GAO)",text:"¿Qué indica sobre su estructura de costos?",options:["a) Predominio de Costos Variables","b) PREDOMINIO DE COSTOS FIJOS","c) Bajos costos totales","d) Alto margen de seguridad"],correct:1,explanation:"Un alto GAO significa mayor proporción de costos fijos, aumentando el riesgo pero potenciando utilidades a mayor volumen.",calculation:"Estructura Fija Alta = GAO Alto"}
-                ],
-                3: [
-                    {context:"EMPRESA 'BIENESTAR' - Vende 2 productos (A y B). Si la mezcla cambia desplazándose hacia el producto con MENOR Margen de Contribución...",text:"¿Qué ocurre con el Punto de Equilibrio Global?",options:["a) Disminuye","b) AUMENTA","c) Permanece constante","d) Se vuelve negativo"],correct:1,explanation:"Al caer el MCU promedio ponderado, se necesitan vender más unidades totales para cubrir la misma estructura fija.",calculation:"Menor MC Promedio\n→ Mayor PE Global"},
-                    {context:"MODELO CVU - Supuestos restrictivos del modelo tradicional",text:"¿Cuál de los siguientes es un SUPUESTO del modelo?",options:["a) El precio varía según el volumen","b) Los costos variables unitarios cambian por economías de escala","c) El comportamiento de ingresos y costos es LINEAL en el rango relevante","d) Existen inventarios finales crecientes"],correct:2,explanation:"El análisis CVU asume linealidad en ingresos y costos dentro del rango relevante de actividad.",calculation:"Linealidad = Rango Relevante"},
-                    {context:"EMPRESA 'METAL' - Punto de Cierre Financiero (PE de Caja)",text:"¿Diferencia con el Punto de Equilibrio Económico?",options:["a) Excluye Costos Variables","b) EXCLUYEN ERGOGACIONES NO DESEMBOLSABLES (ej. Depreciaciones)","c) Incluye Utilidad Deseada","d) Es siempre mayor"],correct:1,explanation:"El punto de cierre evalúa el volumen para no incurrir en déficit monetario, descartando costos no erogables.",calculation:"PE Caja = (CF - Depreciaciones) / MCU"},
-                    {context:"EMPRESA - Ventas $1,000,000, CV $600,000, CF $300,000. Utilidad $100,000.",text:"¿Calcular el GRADO DE APALANCAMIENTO OPERATIVO (GAO)?",options:["a) 4.0","b) 2.5","c) 3.0","d) 1.5"],correct:0,explanation:"GAO = Margen de Contribución / Utilidad Operativa = ($1,000,000 - $600,000) / $100,000 = $400,000 / $100,000 = 4.0.",calculation:"MC = $400,000\nUtilidad = $100,000\nGAO = 4.0"},
-                    {context:"EMPRESA 'FARMACÉUTICA' - Análisis de Sensibilidad CVU",text:"¿Si el precio disminuye 10% y el volumen aumenta 15%?",options:["a) La utilidad siempre sube","b) Depende de la magnitud del Margen de Contribución original","c) El punto de equilibrio disminuye","d) Los costos fijos bajan"],correct:1,explanation:"El efecto neto dependerá del ratio de margen de contribución inicial y la elasticidad precio-demanda.",calculation:"Δ Utilidad = f(MC original, Elasticidad)"}
-                ]
-            },
-            4: { 1: [], 2: [], 3: [] },
-            5: { 1: [], 2: [], 3: [] }
-        };
+</div>
 
-        // ==================== VARIABLES GLOBALES ====================
-        let currentPlayer = null;
-        let players = {};
-        let currentLevel = null;
-        let currentDifficulty = null;
-        let currentQuestion = 0;
-        let levelXP = 0;
-        let answers = [];
-        let answered = false;
-        let selectedAvatar = '⚔️';
-        
-        const LEVELS = {
-            1: { name: "Presupuestación Integral", icon: "📋", enabled: true },
-            2: { name: "Costos Estándares", icon: "🔢", enabled: true },
-            3: { name: "Análisis CVU", icon: "📈", enabled: true },
-            4: { name: "Decisiones CP", icon: "🎯", enabled: false },
-            5: { name: "Decisiones LP", icon: "💰", enabled: false }
-        };
-        
-        const XP_VALUES = { 1: 100, 2: 200, 3: 300 };
-        const DIFFICULTY_NAMES = { 1: 'BÁSICO 🟢', 2: 'INTERMEDIO 🟠', 3: 'AVANZADO 🔴' };
-        const DIFFICULTY_CLASSES = { 1: 'difficulty-basic', 2: 'difficulty-medium', 3: 'difficulty-hard' };
-        
-        // ==================== FUNCIONES DE ALMACENAMIENTO ====================
-        function loadPlayers() {
-            const saved = localStorage.getItem('costos_players');
-            if (saved) players = JSON.parse(saved);
-        }
-        
-        function savePlayers() {
-            localStorage.setItem('costos_players', JSON.stringify(players));
-        }
-        
-        function selectAvatar(emoji) {
-            selectedAvatar = emoji;
-            document.getElementById('selectedAvatar').textContent = emoji;
-        }
-        
-        // ==================== LOGIN ====================
-        function loginPlayer() {
-            const nameInput = document.getElementById('playerName').value.trim();
-            const errorMsg = document.getElementById('errorMsg');
-            const successMsg = document.getElementById('successMsg');
-            
-            errorMsg.style.display = 'none';
-            successMsg.style.display = 'none';
-            
-            if (!nameInput) {
-                errorMsg.textContent = '⚠️ Por favor ingresa tu nombre';
-                errorMsg.style.display = 'block';
-                return;
+<script>
+    // ESTADO GLOBAL Y PERSISTENCIA
+    let usuario = {
+        nombre: '',
+        avatar: '📊',
+        xp: 0,
+        nivelActual: 1
+    };
+
+    let quizEstado = {
+        nivelSeleccionado: null,
+        preguntaActualIdx: 0,
+        preguntas: [],
+        respondido: false
+    };
+
+    // BANCO DE PREGUNTAS
+    const PREGUNTAS_PRACTICAS = {
+        1: [
+            {
+                pregunta: "Una empresa fabrica sillas. El alquiler de la fábrica es de $2,000/mes y la madera cuesta $10 por silla. Si produce 100 sillas, ¿cuál es el Costo Total?",
+                opciones: ["$1,000", "$2,000", "$3,000", "$2,010"],
+                correcta: 2,
+                explicacion: "El costo total es la suma de los costos fijos y los costos variables totales.",
+                calculo: "CF = $2,000\nCV = $10 * 100 = $1,000\nCT = $2,000 + $1,000 = $3,000"
+            },
+            {
+                pregunta: "Si el precio de venta unitario es $50 y el costo variable unitario es $30, ¿cuál es el margen de contribución unitario?",
+                opciones: ["$80", "$20", "$1.66", "$1500"],
+                correcta: 1,
+                explicacion: "El Margen de Contribución Unitario se calcula restando el Costo Variable Unitario del Precio de Venta.",
+                calculo: "MCU = Precio - CVU\nMCU = $50 - $30 = $20"
             }
-            
-            if (nameInput.length < 3) {
-                errorMsg.textContent = '⚠️ El nombre debe tener al menos 3 caracteres';
-                errorMsg.style.display = 'block';
-                return;
+        ],
+        2: [
+            {
+                pregunta: "Costos Fijos = $10,000. Precio = $100. Costo Variable = $60. ¿Cuántas unidades debe vender para alcanzar el Punto de Equilibrio?",
+                opciones: ["100 unidades", "250 unidades", "166 unidades", "400 unidades"],
+                correcta: 1,
+                explicacion: "Punto de Equilibrio (unidades) = Costos Fijos / Margen de Contribución Unitario.",
+                calculo: "MCU = $100 - $60 = $40\nPE = $10,000 / $40 = 250 unidades"
             }
-            
-            if (players[nameInput]) {
-                currentPlayer = players[nameInput];
-                successMsg.textContent = `✅ ¡Bienvenido de vuelta, ${nameInput}!`;
-                successMsg.style.display = 'block';
-                setTimeout(() => showMap(), 1000);
-            } else {
-                currentPlayer = {
-                    name: nameInput,
-                    avatar: selectedAvatar,
-                    xp: 0,
-                    level: 1,
-                    completedLevels: [],
-                    levelProgress: {},
-                    createdAt: new Date().toISOString()
-                };
-                players[nameInput] = currentPlayer;
-                savePlayers();
-                
-                successMsg.textContent = `🎉 ¡Jugador ${nameInput} creado! ¡Bienvenido!`;
-                successMsg.style.display = 'block';
-                setTimeout(() => showMap(), 1500);
+        ],
+        3: [
+            {
+                pregunta: "Una empresa asigna $50,000 de Costos Indirectos de Fabricación (CIF) basándose en Horas Máquina (HM). Total HM = 2,500 hrs. El Producto A usó 500 HM. ¿Cuánto CIF se asigna a A?",
+                opciones: ["$10,000", "$20,000", "$5,000", "$25,000"],
+                correcta: 0,
+                explicacion: "Primero calcula la tasa CIF por hora máquina y multiplícala por las horas consumidas por el producto.",
+                calculo: "Tasa CIF = $50,000 / 2,500 HM = $20/HM\nCIF Producto A = $20 * 500 HM = $10,000"
             }
-        }
-        
-        // ==================== PANTALLA DE MAPA ====================
-        function showMap() {
-            document.getElementById('loginScreen').classList.remove('active');
-            document.getElementById('mapScreen').classList.add('active');
-            
-            document.getElementById('playerDisplayName').textContent = currentPlayer.name;
-            document.getElementById('playerXP').textContent = currentPlayer.xp + " XP";
-            document.getElementById('playerLevel').textContent = currentPlayer.level;
-            
-            const activeCompleted = currentPlayer.completedLevels.filter(l => l <= 3).length;
-            document.getElementById('playerProgress').textContent = activeCompleted + "/3";
-            document.getElementById('playerAvatar').textContent = currentPlayer.avatar;
-            
-            renderLevelMap();
-        }
-        
-        function renderLevelMap() {
-            const mapContainer = document.getElementById('levelMap');
-            mapContainer.innerHTML = '';
-            
-            for (let i = 1; i <= 5; i++) {
-                const level = LEVELS[i];
-                const isCompleted = currentPlayer.completedLevels.includes(i);
-                
-                const isLocked = !level.enabled || (i > 1 && !currentPlayer.completedLevels.includes(i - 1));
-                
-                const progress = currentPlayer.levelProgress[i] || { 1: false, 2: false, 3: false };
-                
-                let completedDiff = 0;
-                if (progress[1]) completedDiff++;
-                if (progress[2]) completedDiff++;
-                if (progress[3]) completedDiff++;
-                
-                const card = document.createElement('div');
-                card.className = `level-card ${isCompleted ? 'completed' : ''} ${isLocked ? 'locked' : ''}`;
-                
-                let badges = '';
-                if (progress[1]) badges += '🟢 ';
-                if (progress[2]) badges += '🟠 ';
-                if (progress[3]) badges += '🔴 ';
-                
-                const progressPercent = (completedDiff / 3) * 100;
-                
-                let badgeHTML = '';
-                if (!level.enabled) {
-                    badgeHTML = '<div class="badge" style="background: rgba(239,68,68,0.2); color:#f87171; border-color:rgba(239,68,68,0.3);">🔒 NO ENTRA</div>';
-                } else if (isCompleted) {
-                    badgeHTML = '<div class="badge" style="background: rgba(16,185,129,0.2); color:#34d399; border-color:rgba(16,185,129,0.3);">👑 COMPLETADO</div>';
-                } else if (isLocked) {
-                    badgeHTML = '<div class="badge" style="background: rgba(100,116,139,0.2); color:#94a3b8; border-color:rgba(100,116,139,0.3);">🔒 BLOQUEADO</div>';
-                } else {
-                    badgeHTML = '<div class="badge">▶️ JUGAR</div>';
-                }
-                
-                card.innerHTML = `
-                    <div class="level-icon">${level.icon}</div>
-                    <div class="level-title">Nivel ${i}</div>
-                    <div style="color: #cbd5e1; margin: 8px 0; font-weight: 600; font-size: 0.95em;">${level.name}</div>
-                    
-                    ${level.enabled ? `
-                    <div class="progress-bar-small">
-                        <div class="progress-fill" style="width: ${progressPercent}%;"></div>
-                    </div>
-                    <div class="level-progress">${completedDiff}/3 dificultades<br>${badges}</div>
-                    ` : '<div style="color:#64748b; font-size:0.8em; margin: 15px 0;">Unidad fuera de temario</div>'}
-                    
-                    ${badgeHTML}
-                `;
-                
-                if (!isLocked && level.enabled) {
-                    card.onclick = () => selectLevel(i);
-                }
-                
-                mapContainer.appendChild(card);
+        ],
+        4: [
+            {
+                pregunta: "Una empresa produce la pieza X a un costo variable de $12 y un costo fijo asignado de $5. Un proveedor externo la ofrece a $14. ¿Debe comprarla si los costos fijos se mantienen iguales?",
+                opciones: [
+                    "Sí, ahorra $3 por unidad",
+                    "No, el costo relevante interno ($12) es menor que la oferta ($14)",
+                    "Da igual ambas opciones cuestan lo mismo",
+                    "Sí, reduce los costos fijos en $5"
+                ],
+                correcta: 1,
+                explicacion: "Los costos fijos asignados son irrelevantes si no cambian. El costo relevante para producir es solo el costo variable ($12), el cual es menor que el precio de compra externo ($14).",
+                calculo: "Costo Relevante de Fabricar = $12 (CVU)\nCosto de Comprar = $14\nDiferencia = $2 a favor de Fabricar"
+            },
+            {
+                pregunta: "Un cliente solicita un pedido especial de 500 unidades a $18 cada una. El costo variable de producción es de $12 por unidad y la empresa tiene capacidad ociosa. ¿Cuál es el impacto en la utilidad?",
+                opciones: [
+                    "Aumenta la utilidad en $3,000",
+                    "Disminuye la utilidad en $3,000",
+                    "Aumenta la utilidad en $9,000",
+                    "No afecta la utilidad"
+                ],
+                correcta: 0,
+                explicacion: "Al haber capacidad ociosa, los costos fijos no aumentan. La contribución incremental es la diferencia entre el precio especial y el costo variable unitario multiplicada por la cantidad.",
+                calculo: "Margen Incremental Unitario = $18 - $12 = $6\nImpacto Total = $6 * 500 = +$3,000"
             }
+        ],
+        5: [
+            {
+                pregunta: "Un proyecto requiere una inversión inicial de $10,000 y generará un flujo de efectivo constante de $3,000 al año durante 4 años. Sin aplicar descuento de tasa, ¿cuál es el Período de Recuperación (Payback)?",
+                opciones: ["2.5 años", "3.33 años", "4 años", "3 años"],
+                correcta: 1,
+                explicacion: "El período de recuperación es el tiempo necesario para recuperar la inversión inicial dividiendo la inversión entre el flujo anual.",
+                calculo: "Payback = Inversión Inicial / Flujo de Efectivo Anual\nPayback = $10,000 / $3,000 = 3.33 años"
+            },
+            {
+                pregunta: "Se evalúa un proyecto con una inversión de $50,000 y un Valor Actual Neto (VAN) calculado al 10% de +$4,500. ¿Cuál es la decisión recomendada?",
+                opciones: [
+                    "Rechazar el proyecto porque el VAN es bajo",
+                    "Aceptar el proyecto porque el VAN es positivo",
+                    "Rechazar el proyecto porque la TIR será inferior a la tasa exigida",
+                    "Indiferente, el VAN debió ser igual a cero"
+                ],
+                correcta: 1,
+                explicacion: "Un Valor Actual Neto (VAN) mayor a cero indica que la inversión rinde por encima de la tasa de descuento exigida, creando valor para la empresa.",
+                calculo: "VAN = +$4,500 > 0  ==>  El proyecto es financieramente viable y se acepta."
+            }
+        ]
+    };
+
+    const NIVELES_CONFIG = [
+        { id: 1, nombre: "Fundamentos de Costos", xpRequerido: 0 },
+        { id: 2, nombre: "Análisis CVP y Equilibrio", xpRequerido: 100 },
+        { id: 3, nombre: "Sistemas de Costeo", xpRequerido: 250 },
+        { id: 4, nombre: "Decisiones a Corto Plazo", xpRequerido: 450 },
+        { id: 5, nombre: "Decisiones a Largo Plazo", xpRequerido: 700 }
+    ];
+
+    // INICIALIZACIÓN
+    window.onload = () => {
+        const avatarOptions = document.querySelectorAll('.avatar-option');
+        avatarOptions.forEach(opt => {
+            opt.addEventListener('click', (e) => {
+                avatarOptions.forEach(o => o.classList.remove('selected'));
+                e.target.classList.add('selected');
+                usuario.avatar = e.target.dataset.avatar;
+            });
+        });
+
+        cargarDatosGuardados();
+    };
+
+    function cargarDatosGuardados() {
+        const data = localStorage.getItem('contabilidad_app_user');
+        if (data) {
+            usuario = JSON.parse(data);
+            mostrarPantalla('dashboard-screen');
+            actualizarDashboard();
         }
-        
-        function selectLevel(levelNum) {
-            currentLevel = levelNum;
-            showDifficultyScreen();
+    }
+
+    function guardarDatos() {
+        localStorage.setItem('contabilidad_app_user', JSON.stringify(usuario));
+    }
+
+    // NAVEGACIÓN Y PANTALLAS
+    function mostrarPantalla(idPantalla) {
+        document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
+        document.getElementById(idPantalla).classList.add('active');
+    }
+
+    function iniciarSesion() {
+        const nombreInput = document.getElementById('username').value.trim();
+        if (!nombreInput) {
+            alert("Por favor ingresa un nombre válido");
+            return;
         }
+        usuario.nombre = nombreInput;
+        guardarDatos();
+        mostrarPantalla('dashboard-screen');
+        actualizarDashboard();
+    }
+
+    function cerrarSesion() {
+        localStorage.removeItem('contabilidad_app_user');
+        usuario = { nombre: '', avatar: '📊', xp: 0, nivelActual: 1 };
+        mostrarPantalla('login-screen');
+    }
+
+    function actualizarDashboard() {
+        document.getElementById('display-username').innerText = usuario.nombre;
+        document.getElementById('display-avatar').innerText = usuario.avatar;
+        document.getElementById('display-xp').innerText = `${usuario.xp} XP`;
         
-        function showDifficultyScreen() {
-            const diffScreen = document.createElement('div');
-            diffScreen.innerHTML = `
-                <div style="background: rgba(30, 41, 59, 0.95); padding: 35px; border-radius: 16px; max-width: 480px; margin: 40px auto; border: 1px solid rgba(99, 102, 241, 0.4); text-align: center; box-shadow: 0 20px 40px rgba(0,0,0,0.5);">
-                    <h2 style="color: #f8fafc; margin-bottom: 10px;">⚔️ Elige Dificultad</h2>
-                    <p style="color: #94a3b8; margin-bottom: 25px; font-weight: 500;">${LEVELS[currentLevel].name}</p>
-                    
-                    <button class="btn-success" onclick="startLevelWithDifficulty(1)" style="width: 100%; margin: 8px 0; padding: 14px;">
-                        🟢 BÁSICO (+100 XP)
-                    </button>
-                    <button class="btn-success" onclick="startLevelWithDifficulty(2)" style="width: 100%; margin: 8px 0; background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%); padding: 14px;">
-                        🟠 INTERMEDIO (+200 XP)
-                    </button>
-                    <button class="btn-success" onclick="startLevelWithDifficulty(3)" style="width: 100%; margin: 8px 0; background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%); padding: 14px;">
-                        🔴 AVANZADO (+300 XP)
-                    </button>
-                    
-                    <button class="btn-secondary" onclick="backToMap()" style="width: 100%; margin-top: 18px;">← Volver al Mapa</button>
-                </div>
+        // Calcular nivel actual según XP
+        let nivelCalculado = 1;
+        NIVELES_CONFIG.forEach(n => {
+            if (usuario.xp >= n.xpRequerido) nivelCalculado = n.id;
+        });
+        usuario.nivelActual = nivelCalculado;
+        
+        document.getElementById('display-level').innerText = `Nivel ${usuario.nivelActual} - ${NIVELES_CONFIG[usuario.nivelActual-1].nombre}`;
+
+        // Barra de XP (hacia el próximo nivel)
+        const SiguienteNivel = NIVELES_CONFIG[usuario.nivelActual] || NIVELES_CONFIG[NIVELES_CONFIG.length - 1];
+        const BaseXP = NIVELES_CONFIG[usuario.nivelActual - 1].xpRequerido;
+        const Progreso = usuario.nivelActual === NIVELES_CONFIG.length ? 100 : 
+            Math.min(100, Math.max(0, ((usuario.xp - BaseXP) / (SiguienteNivel.xpRequerido - BaseXP)) * 100));
+        
+        document.getElementById('xp-bar').style.width = `${Progreso}%`;
+
+        // Renderizar Grid de Niveles
+        const grid = document.getElementById('level-grid');
+        grid.innerHTML = '';
+
+        NIVELES_CONFIG.forEach(nivel => {
+            const desbloqueado = usuario.xp >= nivel.xpRequerido;
+            const card = document.createElement('div');
+            card.className = `level-card ${desbloqueado ? '' : 'locked'}`;
+            card.innerHTML = `
+                <h3>Nivel ${nivel.id}</h3>
+                <p style="font-size: 0.9rem; margin-bottom: 5px;">${nivel.nombre}</p>
+                <small>${desbloqueado ? 'Desbloqueado' : `Requiere ${nivel.xpRequerido} XP`}</small>
             `;
-            
-            const container = document.querySelector('.container');
-            const oldScreen = document.getElementById('difficultyScreen');
-            if (oldScreen) oldScreen.remove();
-            
-            diffScreen.id = 'difficultyScreen';
-            container.appendChild(diffScreen);
-        }
-        
-        function startLevelWithDifficulty(difficulty) {
-            const diffScreen = document.getElementById('difficultyScreen');
-            if (diffScreen) diffScreen.remove();
-            
-            if (!currentPlayer.levelProgress[currentLevel]) {
-                currentPlayer.levelProgress[currentLevel] = { 1: false, 2: false, 3: false };
+            if (desbloqueado) {
+                card.onclick = () => iniciarNivel(nivel.id);
             }
-            
-            currentDifficulty = difficulty;
-            levelXP = XP_VALUES[difficulty];
-            currentQuestion = 0;
-            answers = [];
-            answered = false;
-            
-            document.getElementById('mapScreen').classList.remove('active');
-            document.getElementById('questionScreen').classList.add('active');
-            
-            document.getElementById('currentLevelDisplay').textContent = currentLevel + ` - ${DIFFICULTY_NAMES[difficulty]}`;
-            document.getElementById('difficultyDisplay').innerHTML = `<span class="difficulty-badge ${DIFFICULTY_CLASSES[difficulty]}">${DIFFICULTY_NAMES[difficulty]}</span>`;
-            
-            showQuestion();
-        }
-        
-        // ==================== PREGUNTAS ====================
-        function showQuestion() {
-            const questions = PREGUNTAS_PRACTICAS[currentLevel][currentDifficulty];
-            const q = questions[currentQuestion];
-            
-            document.getElementById('questionNumber').textContent = (currentQuestion + 1) + "/5";
-            document.getElementById('levelXP').textContent = levelXP + " XP";
-            
-            const progress = ((currentQuestion + 1) / 5) * 100;
-            document.getElementById('progressFill').style.width = progress + '%';
-            
-            if (q.context) {
-                document.getElementById('caseContext').style.display = 'block';
-                document.getElementById('caseContext').innerHTML = `<strong style="color:#38bdf8;">📌 CASO DE ESTUDIO:</strong><br>${q.context}`;
-            } else {
-                document.getElementById('caseContext').style.display = 'none';
-            }
-            
-            document.getElementById('questionText').textContent = q.text;
-            
-            const optionsContainer = document.getElementById('optionsContainer');
-            optionsContainer.innerHTML = '';
-            q.options.forEach((option, index) => {
-                const optionDiv = document.createElement('div');
-                optionDiv.className = 'option';
-                optionDiv.innerHTML = option;
-                optionDiv.onclick = () => selectOption(index);
-                optionDiv.id = 'option-' + index;
-                optionsContainer.appendChild(optionDiv);
-            });
-            
-            document.getElementById('explanation').classList.remove('show');
-            document.getElementById('submitBtn').style.display = 'block';
-            document.getElementById('nextBtn').style.display = 'none';
-            answered = false;
-        }
-        
-        function selectOption(index) {
-            if (answered) return;
-            document.querySelectorAll('.option').forEach(o => o.classList.remove('selected'));
-            document.getElementById('option-' + index).classList.add('selected');
-            answers[currentQuestion] = index;
-        }
-        
-        function submitAnswer() {
-            if (answers[currentQuestion] === undefined) {
-                alert('Selecciona una opción antes de responder');
-                return;
-            }
-            
-            answered = true;
-            const questions = PREGUNTAS_PRACTICAS[currentLevel][currentDifficulty];
-            const q = questions[currentQuestion];
-            const selected = document.getElementById('option-' + answers[currentQuestion]);
-            
-            if (answers[currentQuestion] === q.correct) {
-                selected.classList.add('correct');
-            } else {
-                selected.classList.add('incorrect');
-                document.getElementById('option-' + q.correct).classList.add('correct');
-            }
-            
-            document.getElementById('explanationText').textContent = q.explanation;
-            if (q.calculation) {
-                document.getElementById('calculationSteps').innerHTML = '<div class="calculation">' + q.calculation.replace(/\n/g, '<br>') + '</div>';
-            } else {
-                document.getElementById('calculationSteps').innerHTML = '';
-            }
-            
-            document.getElementById('explanation').classList.add('show');
-            document.getElementById('submitBtn').style.display = 'none';
-            document.getElementById('nextBtn').style.display = 'block';
-        }
-        
-        function nextQuestion() {
-            currentQuestion++;
-            if (currentQuestion < 5) {
-                showQuestion();
-            } else {
-                showResults();
-            }
-        }
-        
-        function showResults() {
-            document.getElementById('questionScreen').classList.remove('active');
-            document.getElementById('resultsScreen').classList.add('active');
-            
-            const questions = PREGUNTAS_PRACTICAS[currentLevel][currentDifficulty];
-            const correctCount = answers.filter((ans, idx) => ans === questions[idx].correct).length;
-            
-            const earnedXP = XP_VALUES[currentDifficulty] || 0;
-            currentPlayer.xp += earnedXP;
-            
-            if (!currentPlayer.levelProgress[currentLevel]) {
-                currentPlayer.levelProgress[currentLevel] = { 1: false, 2: false, 3: false };
-            }
-            
-            if (correctCount >= 3) {
-                currentPlayer.levelProgress[currentLevel][currentDifficulty] = true;
-                
-                if (!currentPlayer.completedLevels.includes(currentLevel)) {
-                    currentPlayer.completedLevels.push(currentLevel);
-                    currentPlayer.completedLevels.sort((a, b) => a - b);
-                }
-            }
-            
-            const newLevel = Math.floor(currentPlayer.xp / 500) + 1;
-            if (newLevel > currentPlayer.level) {
-                currentPlayer.level = newLevel;
-            }
-            
-            savePlayers();
-            
-            document.getElementById('levelResultTitle').textContent = `${LEVELS[currentLevel].name.toUpperCase()}`;
-            document.getElementById('finalScore').textContent = earnedXP + " XP";
-            document.getElementById('correctCount').textContent = correctCount;
-            
-            let medal = '🎉', msg = '';
-            if (correctCount === 5) {
-                medal = '🥇';
-                msg = '¡DESEMPENAJE PERFECTO! 100% de efectividad.';
-            } else if (correctCount === 4) {
-                medal = '🥈';
-                msg = '¡EXCELENTE! 80% de respuestas correctas.';
-            } else if (correctCount === 3) {
-                medal = '🥉';
-                msg = '✅ Dificultad superada con éxito.';
-            } else {
-                medal = '📚';
-                msg = 'No alcanzaste el mínimo requerido (3/5). ¡Repasa la teoría e inténtalo de nuevo!';
-            }
-            
-            document.getElementById('medalDisplay').textContent = medal;
-            document.getElementById('performanceMsg').textContent = msg;
-            document.getElementById('totalXPResult').textContent = currentPlayer.xp + " XP";
-            
-            const activeCompleted = currentPlayer.completedLevels.filter(l => l <= 3).length;
-            document.getElementById('levelsCompletedResult').textContent = activeCompleted + "/3";
-            document.getElementById('avatarLevelResult').textContent = currentPlayer.level;
-            
-            const nextLevelBtn = document.getElementById('nextLevelBtn');
-            if (currentLevel < 3) {
-                nextLevelBtn.style.display = 'inline-block';
-                nextLevelBtn.textContent = 'SIGUIENTE NIVEL →';
-            } else {
-                nextLevelBtn.style.display = 'none';
-            }
-            
-            updateLeaderboardDisplay();
-        }
-        
-        function updateLeaderboardDisplay() {
-            const sorted = Object.values(players).sort((a, b) => b.xp - a.xp);
-            const container = document.getElementById('leaderboardResult');
-            let html = '<h3 style="color: #38bdf8; margin-bottom: 15px;">🏆 RANKING DE JUGADORES</h3>';
-            sorted.slice(0, 5).forEach((player, index) => {
-                let medal = '';
-                if (index === 0) medal = '🥇';
-                else if (index === 1) medal = '🥈';
-                else if (index === 2) medal = '🥉';
-                else medal = '🎮';
-                html += `
-                    <div style="display: flex; justify-content: space-between; padding: 10px; border-bottom: 1px solid rgba(255,255,255,0.05); color: #cbd5e1;">
-                        <div><strong>${medal} #${index + 1} ${player.avatar} ${player.name}</strong></div>
-                        <div><strong style="color:#34d399;">${player.xp} XP</strong> (Niv. ${player.level})</div>
-                    </div>
-                `;
-            });
-            container.innerHTML = html;
-        }
-        
-        function backToMap() {
-            document.getElementById('questionScreen').classList.remove('active');
-            document.getElementById('resultsScreen').classList.remove('active');
-            const diffScreen = document.getElementById('difficultyScreen');
-            if (diffScreen) diffScreen.remove();
-            document.getElementById('mapScreen').classList.add('active');
-            showMap();
-        }
-        
-        function goToNextLevel() {
-            document.getElementById('resultsScreen').classList.remove('active');
-            if (currentLevel < 3) {
-                currentLevel++;
-                showDifficultyScreen();
-            } else {
-                backToMap();
-            }
-        }
-        
-        function logoutPlayer() {
-            currentPlayer = null;
-            document.getElementById('mapScreen').classList.remove('active');
-            document.getElementById('loginScreen').classList.add('active');
-            document.getElementById('playerName').value = '';
-            document.getElementById('errorMsg').style.display = 'none';
-            document.getElementById('successMsg').style.display = 'none';
+            grid.appendChild(card);
+        });
+    }
+
+    // LÓGICA DE TRIVIA / QUIZ
+    function iniciarNivel(nivelId) {
+        if (!PREGUNTAS_PRACTICAS[nivelId] || PREGUNTAS_PRACTICAS[nivelId].length === 0) {
+            alert("Contenido en preparación para este nivel.");
+            return;
         }
 
-        // Inicializar carga de datos
-        loadPlayers();
-    </script>
+        quizEstado.nivelSeleccionado = nivelId;
+        quizEstado.preguntaActualIdx = 0;
+        quizEstado.preguntas = PREGUNTAS_PRACTICAS[nivelId];
+        
+        document.getElementById('quiz-level-title').innerText = `Nivel ${nivelId}: ${NIVELES_CONFIG[nivelId-1].nombre}`;
+        mostrarPantalla('quiz-screen');
+        cargarPregunta();
+    }
+
+    function cargarPregunta() {
+        quizEstado.respondido = false;
+        const q = quizEstado.preguntas[quizEstado.preguntaActualIdx];
+        
+        document.getElementById('quiz-progress').innerText = `${quizEstado.preguntaActualIdx + 1} / ${quizEstado.preguntas.length}`;
+        document.getElementById('question-text').innerText = q.pregunta;
+        document.getElementById('feedback-box').style.display = 'none';
+
+        const container = document.getElementById('options-container');
+        container.innerHTML = '';
+
+        q.opciones.forEach((opt, idx) => {
+            const btn = document.createElement('button');
+            btn.className = 'option-btn';
+            btn.innerText = opt;
+            btn.onclick = () => responder(idx);
+            container.appendChild(btn);
+        });
+    }
+
+    function responder(idxSeleccionado) {
+        if (quizEstado.respondido) return;
+        quizEstado.respondido = true;
+
+        const q = quizEstado.preguntas[quizEstado.preguntaActualIdx];
+        const opciones = document.querySelectorAll('.option-btn');
+
+        if (idxSeleccionado === q.correcta) {
+            opciones[idxSeleccionado].classList.add('correct');
+            usuario.xp += 50; // Recompensa
+            guardarDatos();
+        } else {
+            opciones[idxSeleccionado].classList.add('wrong');
+            opciones[q.correcta].classList.add('correct');
+        }
+
+        // Mostrar Realimentación
+        const feedbackBox = document.getElementById('feedback-box');
+        const feedbackText = document.getElementById('feedback-text');
+        const calcText = document.getElementById('calculation-text');
+
+        feedbackText.innerText = q.explicacion;
+        calcText.innerText = q.calculo || '';
+        feedbackBox.style.display = 'block';
+    }
+
+    function siguientePregunta() {
+        quizEstado.preguntaActualIdx++;
+        if (quizEstado.preguntaActualIdx < quizEstado.preguntas.length) {
+            cargarPregunta();
+        } else {
+            alert("¡Has completado las preguntas de este nivel!");
+            volverDashboard();
+        }
+    }
+
+    function volverDashboard() {
+        actualizarDashboard();
+        mostrarPantalla('dashboard-screen');
+    }
+</script>
 </body>
 </html>
