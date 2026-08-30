@@ -13,10 +13,10 @@
         
         body {
             font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
-            background: #DCE5E7;
+            background: #E3ECEB;
             background-image: 
-                radial-gradient(at 0% 0%, rgba(175, 243, 55, 0.15) 0px, transparent 50%),
-                radial-gradient(at 100% 100%, rgba(205, 180, 219, 0.2) 0px, transparent 50%);
+                radial-gradient(at 0% 0%, rgba(120, 184, 23, 0.18) 0px, transparent 50%),
+                radial-gradient(at 100% 100%, rgba(162, 126, 186, 0.22) 0px, transparent 50%);
             min-height: 100vh;
             padding: 20px;
             color: #1C373E;
@@ -25,25 +25,25 @@
         .container {
             max-width: 1000px;
             margin: 0 auto;
-            background: #1C373E;
+            background: #F2F7F7;
             backdrop-filter: blur(12px);
             border-radius: 20px;
             padding: 35px;
-            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3), 0 0 20px rgba(175, 243, 55, 0.15);
-            border: 1px solid rgba(255, 255, 255, 0.1);
-            color: #F4F7F6;
+            box-shadow: 0 15px 35px rgba(28, 55, 62, 0.08), 0 0 20px rgba(120, 184, 23, 0.12);
+            border: 1px solid #D0DFE1;
+            color: #1C373E;
         }
         
         .header {
             text-align: center;
             margin-bottom: 35px;
-            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            border-bottom: 1px solid #C8D8DB;
             padding-bottom: 25px;
         }
         
         .header h1 {
             font-size: 2.8em;
-            background: linear-gradient(135deg, #AEF337 0%, #CDB4DB 100%);
+            background: linear-gradient(135deg, #1C373E 0%, #68487D 100%);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
             font-weight: 800;
@@ -52,22 +52,22 @@
         }
         
         .header p {
-            color: #B2C8CC;
+            color: #4A6B74;
             font-size: 1.1em;
         }
         
         .login-screen {
-            background: rgba(18, 38, 43, 0.7);
+            background: #E5EEF0;
             padding: 40px;
             border-radius: 16px;
             max-width: 480px;
             margin: 40px auto;
-            border: 1px solid rgba(175, 243, 55, 0.3);
-            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            border: 1px solid #B2CCD1;
+            box-shadow: 0 10px 25px rgba(28, 55, 62, 0.06);
         }
         
         .login-screen h2 {
-            color: #F4F7F6;
+            color: #1C373E;
             text-align: center;
             margin-bottom: 25px;
             font-size: 1.8em;
@@ -79,7 +79,7 @@
         
         .form-group label {
             display: block;
-            color: #B2C8CC;
+            color: #2C4E56;
             margin-bottom: 8px;
             font-weight: 600;
             font-size: 0.95em;
@@ -88,40 +88,40 @@
         .form-group input {
             width: 100%;
             padding: 14px 16px;
-            border: 1px solid #2D525C;
+            border: 1px solid #B0CDD2;
             border-radius: 10px;
             font-size: 1em;
-            background: #12262B;
-            color: #fff;
+            background: #FFFFFF;
+            color: #1C373E;
             transition: all 0.3s ease;
         }
         
         .form-group input:focus {
             outline: none;
-            border-color: #AEF337;
-            box-shadow: 0 0 0 3px rgba(175, 243, 55, 0.3);
+            border-color: #62A80F;
+            box-shadow: 0 0 0 3px rgba(98, 168, 15, 0.25);
         }
         
         .error-message {
-            color: #FF8BA7;
-            background: rgba(255, 139, 167, 0.1);
+            color: #D93856;
+            background: rgba(217, 56, 86, 0.1);
             padding: 10px;
             border-radius: 8px;
             text-align: center;
             margin-bottom: 15px;
             font-weight: 600;
-            border: 1px solid rgba(255, 139, 167, 0.2);
+            border: 1px solid rgba(217, 56, 86, 0.2);
         }
         
         .success-message {
-            color: #AEF337;
-            background: rgba(175, 243, 55, 0.1);
+            color: #437A00;
+            background: rgba(98, 168, 15, 0.15);
             padding: 10px;
             border-radius: 8px;
             text-align: center;
             margin-bottom: 15px;
             font-weight: 600;
-            border: 1px solid rgba(175, 243, 55, 0.2);
+            border: 1px solid rgba(98, 168, 15, 0.3);
         }
         
         .screen {
@@ -136,12 +136,13 @@
             display: flex;
             justify-content: space-between;
             align-items: center;
-            background: linear-gradient(135deg, #12262B 0%, #294D56 100%);
+            background: linear-gradient(135deg, #1C373E 0%, #2A525C 100%);
             padding: 22px 30px;
             border-radius: 16px;
             margin-bottom: 30px;
-            border: 1px solid rgba(175, 243, 55, 0.4);
-            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            border: 1px solid #1C373E;
+            box-shadow: 0 8px 20px rgba(28, 55, 62, 0.15);
+            color: #FFFFFF;
         }
         
         .player-stats {
@@ -154,7 +155,7 @@
         }
         
         .stat-label {
-            color: #AEF337;
+            color: #92DC26;
             font-size: 0.8em;
             font-weight: 700;
             letter-spacing: 1px;
@@ -170,51 +171,51 @@
         .avatar-display {
             text-align: center;
             font-size: 3.2em;
-            background: rgba(255, 255, 255, 0.05);
+            background: rgba(255, 255, 255, 0.12);
             padding: 10px 20px;
             border-radius: 16px;
-            border: 1px solid rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
         }
         
         button {
             padding: 14px 28px;
             font-size: 0.95em;
             border: none;
-            background: linear-gradient(135deg, #AEF337 0%, #88C425 100%);
-            color: #12262B;
+            background: linear-gradient(135deg, #62A80F 0%, #4D8709 100%);
+            color: #FFFFFF;
             border-radius: 10px;
             cursor: pointer;
             transition: all 0.25s ease;
             font-weight: 700;
             letter-spacing: 0.5px;
-            box-shadow: 0 4px 15px rgba(175, 243, 55, 0.3);
+            box-shadow: 0 4px 12px rgba(98, 168, 15, 0.25);
         }
         
         button:hover {
             transform: translateY(-2px);
-            box-shadow: 0 8px 25px rgba(175, 243, 55, 0.5);
+            box-shadow: 0 6px 18px rgba(98, 168, 15, 0.35);
         }
         
         .btn-success {
-            background: linear-gradient(135deg, #AEF337 0%, #88C425 100%);
-            color: #12262B;
-            box-shadow: 0 4px 15px rgba(175, 243, 55, 0.3);
+            background: linear-gradient(135deg, #62A80F 0%, #4D8709 100%);
+            color: #FFFFFF;
+            box-shadow: 0 4px 12px rgba(98, 168, 15, 0.25);
         }
         
         .btn-success:hover {
-            box-shadow: 0 8px 25px rgba(175, 243, 55, 0.5);
+            box-shadow: 0 6px 18px rgba(98, 168, 15, 0.35);
         }
         
         .btn-secondary {
-            background: rgba(205, 180, 219, 0.15);
-            color: #F4F7F6;
+            background: #E2D7E8;
+            color: #4A2B5C;
             box-shadow: none;
-            border: 1px solid #CDB4DB;
+            border: 1px solid #C4B1D4;
         }
         
         .btn-secondary:hover {
-            background: rgba(205, 180, 219, 0.3);
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+            background: #D4C3DC;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
         }
         
         .map-container {
@@ -225,34 +226,33 @@
         }
         
         .level-card {
-            background: rgba(18, 38, 43, 0.6);
+            background: #E8F0F1;
             padding: 24px;
             border-radius: 16px;
-            border: 1px solid rgba(255, 255, 255, 0.08);
+            border: 1px solid #C4D8DC;
             text-align: center;
             cursor: pointer;
             transition: all 0.3s ease;
             position: relative;
-            backdrop-filter: blur(5px);
         }
         
         .level-card:hover:not(.locked) {
             transform: translateY(-5px);
-            border-color: #AEF337;
-            box-shadow: 0 10px 30px rgba(175, 243, 55, 0.2);
-            background: rgba(18, 38, 43, 0.9);
+            border-color: #62A80F;
+            box-shadow: 0 10px 25px rgba(98, 168, 15, 0.18);
+            background: #FFFFFF;
         }
         
         .level-card.completed {
-            background: rgba(175, 243, 55, 0.08);
-            border-color: rgba(175, 243, 55, 0.4);
+            background: #EBF5E0;
+            border-color: #93D248;
         }
         
         .level-card.locked {
-            opacity: 0.55;
+            opacity: 0.6;
             cursor: not-allowed;
-            background: rgba(18, 38, 43, 0.3);
-            border-color: rgba(255, 255, 255, 0.05);
+            background: #DEE7E8;
+            border-color: #C8D7DA;
         }
         
         .level-icon {
@@ -261,52 +261,52 @@
         }
         
         .level-title {
-            color: #CDB4DB;
-            font-weight: 700;
+            color: #5C3875;
+            font-weight: 800;
             margin-bottom: 8px;
             font-size: 1.15em;
         }
         
         .level-progress {
-            color: #B2C8CC;
+            color: #4A6B74;
             font-size: 0.85em;
             margin: 12px 0;
         }
         
         .badge {
             display: inline-block;
-            background: rgba(175, 243, 55, 0.2);
-            color: #AEF337;
+            background: rgba(98, 168, 15, 0.15);
+            color: #437A00;
             padding: 6px 14px;
             border-radius: 20px;
             font-size: 0.8em;
             font-weight: 700;
             margin-top: 8px;
-            border: 1px solid rgba(175, 243, 55, 0.3);
+            border: 1px solid rgba(98, 168, 15, 0.3);
         }
         
         .progress-bar-small {
-            background: #12262B;
+            background: #D5E2E4;
             border-radius: 10px;
             overflow: hidden;
             height: 8px;
             margin: 12px 0;
-            border: 1px solid rgba(255, 255, 255, 0.05);
+            border: 1px solid #C0D2D5;
         }
         
         .progress-fill {
-            background: linear-gradient(90deg, #AEF337 0%, #CDB4DB 100%);
+            background: linear-gradient(90deg, #62A80F 0%, #8A60A8 100%);
             height: 100%;
             width: 0%;
             transition: width 0.4s ease;
         }
         
         .question-header {
-            background: rgba(18, 38, 43, 0.8);
+            background: #E1ECEE;
             padding: 20px;
             border-radius: 14px;
             margin-bottom: 20px;
-            border: 1px solid rgba(255, 255, 255, 0.1);
+            border: 1px solid #C0D3D6;
         }
         
         .question-meta {
@@ -321,7 +321,7 @@
         }
         
         .meta-label {
-            color: #B2C8CC;
+            color: #4A6B74;
             font-size: 0.8em;
             font-weight: 700;
         }
@@ -329,40 +329,40 @@
         .meta-value {
             font-size: 1.5em;
             font-weight: 800;
-            color: #CDB4DB;
+            color: #5C3875;
         }
         
         .progress-bar {
             width: 100%;
             height: 10px;
-            background: #12262B;
+            background: #D5E2E4;
             border-radius: 10px;
             overflow: hidden;
             margin-bottom: 25px;
-            border: 1px solid rgba(255, 255, 255, 0.05);
+            border: 1px solid #C0D2D5;
         }
         
         .progress-fill-main {
             height: 100%;
-            background: linear-gradient(90deg, #AEF337 0%, #CDB4DB 100%);
+            background: linear-gradient(90deg, #62A80F 0%, #8A60A8 100%);
             width: 0%;
             transition: width 0.4s ease;
         }
         
         .case-context {
-            background: rgba(18, 38, 43, 0.7);
+            background: #E5EFF0;
             padding: 20px;
-            border-left: 4px solid #AEF337;
+            border-left: 4px solid #62A80F;
             margin-bottom: 25px;
             border-radius: 8px;
-            color: #E0EAEB;
+            color: #1C373E;
             line-height: 1.7;
             font-size: 0.98em;
         }
         
         .question-text {
             font-size: 1.25em;
-            color: #F4F7F6;
+            color: #1C373E;
             margin-bottom: 22px;
             font-weight: 700;
             line-height: 1.5;
@@ -378,21 +378,21 @@
         }
         
         .difficulty-basic {
-            background: rgba(175, 243, 55, 0.2);
-            color: #AEF337;
-            border: 1px solid rgba(175, 243, 55, 0.3);
+            background: rgba(98, 168, 15, 0.15);
+            color: #3B6B00;
+            border: 1px solid rgba(98, 168, 15, 0.3);
         }
         
         .difficulty-medium {
-            background: rgba(245, 158, 11, 0.2);
-            color: #fbbf24;
-            border: 1px solid rgba(245, 158, 11, 0.3);
+            background: rgba(217, 119, 6, 0.15);
+            color: #B45309;
+            border: 1px solid rgba(217, 119, 6, 0.3);
         }
         
         .difficulty-hard {
-            background: rgba(255, 139, 167, 0.2);
-            color: #FF8BA7;
-            border: 1px solid rgba(255, 139, 167, 0.3);
+            background: rgba(217, 56, 86, 0.15);
+            color: #B91C3C;
+            border: 1px solid rgba(217, 56, 86, 0.3);
         }
         
         .options {
@@ -404,49 +404,50 @@
         
         .option {
             padding: 16px 20px;
-            border: 1px solid rgba(255, 255, 255, 0.1);
-            background: rgba(18, 38, 43, 0.5);
+            border: 1px solid #C4D8DC;
+            background: #FFFFFF;
             border-radius: 12px;
             cursor: pointer;
             transition: all 0.25s ease;
-            color: #B2C8CC;
+            color: #1C373E;
             font-weight: 500;
         }
         
         .option:hover {
-            border-color: #AEF337;
-            background: rgba(175, 243, 55, 0.1);
-            color: #fff;
+            border-color: #62A80F;
+            background: #F2F8EC;
             transform: translateX(4px);
         }
         
         .option.selected {
-            border-color: #AEF337;
-            background: rgba(175, 243, 55, 0.2);
-            color: #fff;
-            box-shadow: 0 0 15px rgba(175, 243, 55, 0.2);
+            border-color: #62A80F;
+            background: #E8F4DA;
+            color: #1C373E;
+            box-shadow: 0 0 10px rgba(98, 168, 15, 0.15);
         }
         
         .option.correct {
-            border-color: #AEF337 !important;
-            background: rgba(175, 243, 55, 0.2) !important;
-            color: #AEF337 !important;
+            border-color: #4D8709 !important;
+            background: #E2F2D0 !important;
+            color: #2D5400 !important;
+            font-weight: 700;
         }
         
         .option.incorrect {
-            border-color: #FF8BA7 !important;
-            background: rgba(255, 139, 167, 0.2) !important;
-            color: #FF8BA7 !important;
+            border-color: #D93856 !important;
+            background: #FCE8EC !important;
+            color: #9A1830 !important;
+            font-weight: 700;
         }
         
         .explanation {
-            background: rgba(18, 38, 43, 0.9);
-            border: 1px solid #AEF337;
+            background: #EAE3EE;
+            border: 1px solid #8A60A8;
             padding: 22px;
             border-radius: 12px;
             margin: 20px 0;
             display: none;
-            color: #E0EAEB;
+            color: #1C373E;
             line-height: 1.7;
         }
         
@@ -455,24 +456,24 @@
         }
         
         .explanation h4 {
-            color: #CDB4DB;
+            color: #4A2B5C;
             margin-bottom: 10px;
             font-size: 1.1em;
         }
         
         .explanation p {
-            color: #B2C8CC;
+            color: #2C4E56;
             margin-bottom: 10px;
         }
         
         .calculation {
-            background: #12262B;
+            background: #1C373E;
             padding: 15px;
             border-radius: 8px;
             margin: 10px 0;
             font-family: monospace;
-            color: #CDB4DB;
-            border-left: 3px solid #AEF337;
+            color: #E2D7E8;
+            border-left: 3px solid #92DC26;
         }
         
         .buttons {
@@ -484,8 +485,8 @@
         }
         
         .score-box {
-            background: rgba(18, 38, 43, 0.8);
-            border: 1px solid rgba(175, 243, 55, 0.3);
+            background: #E5EEF0;
+            border: 1px solid #B2CCD1;
             padding: 30px;
             border-radius: 16px;
             margin: 20px 0;
@@ -495,7 +496,7 @@
         .score-number {
             font-size: 3.2em;
             font-weight: 800;
-            color: #CDB4DB;
+            color: #5C3875;
             margin: 10px 0;
         }
         
@@ -563,7 +564,7 @@
                         <button onclick="selectAvatar('🛡️')" class="btn-secondary" style="font-size: 1.5em; padding: 10px;">🛡️</button>
                         <button onclick="selectAvatar('👨‍💼')" class="btn-secondary" style="font-size: 1.5em; padding: 10px;">👨‍💼</button>
                     </div>
-                    <div style="text-align: center; margin-top: 15px; color: #AEF337; font-weight: bold;">
+                    <div style="text-align: center; margin-top: 15px; color: #437A00; font-weight: bold;">
                         Avatar seleccionado: <span id="selectedAvatar">⚔️</span>
                     </div>
                 </div>
@@ -595,7 +596,7 @@
                 <div class="avatar-display" id="playerAvatar">⚔️</div>
             </div>
             
-            <h2 style="color: #F4F7F6; margin: 30px 0 15px 0; text-align: center; font-size: 1.5em;">SELECCIONA UN NIVEL</h2>
+            <h2 style="color: #1C373E; margin: 30px 0 15px 0; text-align: center; font-size: 1.5em;">SELECCIONA UN NIVEL</h2>
             
             <div class="map-container" id="levelMap"></div>
             
@@ -643,24 +644,24 @@
         </div>
         
         <div class="screen" id="resultsScreen">
-            <h2 id="levelResultTitle" style="color: #F4F7F6; text-align: center; font-size: 2em; margin-bottom: 20px;">¡NIVEL COMPLETADO!</h2>
+            <h2 id="levelResultTitle" style="color: #1C373E; text-align: center; font-size: 2em; margin-bottom: 20px;">¡NIVEL COMPLETADO!</h2>
             <div class="medal" id="medalDisplay">🎉</div>
             
             <div class="score-box">
-                <div style="color: #B2C8CC; font-weight: 700;">EXPERIENCIA OBTENIDA</div>
+                <div style="color: #4A6B74; font-weight: 700;">EXPERIENCIA OBTENIDA</div>
                 <div class="score-number" id="finalScore">0 XP</div>
-                <p style="font-size: 1.1em;">Respuestas correctas: <strong id="correctCount" style="color: #AEF337;">0</strong>/8</p>
-                <p id="performanceMsg" style="margin-top: 15px; color: #B2C8CC; font-weight: 600;"></p>
+                <p style="font-size: 1.1em;">Respuestas correctas: <strong id="correctCount" style="color: #437A00;">0</strong>/8</p>
+                <p id="performanceMsg" style="margin-top: 15px; color: #4A6B74; font-weight: 600;"></p>
             </div>
             
-            <div style="background: rgba(18, 38, 43, 0.7); padding: 20px; border-radius: 12px; margin: 20px 0; border: 1px solid rgba(255, 255, 255, 0.1);">
-                <h3 style="color: #CDB4DB; margin-bottom: 15px;">📊 RESUMEN GENERAL</h3>
-                <p style="color: #B2C8CC; margin: 8px 0;"><strong>Total XP:</strong> <span id="totalXPResult">0</span></p>
-                <p style="color: #B2C8CC; margin: 8px 0;"><strong>Niveles Evaluables Completados:</strong> <span id="levelsCompletedResult">0/3</span></p>
-                <p style="color: #B2C8CC; margin: 8px 0;"><strong>Nivel de Perfil:</strong> <span id="avatarLevelResult">1</span></p>
+            <div style="background: #E5EEF0; padding: 20px; border-radius: 12px; margin: 20px 0; border: 1px solid #B2CCD1;">
+                <h3 style="color: #5C3875; margin-bottom: 15px;">📊 RESUMEN GENERAL</h3>
+                <p style="color: #2C4E56; margin: 8px 0;"><strong>Total XP:</strong> <span id="totalXPResult">0</span></p>
+                <p style="color: #2C4E56; margin: 8px 0;"><strong>Niveles Evaluables Completados:</strong> <span id="levelsCompletedResult">0/3</span></p>
+                <p style="color: #2C4E56; margin: 8px 0;"><strong>Nivel de Perfil:</strong> <span id="avatarLevelResult">1</span></p>
             </div>
             
-            <div id="leaderboardResult" style="background: rgba(18, 38, 43, 0.7); padding: 20px; border-radius: 12px; margin: 25px 0; border: 1px solid rgba(255, 255, 255, 0.1);"></div>
+            <div id="leaderboardResult" style="background: #E5EEF0; padding: 20px; border-radius: 12px; margin: 25px 0; border: 1px solid #B2CCD1;"></div>
             
             <div class="buttons" style="margin-top: 30px;">
                 <button class="btn-secondary" onclick="backToMap()">← VOLVER AL MAPA</button>
@@ -762,7 +763,6 @@
             document.getElementById('playerXP').textContent = currentPlayer.xp + " XP";
             document.getElementById('playerLevel').textContent = currentPlayer.level;
             
-            // Contar únicamente unidades evaluables completadas (1 a 3)
             const activeCompleted = currentPlayer.completedLevels.filter(l => l <= 3).length;
             document.getElementById('playerProgress').textContent = activeCompleted + "/3";
             document.getElementById('playerAvatar').textContent = currentPlayer.avatar;
@@ -778,7 +778,6 @@
                 const level = LEVELS[i];
                 const isCompleted = currentPlayer.completedLevels.includes(i);
                 
-                // CONDICIÓN MODIFICADA: Desbloqueo progresivo para niveles habilitados
                 const isLocked = !level.enabled || (i > 1 && !currentPlayer.completedLevels.includes(i - 1));
                 
                 const progress = currentPlayer.levelProgress[i] || { 1: false, 2: false, 3: false };
@@ -800,11 +799,11 @@
                 
                 let badgeHTML = '';
                 if (!level.enabled) {
-                    badgeHTML = '<div class="badge" style="background: rgba(255,139,167,0.2); color:#FF8BA7; border-color:rgba(255,139,167,0.3);">🔒 NO ENTRA</div>';
+                    badgeHTML = '<div class="badge" style="background: rgba(217, 56, 86, 0.15); color:#B91C3C; border-color:rgba(217, 56, 86, 0.3);">🔒 NO ENTRA</div>';
                 } else if (isCompleted) {
-                    badgeHTML = '<div class="badge" style="background: rgba(175,243,55,0.2); color:#AEF337; border-color:rgba(175,243,55,0.3);">👑 COMPLETADO</div>';
+                    badgeHTML = '<div class="badge" style="background: rgba(98, 168, 15, 0.15); color:#3B6B00; border-color:rgba(98, 168, 15, 0.3);">👑 COMPLETADO</div>';
                 } else if (isLocked) {
-                    badgeHTML = '<div class="badge" style="background: rgba(178,200,204,0.2); color:#B2C8CC; border-color:rgba(178,200,204,0.3);">🔒 BLOQUEADO</div>';
+                    badgeHTML = '<div class="badge" style="background: rgba(74, 107, 116, 0.15); color:#4A6B74; border-color:rgba(74, 107, 116, 0.3);">🔒 BLOQUEADO</div>';
                 } else {
                     badgeHTML = '<div class="badge">▶️ JUGAR</div>';
                 }
@@ -812,14 +811,14 @@
                 card.innerHTML = `
                     <div class="level-icon">${level.icon}</div>
                     <div class="level-title">Nivel ${i}</div>
-                    <div style="color: #B2C8CC; margin: 8px 0; font-weight: 600; font-size: 0.95em;">${level.name}</div>
+                    <div style="color: #2C4E56; margin: 8px 0; font-weight: 600; font-size: 0.95em;">${level.name}</div>
                     
                     ${level.enabled ? `
                     <div class="progress-bar-small">
                         <div class="progress-fill" style="width: ${progressPercent}%;"></div>
                     </div>
                     <div class="level-progress">${completedDiff}/3 dificultades<br>${badges}</div>
-                    ` : '<div style="color:#B2C8CC; font-size:0.8em; margin: 15px 0;">Unidad fuera de temario</div>'}
+                    ` : '<div style="color:#4A6B74; font-size:0.8em; margin: 15px 0;">Unidad fuera de temario</div>'}
                     
                     ${badgeHTML}
                 `;
@@ -840,17 +839,17 @@
         function showDifficultyScreen() {
             const diffScreen = document.createElement('div');
             diffScreen.innerHTML = `
-                <div style="background: rgba(18, 38, 43, 0.95); padding: 35px; border-radius: 16px; max-width: 480px; margin: 40px auto; border: 1px solid rgba(175, 243, 55, 0.4); text-align: center; box-shadow: 0 20px 40px rgba(0,0,0,0.5);">
-                    <h2 style="color: #F4F7F6; margin-bottom: 10px;">⚔️ Elige Dificultad</h2>
-                    <p style="color: #B2C8CC; margin-bottom: 25px; font-weight: 500;">${LEVELS[currentLevel].name}</p>
+                <div style="background: #E5EEF0; padding: 35px; border-radius: 16px; max-width: 480px; margin: 40px auto; border: 1px solid #B2CCD1; text-align: center; box-shadow: 0 15px 30px rgba(28,55,62,0.12);">
+                    <h2 style="color: #1C373E; margin-bottom: 10px;">⚔️ Elige Dificultad</h2>
+                    <p style="color: #4A6B74; margin-bottom: 25px; font-weight: 600;">${LEVELS[currentLevel].name}</p>
                     
                     <button class="btn-success" onclick="startLevelWithDifficulty(1)" style="width: 100%; margin: 8px 0; padding: 14px;">
                         🟢 BÁSICO (+100 XP)
                     </button>
-                    <button class="btn-success" onclick="startLevelWithDifficulty(2)" style="width: 100%; margin: 8px 0; background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%); color: #fff; padding: 14px;">
+                    <button class="btn-success" onclick="startLevelWithDifficulty(2)" style="width: 100%; margin: 8px 0; background: linear-gradient(135deg, #d97706 0%, #b45309 100%); color: #fff; padding: 14px;">
                         🟠 INTERMEDIO (+200 XP)
                     </button>
-                    <button class="btn-success" onclick="startLevelWithDifficulty(3)" style="width: 100%; margin: 8px 0; background: linear-gradient(135deg, #FF8BA7 0%, #E65C7B 100%); color: #fff; padding: 14px;">
+                    <button class="btn-success" onclick="startLevelWithDifficulty(3)" style="width: 100%; margin: 8px 0; background: linear-gradient(135deg, #d93856 0%, #b91c3c 100%); color: #fff; padding: 14px;">
                         🔴 AVANZADO (+300 XP)
                     </button>
                     
@@ -902,7 +901,7 @@
             
             if (q.context) {
                 document.getElementById('caseContext').style.display = 'block';
-                document.getElementById('caseContext').innerHTML = `<strong style="color:#CDB4DB;">📌 CASO DE ESTUDIO:</strong><br>${q.context}`;
+                document.getElementById('caseContext').innerHTML = `<strong style="color:#5C3875;">📌 CASO DE ESTUDIO:</strong><br>${q.context}`;
             } else {
                 document.getElementById('caseContext').style.display = 'none';
             }
@@ -1045,7 +1044,7 @@
         function updateLeaderboardDisplay() {
             const sorted = Object.values(players).sort((a, b) => b.xp - a.xp);
             const container = document.getElementById('leaderboardResult');
-            let html = '<h3 style="color: #CDB4DB; margin-bottom: 15px;">🏆 RANKING DE JUGADORES</h3>';
+            let html = '<h3 style="color: #5C3875; margin-bottom: 15px;">🏆 RANKING DE JUGADORES</h3>';
             sorted.slice(0, 5).forEach((player, index) => {
                 let medal = '';
                 if (index === 0) medal = '🥇';
@@ -1053,9 +1052,9 @@
                 else if (index === 2) medal = '🥉';
                 else medal = '🎮';
                 html += `
-                    <div style="display: flex; justify-content: space-between; padding: 10px; border-bottom: 1px solid rgba(255,255,255,0.05); color: #B2C8CC;">
+                    <div style="display: flex; justify-content: space-between; padding: 10px; border-bottom: 1px solid #C0D3D6; color: #2C4E56;">
                         <div><strong>${medal} #${index + 1} ${player.avatar} ${player.name}</strong></div>
-                        <div><strong style="color:#AEF337;">${player.xp} XP</strong> (Niv. ${player.level})</div>
+                        <div><strong style="color:#437A00;">${player.xp} XP</strong> (Niv. ${player.level})</div>
                     </div>
                 `;
             });
@@ -1097,162 +1096,119 @@
         const PREGUNTAS_PRACTICAS = {
             1: {
                 1: [
-                    {context:"EMPRESA 'TEXTIL ARGENTINA'[cite: 13] - Presupuesta 50,000 u. Inv. inicial: 3,000 u. Inv. final: 8,000 u.",text:"¿Cuántas unidades debe PRODUCIR?",options:["a) 50,000 u","b) 55,000 u","c) 45,000 u","d) 58,000 u"],correct:1,explanation:"Unidades a Producir = Ventas + Inv. Final - Inv. Inicial = 50,000 + 8,000 - 3,000 = 55,000 u[cite: 13].",calculation:"Ventas: 50,000\n+ Inv. final: 8,000\n- Inv. inicial: 3,000\n= 55,000 u"},
-                    {context:"EMPRESA 'PANIFICADORA DEL SUR'[cite: 13]",text:"¿Cuál es el 'HILO CONDUCTOR' del presupuesto integral?",options:["a) Costos fijos","b) PRESUPUESTO DE VENTAS (unidades)","c) Presupuesto de caja","d) Inversión"],correct:1,explanation:"El PRESUPUESTO DE VENTAS en UNIDADES es la base para desencadenar el resto de los presupuestos operativos[cite: 13].",calculation:"Ventas → Producción → Materiales, MOD, CIF"},
-                    {context:"EMPRESA 'MUEBLES CÓRDOBA'[cite: 13]",text:"¿Cuál es la diferencia entre presupuestos operativos y financieros?",options:["a) Operativos=ingresos","b) Operativos=devengado, Financieros=percibido","c) No hay diferencia","d) Operativos=mensuales"],correct:1,explanation:"Los presupuestos operativos se guían por el criterio del devengado, mientras que los financieros miden el flujo de efectivo por lo percibido/pagado[cite: 13].",calculation:"Operativos → Estado de Resultados\nFinancieros → Presupuesto de Caja"},
-                    {context:"EMPRESA 'CONFECCIONES LUXE'[cite: 13] - Costo real $220K, Presupuestado $200K",text:"¿Cuál es la VARIACIÓN?",options:["a) $20,000 Favorable","b) $20,000 Desfavorable","c) Neutral","d) $10,000"],correct:1,explanation:"Al ser el costo real mayor al costo presupuestado por $20,000, la variación resulta Desfavorable[cite: 13].",calculation:"Costo real ($220K) > Costo presupuestado ($200K)\n= $20,000 DESFAVORABLE"},
-                    {context:"FÁBRICA 'ACEROS'[cite: 13]",text:"¿Cuándo una variación es DESFAVORABLE?",options:["a) Costo muy alto","b) AUMENTA costos O REDUCE ingresos","c) Presupuesto pequeño","d) Siempre"],correct:1,explanation:"Una variación es desfavorable cuando disminuye la utilidad proyectada, ya sea por mayor costo o menor ingreso[cite: 13].",calculation:"Desfavorable = Utilidad disminuye\nFavorable = Utilidad aumenta"},
-                    {context:"EJERCICIO 5 (GTP)[cite: 13] - Ventas proyectadas: 25,000 u. Inv. Inicial PT: 1,500 u. Política: incrementar 500 u de inv. final cada período.",text:"¿Cuántas unidades se deben PRODUCIR en el próximo período?",options:["a) 25,000 u","b) 25,500 u","c) 24,500 u","d) 26,000 u"],correct:1,explanation:"Inv. Final = Inv. Inicial + Incremento = 1,500 + 500 = 2,000 u. Producción = 25,000 + 2,000 - 1,500 = 25,500 u[cite: 13].",calculation:"Ventas: 25,000\n+ Inv. Final (1,500 + 500): 2,000\n- Inv. Inicial: 1,500\n= 25,500 u"},
-                    {context:"EJERCICIO 8 (GTP)[cite: 13] - Ventas Nov: 1,980 u. Inv. Final: 200 u. Inv. Inicial: 170 u. Horas MOD/u: 15 hs. Tarifa: $15/hr. Cargas Sociales: 35%.",text:"¿A cuánto asciende el costo total de SUELDOS de MOD (sin cargas sociales)?",options:["a) $452,250","b) $610,537.50","c) $445,500","d) $158,287.50"],correct:0,explanation:"Producción = 1,980 + 200 - 170 = 2,010 u. Hs Totales = 2,010 * 15 = 30,150 hs. Sueldos = 30,150 * $15 = $452,250[cite: 13].",calculation:"Unid. Producir = 2,010 u\nHs MOD = 2,010 × 15 = 30,150 hs\nSueldos MOD = 30,150 × $15 = $452,250"},
-                    {context:"EJERCICIO 6 (GTP)[cite: 13] - Período 1: Unidades a producir = 800 u. Consumo MP por unidad = 2 Kg. Precio MP = $10/Kg.",text:"¿Cuál es el Costo Total de Materia Prima a UTILIZAR en el Período 1?",options:["a) $15,000","b) $16,000","c) $160,000","d) $26,000"],correct:1,explanation:"MP a utilizar = 800 u * 2 Kg = 1,600 Kg. Costo = 1,600 Kg * $10 = $16,000[cite: 13].",calculation:"Unid. Producir: 800\nKg MP = 800 × 2 = 1,600 Kg\nCosto MP = 1,600 Kg × $10 = $16,000"}
+                    {context:"EMPRESA 'TEXTIL ARGENTINA' - Presupuesta 50,000 u. Inv. inicial: 3,000 u. Inv. final: 8,000 u.",text:"¿Cuántas unidades debe PRODUCIR?",options:["a) 50,000 u","b) 55,000 u","c) 45,000 u","d) 58,000 u"],correct:1,explanation:"Unidades a Producir = Ventas + Inv. Final - Inv. Inicial = 50,000 + 8,000 - 3,000 = 55,000 u.",calculation:"Ventas: 50,000\n+ Inv. final: 8,000\n- Inv. inicial: 3,000\n= 55,000 u"},
+                    {context:"EMPRESA 'PANIFICADORA DEL SUR'",text:"¿Cuál es el 'HILO CONDUCTOR' del presupuesto integral?",options:["a) Costos fijos","b) PRESUPUESTO DE VENTAS (unidades)","c) Presupuesto de caja","d) Inversión"],correct:1,explanation:"El PRESUPUESTO DE VENTAS en UNIDADES es la base para desencadenar el resto de los presupuestos operativos.",calculation:"Ventas → Producción → Materiales, MOD, CIF"},
+                    {context:"EMPRESA 'MUEBLES CÓRDOBA'",text:"¿Cuál es la diferencia entre presupuestos operativos y financieros?",options:["a) Operativos=ingresos","b) Operativos=devengado, Financieros=percibido","c) No hay diferencia","d) Operativos=mensuales"],correct:1,explanation:"Los presupuestos operativos se guían por el criterio del devengado, mientras que los financieros miden el flujo de efectivo por lo percibido/pagado.",calculation:"Operativos → Estado de Resultados\nFinancieros → Presupuesto de Caja"},
+                    {context:"EMPRESA 'CONFECCIONES LUXE' - Costo real $220K, Presupuestado $200K",text:"¿Cuál es la VARIACIÓN?",options:["a) $20,000 Favorable","b) $20,000 Desfavorable","c) Neutral","d) $10,000"],correct:1,explanation:"Al ser el costo real mayor al costo presupuestado por $20,000, la variación resulta Desfavorable.",calculation:"Costo real ($220K) > Costo presupuestado ($200K)\n= $20,000 DESFAVORABLE"},
+                    {context:"FÁBRICA 'ACEROS'",text:"¿Cuándo una variación es DESFAVORABLE?",options:["a) Costo muy alto","b) AUMENTA costos O REDUCE ingresos","c) Presupuesto pequeño","d) Siempre"],correct:1,explanation:"Una variación es desfavorable cuando disminuye la utilidad proyectada, ya sea por mayor costo o menor ingreso.",calculation:"Desfavorable = Utilidad disminuye\nFavorable = Utilidad aumenta"},
+                    {context:"EJERCICIO 5 (GTP) - Ventas proyectadas: 25,000 u. Inv. Inicial PT: 1,500 u. Política: incrementar 500 u de inv. final cada período.",text:"¿Cuántas unidades se deben PRODUCIR en el próximo período?",options:["a) 25,000 u","b) 25,500 u","c) 24,500 u","d) 26,000 u"],correct:1,explanation:"Inv. Final = Inv. Inicial + Incremento = 1,500 + 500 = 2,000 u. Producción = 25,000 + 2,000 - 1,500 = 25,500 u.",calculation:"Ventas: 25,000\n+ Inv. Final (1,500 + 500): 2,000\n- Inv. Inicial: 1,500\n= 25,500 u"},
+                    {context:"EJERCICIO 8 (GTP) - Ventas Nov: 1,980 u. Inv. Final: 200 u. Inv. Inicial: 170 u. Horas MOD/u: 15 hs. Tarifa: $15/hr. Cargas Sociales: 35%.",text:"¿A cuánto asciende el costo total de SUELDOS de MOD (sin cargas sociales)?",options:["a) $452,250","b) $610,537.50","c) $445,500","d) $158,287.50"],correct:0,explanation:"Producción = 1,980 + 200 - 170 = 2,010 u. Hs Totales = 2,010 * 15 = 30,150 hs. Sueldos = 30,150 * $15 = $452,250.",calculation:"Unid. Producir = 2,010 u\nHs MOD = 2,010 × 15 = 30,150 hs\nSueldos MOD = 30,150 × $15 = $452,250"},
+                    {context:"EJERCICIO 6 (GTP) - Período 1: Unidades a producir = 800 u. Consumo MP por unidad = 2 Kg. Precio MP = $10/Kg.",text:"¿Cuál es el Costo Total de Materia Prima a UTILIZAR en el Período 1?",options:["a) $15,000","b) $16,000","c) $160,000","d) $26,000"],correct:1,explanation:"MP a utilizar = 800 u * 2 Kg = 1,600 Kg. Costo = 1,600 Kg * $10 = $16,000.",calculation:"Unid. Producir: 800\nKg MP = 800 × 2 = 1,600 Kg\nCosto MP = 1,600 Kg × $10 = $16,000"}
                 ],
                 2: [
-                    {context:"EMPRESA 'BEBIDAS PREMIUM'[cite: 13] - Presupuesta 60,000 litros, CMg $2.50. Vende 50,000 litros.",text:"¿IMPACTO por volumen menor?",options:["a) $15,000 D","b) $25,000 D","c) $25,000 F","d) $50,000 D"],correct:1,explanation:"10,000 litros no vendidos × $2.50 = $25,000 DESFAVORABLE[cite: 13].",calculation:"Dif: 60K - 50K = 10K\n× $2.50 = $25,000 D"},
-                    {context:"DISTRIBUIDORA 'LOGÍSTICA'[cite: 13] - Compra $500K. Paga 50% contado, 50% en 30 días.",text:"¿FLUJO DE EFECTIVO en presupuestación?",options:["a) $500,000","b) $250,000","c) $750,000","d) $0"],correct:1,explanation:"Solo el 50% se desembolsa en el mes corrido bajo el criterio del percibido[cite: 13].",calculation:"Presup: $500K\nCaja (50%): $250K"},
-                    {context:"EMPRESA 'CONFECCIONES'[cite: 13] - CF $400K, CMg $30/u, Presupuesto 20,000 u",text:"¿PUNTO DE EQUILIBRIO?",options:["a) 10,000 u","b) 13,333 u","c) 16,667 u","d) 20,000 u"],correct:1,explanation:"PE = CF / CMg = $400,000 / $30 = 13,333 unidades[cite: 13].",calculation:"PE = $400K ÷ $30\n = 13,333 u"},
-                    {context:"FÁBRICA 'ACEROS'[cite: 13] - Variación de cantidad en MOD",text:"¿RESPONSABLE?",options:["a) Gerente Compras","b) JEFE DE PLANTA","c) Gerente Ventas","d) Controller"],correct:1,explanation:"El Jefe de Planta controla la productividad y la eficiencia operativa del personal[cite: 13].",calculation:"Cantidad → Jefe Planta\nPrecio → Gerente Compras"},
-                    {context:"PANADERÍA[cite: 13] - Consumo 20,000 kg. Inv. inicial 1,500 kg. Inv. final 2,500 kg.",text:"¿COMPRA DE HARINA?",options:["a) 18,000 kg","b) 19,000 kg","c) 21,000 kg","d) 23,000 kg"],correct:2,explanation:"Compras = Consumo + Inv. Final - Inv. Inicial = 20,000 + 2,500 - 1,500 = 21,000 kg[cite: 13].",calculation:"Compra = 20K + 2.5K - 1.5K\n = 21,000 kg"},
-                    {context:"EJERCICIO 9 (GTP)[cite: 13] - Método Punto Alto - Punto Bajo para Energía: 6,000 hs MOD ($1,320) y 9,000 hs MOD ($1,680).",text:"¿Cuál es la TASA VARIABLE por hora MOD y el COSTO FIJO de Energía?",options:["a) TV: $0.67/hr, CF: $0","b) TV: $0.12/hr, CF: $600","c) TV: $0.79/hr, CF: $4,500","d) TV: $0.12/hr, CF: $720"],correct:1,explanation:"TV = ($1,680 - $1,320) / (9,000 - 6,000) = $360 / 3,000 = $0.12/hr. CF = $1,320 - (6,000 * $0.12) = $600[cite: 13].",calculation:"TV = $360 / 3,000 hs = $0.12/hr\nCF = $1,320 - $720 = $600"},
-                    {context:"EJERCICIO 10 (GTP - TEKLA)[cite: 13] - Nivel base 100,000 Hs Máq. Reparaciones: $2 p/h máq (aumentará 20%). Otros: $160,000 (80% fijos, se reducirá 30%).",text:"¿Cuál es el TASA VARIABLE total revisada por Hora Máquina de 'Otros'?",options:["a) $0.32 p/h","b) $0.224 p/h","c) $0.16 p/h","d) $2.40 p/h"],correct:1,explanation:"Parte Var original = 20% de $160,000 = $32,000 (o $0.32 p/h). Con reducción del 30%: $0.32 * (1 - 0.30) = $0.224 p/h[cite: 13].",calculation:"Var Original = $32,000 / 100,000 hs = $0.32 p/h\nRevisado (-30%) = $0.32 × 0.70 = $0.224 p/h"},
-                    {context:"EJERCICIO 11 (BATISTA)[cite: 13] - Producción: 8,000 u. Tarifa MOD: $2.20/hr (incluye 10% cargas sociales). Hs MOD/u = 6 hs.",text:"¿Cuál es el Costo Total de Cargas Sociales de MOD presupuestado para enero?",options:["a) $96,000","b) $9,600","c) $105,600","d) $10,560"],correct:1,explanation:"Sueldos base por hora = $2.00. Para 8,000 u * 6 hs = 48,000 hs. Sueldos = $96,000. Cargas Sociales (10%) = $9,600[cite: 13].",calculation:"Hs Totales = 48,000 hs\nSueldos Base = 48,000 × $2.00 = $96,000\nCargas Sociales (10%) = $9,600"}
+                    {context:"EMPRESA 'BEBIDAS PREMIUM' - Presupuesta 60,000 litros, CMg $2.50. Vende 50,000 litros.",text:"¿IMPACTO por volumen menor?",options:["a) $15,000 D","b) $25,000 D","c) $25,000 F","d) $50,000 D"],correct:1,explanation:"10,000 litros no vendidos × $2.50 = $25,000 DESFAVORABLE.",calculation:"Dif: 60K - 50K = 10K\n× $2.50 = $25,000 D"},
+                    {context:"DISTRIBUIDORA 'LOGÍSTICA' - Compra $500K. Paga 50% contado, 50% en 30 días.",text:"¿FLUJO DE EFECTIVO en presupuestación?",options:["a) $500,000","b) $250,000","c) $750,000","d) $0"],correct:1,explanation:"Solo el 50% se desembolsa en el mes corrido bajo el criterio del percibido.",calculation:"Presup: $500K\nCaja (50%): $250K"},
+                    {context:"EMPRESA 'CONFECCIONES' - CF $400K, CMg $30/u, Presupuesto 20,000 u",text:"¿PUNTO DE EQUILIBRIO?",options:["a) 10,000 u","b) 13,333 u","c) 16,667 u","d) 20,000 u"],correct:1,explanation:"PE = CF / CMg = $400,000 / $30 = 13,333 unidades.",calculation:"PE = $400K ÷ $30\n = 13,333 u"},
+                    {context:"FÁBRICA 'ACEROS' - Variación de cantidad en MOD",text:"¿RESPONSABLE?",options:["a) Gerente Compras","b) JEFE DE PLANTA","c) Gerente Ventas","d) Controller"],correct:1,explanation:"El Jefe de Planta controla la productividad y la eficiencia operativa del personal.",calculation:"Cantidad → Jefe Planta\nPrecio → Gerente Compras"},
+                    {context:"PANADERÍA - Consumo 20,000 kg. Inv. inicial 1,500 kg. Inv. final 2,500 kg.",text:"¿COMPRA DE HARINA?",options:["a) 18,000 kg","b) 19,000 kg","c) 21,000 kg","d) 23,000 kg"],correct:2,explanation:"Compras = Consumo + Inv. Final - Inv. Inicial = 20,000 + 2,500 - 1,500 = 21,000 kg.",calculation:"Compra = 20K + 2.5K - 1.5K\n = 21,000 kg"},
+                    {context:"EJERCICIO 9 (GTP) - Método Punto Alto - Punto Bajo para Energía: 6,000 hs MOD ($1,320) y 9,000 hs MOD ($1,680).",text:"¿Cuál es la TASA VARIABLE por hora MOD y el COSTO FIJO de Energía?",options:["a) TV: $0.67/hr, CF: $0","b) TV: $0.12/hr, CF: $600","c) TV: $0.79/hr, CF: $4,500","d) TV: $0.12/hr, CF: $720"],correct:1,explanation:"TV = ($1,680 - $1,320) / (9,000 - 6,000) = $360 / 3,000 = $0.12/hr. CF = $1,320 - (6,000 * $0.12) = $600.",calculation:"TV = $360 / 3,000 hs = $0.12/hr\nCF = $1,320 - $720 = $600"},
+                    {context:"EJERCICIO 10 (GTP - TEKLA) - Nivel base 100,000 Hs Máq. Reparaciones: $2 p/h máq (aumentará 20%). Otros: $160,000 (80% fijos, se reducirá 30%).",text:"¿Cuál es el TASA VARIABLE total revisada por Hora Máquina de 'Otros'?",options:["a) $0.32 p/h","b) $0.224 p/h","c) $0.16 p/h","d) $2.40 p/h"],correct:1,explanation:"Parte Var original = 20% de $160,000 = $32,000 (o $0.32 p/h). Con reducción del 30%: $0.32 * (1 - 0.30) = $0.224 p/h.",calculation:"Var Original = $32,000 / 100,000 hs = $0.32 p/h\nRevisado (-30%) = $0.32 × 0.70 = $0.224 p/h"},
+                    {context:"EJERCICIO 11 (BATISTA) - Producción: 8,000 u. Tarifa MOD: $2.20/hr (incluye 10% cargas sociales). Hs MOD/u = 6 hs.",text:"¿Cuál es el Costo Total de Cargas Sociales de MOD presupuestado para enero?",options:["a) $96,000","b) $9,600","c) $105,600","d) $10,560"],correct:1,explanation:"Sueldos base por hora = $2.00. Para 8,000 u * 6 hs = 48,000 hs. Sueldos = $96,000. Cargas Sociales (10%) = $9,600.",calculation:"Hs Totales = 48,000 hs\nSueldos Base = 48,000 × $2.00 = $96,000\nCargas Sociales (10%) = $9,600"}
                 ],
                 3: [
-                    {context:"TEXTIL[cite: 13] - Venta real $1.2M vs Presup $1M. Costo variable real 65% vs Presup 60%. CF real $200K vs $180K",text:"¿VARIACIÓN DE UTILIDAD OPERATIVA?",options:["a) +$20,000 F","b) -$20,000 D","c) $0","d) +$50,000 F"],correct:2,explanation:"Utilidad Presupuestada = $1M - $600K - $180K = $220K. Real = $1.2M - $780K - $200K = $220K. Variación $0[cite: 13].",calculation:"Presup: $220K\nReal: $220K\nVar: $0"},
-                    {context:"FÁBRICA 'AUTO-PARTES'[cite: 13] - Modifica presupuesto a mitad de año por inflación (30% -> 60%)",text:"¿Qué TIPO de presupuesto aplica?",options:["a) Estático","b) PRESUPUESTO FLEXIBLE / REVISADO","c) Base Cero","d) Kaizen"],correct:1,explanation:"Se requiere ajustar la base por cambios en variables macroeconómicas mediante un presupuesto flexible o revisado[cite: 13].",calculation:"Ajuste por inflación\n= Presupuesto Flexible"},
-                    {context:"EMPRESA 'ELECTRO'[cite: 13] - Presupuesto Base Cero (PBC)",text:"¿CARACTERÍSTICA PRINCIPAL?",options:["a) Suma % año anterior","b) JUSTIFICA CADA GASTO desde cero","c) Solo para ventas","d) No usa costos fijos"],correct:1,explanation:"PBC exige rejustificar cada partida de gastos desde cero sin arrastrar ineficiencias históricas[cite: 13].",calculation:"Sin arrastre histórico\nJustificación total"},
-                    {context:"LÁCTEOS[cite: 13] - Producción real 45,000 u. Presupuestado 50,000 u. Costo fijo total $500K.",text:"¿VARIACIÓN DE VOLUMEN de CF?",options:["a) $0","b) $50,000 D","c) $50,000 F","d) $25,000 D"],correct:1,explanation:"La menor producción genera una subabsorción de costos fijos de $50,000 D[cite: 13].",calculation:"Subabsorción\n= (50K - 45K) * Tasa CF"},
-                    {context:"CONSULTORA[cite: 13] - Presupuesto de Tesorería proyecta déficit en Mes 3",text:"¿MEDIDA PREVENTIVA recomendada?",options:["a) Reducir ventas","b) Negociar línea de crédito o adelantar cobros","c) Aumentar CF","d) No hacer nada"],correct:1,explanation:"El presupuesto financiero prevé faltantes para tomar medidas anticipadas como financiamiento o cobranzas aceleradas[cite: 13].",calculation:"Déficit proyectado\n→ Financiamiento previo"},
-                    {context:"EJERCICIO 10 (GTP - TEKLA)[cite: 13] - Fórmula de Presupuesto Flexible: Costos Fijos = $661,600; Tasa Variable = $6.924 por hora máquina.",text:"¿Cuál es el Presupuesto Total de CIF para un nivel de actividad de 150,000 Hs Máquina?",options:["a) $1,180,900","b) $1,700,200","c) $1,354,000","d) $1,038,600"],correct:1,explanation:"Presupuesto = $661,600 + (150,000 * $6.924) = $661,600 + $1,038,600 = $1,700,200[cite: 13].",calculation:"CF = $661,600\nCV = 150,000 × $6.924 = $1,038,600\nTotal = $1,700,200"},
-                    {context:"EJERCICIO 6 (GTP)[cite: 13] - Período 2 por Costeo por Absorción. Ventas: $15,000,000. Costo de Ventas: $322,174.",text:"¿A cuánto asciende la UTILIDAD BRUTA del Período 2?",options:["a) $9,792,000","b) $14,677,826","c) $12,500,000","d) $14,792,000"],correct:1,explanation:"Utilidad Bruta = Ventas - Costo de Ventas = $15,000,000 - $322,174 = $14,677,826[cite: 13].",calculation:"Ventas: $15,000,000\n- CMV: $322,174\n= Utilidad Bruta: $14,677,826"},
-                    {context:"EJERCICIO 11 (BATISTA)[cite: 13] - Presupuesto Financiero de Enero. Saldo Inicial de Caja: $9,600. Colocación excedente mes anterior: $200. Rendimiento de inversiones: $15. Ventas cobradas contado: $504,000. Egresos operativos y de capital totales: $376,640. Saldo mínimo deseado de caja: $9,600.",text:"¿Cuánto es el monto a colocar en INVERSIONES TRANSITORIAS al final de enero?",options:["a) $137,175","b) $127,575","c) $128,000","d) $147,400"],correct:1,explanation:"Disponible = $9,600 + $200 + $15 + $504,000 = $513,815. Excedente antes de saldo mínimo = $513,815 - $376,640 = $137,175. Menos Saldo Deseado ($9,600) = $127,575 a Inversiones[cite: 13].",calculation:"Disponible: $513,815\n- Egresos: $376,640\n= Excedente: $137,175\n- Saldo Mínimo: $9,600\n= Inversión: $127,575"}
+                    {context:"TEXTIL - Venta real $1.2M vs Presup $1M. Costo variable real 65% vs Presup 60%. CF real $200K vs $180K",text:"¿VARIACIÓN DE UTILIDAD OPERATIVA?",options:["a) +$20,000 F","b) -$20,000 D","c) $0","d) +$50,000 F"],correct:2,explanation:"Utilidad Presupuestada = $1M - $600K - $180K = $220K. Real = $1.2M - $780K - $200K = $220K. Variación $0.",calculation:"Presup: $220K\nReal: $220K\nVar: $0"},
+                    {context:"FÁBRICA 'AUTO-PARTES' - Modifica presupuesto a mitad de año por inflación (30% -> 60%)",text:"¿Qué TIPO de presupuesto aplica?",options:["a) Estático","b) PRESUPUESTO FLEXIBLE / REVISADO","c) Base Cero","d) Kaizen"],correct:1,explanation:"Se requiere ajustar la base por cambios en variables macroeconómicas mediante un presupuesto flexible o revisado.",calculation:"Ajuste por inflación\n= Presupuesto Flexible"},
+                    {context:"EMPRESA 'ELECTRO' - Presupuesto Base Cero (PBC)",text:"¿CARACTERÍSTICA PRINCIPAL?",options:["a) Suma % año anterior","b) JUSTIFICA CADA GASTO desde cero","c) Solo para ventas","d) No usa costos fijos"],correct:1,explanation:"PBC exige rejustificar cada partida de gastos desde cero sin arrastrar ineficiencias históricas.",calculation:"Sin arrastre histórico\nJustificación total"},
+                    {context:"LÁCTEOS - Producción real 45,000 u. Presupuestado 50,000 u. Costo fijo total $500K.",text:"¿VARIACIÓN DE VOLUMEN de CF?",options:["a) $0","b) $50,000 D","c) $50,000 F","d) $25,000 D"],correct:1,explanation:"La menor producción genera una subabsorción de costos fijos de $50,000 D.",calculation:"Subabsorción\n= (50K - 45K) * Tasa CF"},
+                    {context:"CONSULTORA - Presupuesto de Tesorería proyecta déficit en Mes 3",text:"¿MEDIDA PREVENTIVA recomendada?",options:["a) Reducir ventas","b) Negociar línea de crédito o adelantar cobros","c) Aumentar CF","d) No hacer nada"],correct:1,explanation:"El presupuesto financiero prevé faltantes para tomar medidas anticipadas como financiamiento o cobranzas aceleradas.",calculation:"Déficit proyectado\n→ Financiamiento previo"},
+                    {context:"EJERCICIO 10 (GTP - TEKLA) - Fórmula de Presupuesto Flexible: Costos Fijos = $661,600; Tasa Variable = $6.924 por hora máquina.",text:"¿Cuál es el Presupuesto Total de CIF para un nivel de actividad de 150,000 Hs Máquina?",options:["a) $1,180,900","b) $1,700,200","c) $1,354,000","d) $1,038,600"],correct:1,explanation:"Presupuesto = $661,600 + (150,000 * $6.924) = $661,600 + $1,038,600 = $1,700,200.",calculation:"CF = $661,600\nCV = 150,000 × $6.924 = $1,038,600\nTotal = $1,700,200"},
+                    {context:"EJERCICIO 6 (GTP) - Período 2 por Costeo por Absorción. Ventas: $15,000,000. Costo de Ventas: $322,174.",text:"¿A cuánto asciende la UTILIDAD BRUTA del Período 2?",options:["a) $9,792,000","b) $14,677,826","c) $12,500,000","d) $14,792,000"],correct:1,explanation:"Utilidad Bruta = Ventas - Costo de Ventas = $15,000,000 - $322,174 = $14,677,826.",calculation:"Ventas: $15,000,000\n- CMV: $322,174\n= Utilidad Bruta: $14,677,826"},
+                    {context:"EJERCICIO 11 (BATISTA) - Presupuesto Financiero de Enero. Saldo Inicial de Caja: $9,600. Colocación excedente mes anterior: $200. Rendimiento de inversiones: $15. Ventas cobradas contado: $504,000. Egresos operativos y de capital totales: $376,640. Saldo mínimo deseado de caja: $9,600.",text:"¿Cuánto es el monto a colocar en INVERSIONES TRANSITORIAS al final de enero?",options:["a) $137,175","b) $127,575","c) $128,000","d) $147,400"],correct:1,explanation:"Disponible = $9,600 + $200 + $15 + $504,000 = $513,815. Excedente antes de saldo mínimo = $513,815 - $376,640 = $137,175. Menos Saldo Deseado ($9,600) = $127,575 a Inversiones.",calculation:"Disponible: $513,815\n- Egresos: $376,640\n= Excedente: $137,175\n- Saldo Mínimo: $9,600\n= Inversión: $127,575"}
                 ]
             },
             2: {
                 1: [
-                    {context:"FÁBRICA 'PLÁSTICOS'[cite: 13] - Estándar: 2 kg/u a $10/kg. Real: 2.2 kg/u a $10/kg para 1,000 u.",text:"¿VARIACIÓN EFICIENCIA/CANTIDAD?",options:["a) $2,000 F","b) $2,000 D","c) $0","d) $1,000 D"],correct:1,explanation:"(2.2 - 2.0) kg × 1,000 u × $10/kg = $2,000 Desfavorable[cite: 13].",calculation:"(2,200 kg - 2,000 kg) × $10\n= $2,000 D"},
-                    {context:"EMPRESA 'QUÍMICA'[cite: 13]",text:"¿Qué representa un COSTO ESTÁNDAR?",options:["a) El costo histórico","b) El costo QUE DEBERÍA SER en condiciones eficientes","c) El precio de mercado","d) Un promedio"],correct:1,explanation:"Es un patrón normativo de costo eficiente calculado previa a la producción[cite: 13].",calculation:"Costo Objetivo = Estándar"},
-                    {context:"MECÁNICA[cite: 13] - Estándar: 3 hrs MOD/u. Real: 2.8 hrs MOD/u.",text:"¿EFICIENCIA DE MANO DE OBRA?",options:["a) Desfavorable","b) FAVORABLE","c) Neutra","d) No computable"],correct:1,explanation:"Se emplearon menos horas de las pautadas para producir cada unidad[cite: 13].",calculation:"Real (2.8) < Estándar (3.0)\n= FAVORABLE"},
-                    {context:"TEXTIL[cite: 13] - Precio estándar $5/m. Precio real $4.5/m. Compra: 5,000 m.",text:"¿VARIACIÓN PRECIO?",options:["a) $2,500 D","b) $2,500 F","c) $500 F","d) $500 D"],correct:1,explanation:"($4.5 - $5.0) × 5,000 m = $2,500 Favorable[cite: 13].",calculation:"($4.50 - $5.00) × 5,000\n= -$2,500 (F)"},
-                    {context:"FÁBRICA[cite: 13] - Tarifa real MOD $12/hr. Tarifa estándar $10/hr. Horas reales: 1,000 hrs.",text:"¿VARIACIÓN TARIFA?",options:["a) $2,000 F","b) $2,000 D","c) $10,000 D","d) $1,000 F"],correct:1,explanation:"($12 - $10) × 1,000 hrs = $2,000 Desfavorable[cite: 13].",calculation:"($12 - $10) × 1,000\n= $2,000 D"},
-                    {context:"HOJA DE COSTO ESTÁNDAR (BATISTA - GTP)[cite: 13] - Materiales: 20 Kg a $0.40/Kg. MOD: 6 Hs a $2.20/Hr.",text:"¿Cuál es el Costo Estándar Directo (Materiales + MOD) por unidad de producto?",options:["a) $8.00","b) $13.20","c) $21.20","d) $29.95"],correct:2,explanation:"Materiales = $8.00/u. MOD = $13.20/u. Costo Estándar Directo = $8.00 + $13.20 = $21.20 por unidad[cite: 13].",calculation:"Materiales: 20 Kg × $0.40 = $8.00\nMOD: 6 Hs × $2.20 = $13.20\nTotal Directo = $21.20"},
-                    {context:"FÁBRICA DE MUEBLES[cite: 13] - Estándar: 4 metros de madera a $50/metro. Producción real: 100 sillas usando 450 metros de madera a $50/metro.",text:"¿A cuánto asciende la Variación Cantidad de Materiales?",options:["a) $2,500 D","b) $2,500 F","c) $500 D","d) $500 F"],correct:0,explanation:"Cantidad Estándar Permitida = 100 * 4 = 400 m. Variación Cantidad = (450 m - 400 m) * $50 = $2,500 Desfavorable[cite: 13].",calculation:"(450 m - 400 m) × $50 = $2,500 D"},
-                    {context:"PLANTAS INDUSTRIALES[cite: 13] - Tarifa Estándar MOD: $15/hr. Horas Estándar permitidas para la producción real: 1,200 hs. Horas Reales trabajadas: 1,100 hs.",text:"¿Cuál es la Variación Eficiencia de la Mano de Obra Directa?",options:["a) $1,500 Desfavorable","b) $1,500 Favorable","c) $16,500 Favorable","d) $1,000 Favorable"],correct:1,explanation:"Variación Eficiencia MOD = (Hs Reales - Hs Estándar) * Tarifa Estándar = (1,100 - 1,200) * $15 = -$1,500 (Favorable)[cite: 13].",calculation:"(1,100 hs - 1,200 hs) × $15 = -$1,500 (F)"}
+                    {context:"FÁBRICA 'PLÁSTICOS' - Estándar: 2 kg/u a $10/kg. Real: 2.2 kg/u a $10/kg para 1,000 u.",text:"¿VARIACIÓN EFICIENCIA/CANTIDAD?",options:["a) $2,000 F","b) $2,000 D","c) $0","d) $1,000 D"],correct:1,explanation:"(2.2 - 2.0) kg × 1,000 u × $10/kg = $2,000 Desfavorable.",calculation:"(2,200 kg - 2,000 kg) × $10\n= $2,000 D"},
+                    {context:"EMPRESA 'QUÍMICA'",text:"¿Qué representa un COSTO ESTÁNDAR?",options:["a) El costo histórico","b) El costo QUE DEBERÍA SER en condiciones eficientes","c) El precio de mercado","d) Un promedio"],correct:1,explanation:"Es un patrón normativo de costo eficiente calculado previa a la producción.",calculation:"Costo Objetivo = Estándar"},
+                    {context:"MECÁNICA - Estándar: 3 hrs MOD/u. Real: 2.8 hrs MOD/u.",text:"¿EFICIENCIA DE MANO DE OBRA?",options:["a) Desfavorable","b) FAVORABLE","c) Neutra","d) No computable"],correct:1,explanation:"Se emplearon menos horas de las pautadas para producir cada unidad.",calculation:"Real (2.8) < Estándar (3.0)\n= FAVORABLE"},
+                    {context:"TEXTIL - Precio estándar $5/m. Precio real $4.5/m. Compra: 5,000 m.",text:"¿VARIACIÓN PRECIO?",options:["a) $2,500 D","b) $2,500 F","c) $500 F","d) $500 D"],correct:1,explanation:"($4.5 - $5.0) × 5,000 m = $2,500 Favorable.",calculation:"($4.50 - $5.00) × 5,000\n= -$2,500 (F)"},
+                    {context:"FÁBRICA - Tarifa real MOD $12/hr. Tarifa estándar $10/hr. Horas reales: 1,000 hrs.",text:"¿VARIACIÓN TARIFA?",options:["a) $2,000 F","b) $2,000 D","c) $10,000 D","d) $1,000 F"],correct:1,explanation:"($12 - $10) × 1,000 hrs = $2,000 Desfavorable.",calculation:"($12 - $10) × 1,000\n= $2,000 D"},
+                    {context:"HOJA DE COSTO ESTÁNDAR (BATISTA - GTP) - Materiales: 20 Kg a $0.40/Kg. MOD: 6 Hs a $2.20/Hr.",text:"¿Cuál es el Costo Estándar Directo (Materiales + MOD) por unidad de producto?",options:["a) $8.00","b) $13.20","c) $21.20","d) $29.95"],correct:2,explanation:"Materiales = $8.00/u. MOD = $13.20/u. Costo Estándar Directo = $8.00 + $13.20 = $21.20 por unidad.",calculation:"Materiales: 20 Kg × $0.40 = $8.00\nMOD: 6 Hs × $2.20 = $13.20\nTotal Directo = $21.20"},
+                    {context:"FÁBRICA DE MUEBLES - Estándar: 4 metros de madera a $50/metro. Producción real: 100 sillas usando 450 metros de madera a $50/metro.",text:"¿A cuánto asciende la Variación Cantidad de Materiales?",options:["a) $2,500 D","b) $2,500 F","c) $500 D","d) $500 F"],correct:0,explanation:"Cantidad Estándar Permitida = 100 * 4 = 400 m. Variación Cantidad = (450 m - 400 m) * $50 = $2,500 Desfavorable.",calculation:"(450 m - 400 m) × $50 = $2,500 D"},
+                    {context:"PLANTAS INDUSTRIALES - Tarifa Estándar MOD: $15/hr. Horas Estándar permitidas para la producción real: 1,200 hs. Horas Reales trabajadas: 1,100 hs.",text:"¿Cuál es la Variación Eficiencia de la Mano de Obra Directa?",options:["a) $1,500 Desfavorable","b) $1,500 Favorable","c) $16,500 Favorable","d) $1,000 Favorable"],correct:1,explanation:"Variación Eficiencia MOD = (Hs Reales - Hs Estándar) * Tarifa Estándar = (1,100 - 1,200) * $15 = -$1,500 (Favorable).",calculation:"(1,100 hs - 1,200 hs) × $15 = -$1,500 (F)"}
                 ],
                 2: [
-                    {context:"METALÚRGICA[cite: 13] - Horas presup. 10,000. Horas reales 9,500. CIF Fijos presup. $100K. CIF Fijos reales $102K.",text:"¿VARIACIÓN PRESUPUESTO DE CIF FIJOS?",options:["a) $2,000 D","b) $2,000 F","c) $5,000 D","d) $7,000 D"],correct:0,explanation:"Real ($102K) - Presupuestado ($100K) = $2,000 Desfavorable[cite: 13].",calculation:"$102,000 - $100,000\n= $2,000 D"},
-                    {context:"EMPRESA 'CALZADO'[cite: 13] - Estándar Cuero: 1.5 m² a $20/m². Real: 1,400 m² a $22/m² para producir 1,000 pares.",text:"¿VARIACIÓN PRECIO Y CANTIDAD?",options:["a) P: $2,800 D, C: $2,000 F","b) P: $2,000 F, C: $2,800 D","c) P: $1,000 D, C: $1,000 F","d) P: $0, C: $0"],correct:0,explanation:"Var Precio: ($22-$20)*1,400 = $2,800 D. Var Cantidad: (1,400 - 1,500)*$20 = -$2,000 F[cite: 13].",calculation:"Var P = $2,800 D\nVar C = $2,000 F"},
-                    {context:"ALIMENTICIA[cite: 13] - Mezcla de MP: Estándar A=60%, B=40%. Real A=50%, B=50%. MP 'B' es más costosa.",text:"¿IMPACTO DE VARIACIÓN MEZCLA?",options:["a) Favorable","b) DESFAVORABLE","c) Sin impacto","d) Solo en volumen"],correct:1,explanation:"Aumentar el porcentaje del insumo de mayor costo genera un sesgo desfavorable en la variación mezcla[cite: 13].",calculation:"Mayor % MP cara\n= Var Mezcla D"},
-                    {context:"FÁBRICA[cite: 13] - Estándar MOD: 2 hrs a $15/hr. Real: 2.1 hrs a $14/hr.",text:"¿VARIACIÓN TOTAL MOD por unidad?",options:["a) $0.60 F","b) $0.60 D","c) $1.00 D","d) $0.40 F"],correct:0,explanation:"Costo Est = $30. Costo Real = $29.40. Diferencia = $0.60 Favorable[cite: 13].",calculation:"Estándar: $30.00\nReal: $29.40\nVar Total: $0.60 F"},
-                    {context:"FÁBRICA[cite: 13] - Tasa de aplicación de CIF basada en Hs Hombre.",text:"¿Si aumenta la eficiencia de la mano de obra?",options:["a) Aumenta CIF aplicado","b) Disminuye CIF aplicado","c) No cambia","d) Faltan datos"],correct:1,explanation:"Al usarse menos horas efectivas, se aplica un monto menor de CIF a los productos[cite: 13].",calculation:"Menos horas real\n→ Menor CIF aplicado"},
-                    {context:"EJERCICIO 11 (BATISTA - GTP)[cite: 13] - Presupuesto CIF Enero: NAP = 48,000 Hs MOD. CIF Variables = $1.20/hr. CIF Fijos = $12,400.",text:"¿Cuál es la TASA TOTAL PRETERMINADA DE CIF por hora de MOD?",options:["a) $1.20 / hr","b) $1.458 / hr","c) $0.258 / hr","d) $2.00 / hr"],correct:1,explanation:"CIF Var = $57,600. CIF Total = $57,600 + $12,400 = $70,000. Tasa Total = $70,000 / 48,000 hs = $1.458/hr[cite: 13].",calculation:"CIF Var: 48,000 × $1.20 = $57,600\nCIF Total = $70,000\nTasa = $70,000 / 48,000 hs = $1.458/hr"},
-                    {context:"EJERCICIO 11 (BATISTA - GTP)[cite: 13] - Hoja de Costo Estándar: Materiales $8.00, MOD $13.20. CIF: 6 hs MOD * $1.458/hr = $8.75.",text:"¿Cuál es el COSTO ESTÁNDAR UNITARIO COMPLETO de la unidad terminada?",options:["a) $21.20","b) $29.95","c) $28.75","d) $22.65"],correct:1,explanation:"Costo Unitario Estándar = $8.00 (Materiales) + $13.20 (MOD) + $8.75 (CIF) = $29.95[cite: 13].",calculation:"Materiales: $8.00\nMOD: $13.20\nCIF: $8.75\nTotal = $29.95"},
-                    {context:"EMPRESA METALÚRGICA[cite: 13] - MOD Estándar: 500 hs a $10/hr. Real: 520 hs a $11/hr.",text:"¿Cuál es la Variación Tarifa y la Variación Eficiencia de la MOD?",options:["a) Tarifa: $520 D, Eficiencia: $200 D","b) Tarifa: $500 D, Eficiencia: $200 D","c) Tarifa: $520 F, Eficiencia: $200 F","d) Tarifa: $200 D, Eficiencia: $520 D"],correct:0,explanation:"Var Tarifa = (11 - 10) * 520 = $520 D. Var Eficiencia = (520 - 500) * 10 = $200 D[cite: 13].",calculation:"Var Tarifa = $1 × 520 hs = $520 D\nVar Eficiencia = 20 hs × $10 = $200 D"}
+                    {context:"METALÚRGICA - Horas presup. 10,000. Horas reales 9,500. CIF Fijos presup. $100K. CIF Fijos reales $102K.",text:"¿VARIACIÓN PRESUPUESTO DE CIF FIJOS?",options:["a) $2,000 D","b) $2,000 F","c) $5,000 D","d) $7,000 D"],correct:0,explanation:"Real ($102K) - Presupuestado ($100K) = $2,000 Desfavorable.",calculation:"$102,000 - $100,000\n= $2,000 D"},
+                    {context:"EMPRESA 'CALZADO' - Estándar Cuero: 1.5 m² a $20/m². Real: 1,400 m² a $22/m² para producir 1,000 pares.",text:"¿VARIACIÓN PRECIO Y CANTIDAD?",options:["a) P: $2,800 D, C: $2,000 F","b) P: $2,000 F, C: $2,800 D","c) P: $1,000 D, C: $1,000 F","d) P: $0, C: $0"],correct:0,explanation:"Var Precio: ($22-$20)*1,400 = $2,800 D. Var Cantidad: (1,400 - 1,500)*$20 = -$2,000 F.",calculation:"Var P = $2,800 D\nVar C = $2,000 F"},
+                    {context:"ALIMENTICIA - Mezcla de MP: Estándar A=60%, B=40%. Real A=50%, B=50%. MP 'B' es más costosa.",text:"¿IMPACTO DE VARIACIÓN MEZCLA?",options:["a) Favorable","b) DESFAVORABLE","c) Sin impacto","d) Solo en volumen"],correct:1,explanation:"Aumentar el porcentaje del insumo de mayor costo genera un sesgo desfavorable en la variación mezcla.",calculation:"Mayor % MP cara\n= Var Mezcla D"},
+                    {context:"FÁBRICA - Estándar MOD: 2 hrs a $15/hr. Real: 2.1 hrs a $14/hr.",text:"¿VARIACIÓN TOTAL MOD por unidad?",options:["a) $0.60 F","b) $0.60 D","c) $1.00 D","d) $0.40 F"],correct:0,explanation:"Costo Est = $30. Costo Real = $29.40. Diferencia = $0.60 Favorable.",calculation:"Estándar: $30.00\nReal: $29.40\nVar Total: $0.60 F"},
+                    {context:"FÁBRICA - Tasa de aplicación de CIF basada en Hs Hombre.",text:"¿Si aumenta la eficiencia de la mano de obra?",options:["a) Aumenta CIF aplicado","b) Disminuye CIF aplicado","c) No cambia","d) Faltan datos"],correct:1,explanation:"Al usarse menos horas efectivas, se aplica un monto menor de CIF a los productos.",calculation:"Menos horas real\n→ Menor CIF aplicado"},
+                    {context:"EJERCICIO 11 (BATISTA - GTP) - Presupuesto CIF Enero: NAP = 48,000 Hs MOD. CIF Variables = $1.20/hr. CIF Fijos = $12,400.",text:"¿Cuál es la TASA TOTAL PRETERMINADA DE CIF por hora de MOD?",options:["a) $1.20 / hr","b) $1.458 / hr","c) $0.258 / hr","d) $2.00 / hr"],correct:1,explanation:"CIF Var = $57,600. CIF Total = $57,600 + $12,400 = $70,000. Tasa Total = $70,000 / 48,000 hs = $1.458/hr.",calculation:"CIF Var: 48,000 × $1.20 = $57,600\nCIF Total = $70,000\nTasa = $70,000 / 48,000 hs = $1.458/hr"},
+                    {context:"EJERCICIO 11 (BATISTA - GTP) - Hoja de Costo Estándar: Materiales $8.00, MOD $13.20. CIF: 6 hs MOD * $1.458/hr = $8.75.",text:"¿Cuál es el COSTO ESTÁNDAR UNITARIO COMPLETO de la unidad terminada?",options:["a) $21.20","b) $29.95","c) $28.75","d) $22.65"],correct:1,explanation:"Costo Unitario Estándar = $8.00 (Materiales) + $13.20 (MOD) + $8.75 (CIF) = $29.95.",calculation:"Materiales: $8.00\nMOD: $13.20\nCIF: $8.75\nTotal = $29.95"},
+                    {context:"EMPRESA METALÚRGICA - MOD Estándar: 500 hs a $10/hr. Real: 520 hs a $11/hr.",text:"¿Cuál es la Variación Tarifa y la Variación Eficiencia de la MOD?",options:["a) Tarifa: $520 D, Eficiencia: $200 D","b) Tarifa: $500 D, Eficiencia: $200 D","c) Tarifa: $520 F, Eficiencia: $200 F","d) Tarifa: $200 D, Eficiencia: $520 D"],correct:0,explanation:"Var Tarifa = (11 - 10) * 520 = $520 D. Var Eficiencia = (520 - 500) * 10 = $200 D.",calculation:"Var Tarifa = $1 × 520 hs = $520 D\nVar Eficiencia = 20 hs × $10 = $200 D"}
                 ],
                 3: [
-                    {context:"EMPRESA 'INDUSTRIAL'[cite: 13] - Análisis 3 Variaciones de CIF: Presupuesto, Eficiencia, Capacidad.",text:"¿Qué mide la VARIACIÓN CAPACIDAD?",options:["a) Desperdicio de material","b) Utilización de la capacidad instalada fija","c) Precio de insumos","d) Salarios de supervisores"],correct:1,explanation:"La variación capacidad/volumen refleja la absorción de los costos fijos respecto a la capacidad presupuestada[cite: 13].",calculation:"(Hs Presup - Hs Estándar en Prod. Real) × Tasa Fija"},
-                    {context:"FÁBRICA DE MOTORES[cite: 13] - Producción real 800 u. Presupuestado 1,000 u. Horas est/u = 5. Tasa CIF Fijo = $4/hr.",text:"¿VARIACIÓN CAPACIDAD?",options:["a) $4,000 D","b) $4,000 F","c) $8,000 D","d) $8,000 F"],correct:0,explanation:"Hs Presup = 5,000. Hs Aplicadas = 4,000. Subabsorción = (5,000 - 4,000) × $4 = $4,000 Desfavorable[cite: 13].",calculation:"(5,000 - 4,000) × $4\n= $4,000 D"},
-                    {context:"EMPRESA 'ENVASE'[cite: 13] - Scrap/Mermas por encima de la tolerancia estándar",text:"¿A qué cuenta se imputer la variación anormal?",options:["a) Mayor costo de producto terminado","b) Resultado del ejercicio (Pérdida)","c) Activo Fijo","d) Pasivo"],correct:1,explanation:"Las pérdidas extraordinarias fuera de estándar se reconocen como resultado del período[cite: 13].",calculation:"Mermas Anormales\n→ Resultado del Período"},
-                    {context:"FÁBRICA[cite: 13] - Sistema de Costeo Absorvente vs Variable bajo Costo Estándar",text:"¿Dónde se registran las variaciones en el Estado de Resultados?",options:["a) Ajustando el Costo de Mercaderías Vendidas","b) No se registran","c) En el Patrimonio Neto","d) Como Ingreso Bruto"],correct:0,explanation:"Las variaciones se vuelcan en el CMV para expresarlo a costos reales de producción[cite: 13].",calculation:"CMV Estándar +/- Variaciones\n= CMV Real"},
-                    {context:"QUÍMICA[cite: 13] - Variación Rendimiento de Materiales",text:"¿Cuándo surge?",options:["a) Cuando cambia el precio","b) Cuando el insumo total obtenido difiere del peso/volumen esperado de la mezcla","c) Por horas extras","d) Por fletes"],correct:1,explanation:"Analiza si la producción física obtenida coincide con el rendimiento técnico proyectado de los insumos ingresados[cite: 13].",calculation:"Entrada MP vs Salida Producto"},
-                    {context:"EJERCICIO 11 (BATISTA - GTP)[cite: 13] - Producción y Ventas de Enero: 6,000 u vendidas a $84 c/u. Costo Estándar Unitario: $29.95. Variaciones de producción = $0.",text:"¿A cuánto asciende la UTILIDAD BRUTA PROYECTADA en el Estado de Resultados?",options:["a) $504,000","b) $179,700","c) $324,300","d) $356,600"],correct:2,explanation:"Ventas = 6,000 * $84 = $504,000. CMV Estándar = 6,000 * $29.95 = $179,700. Utilidad Bruta = $504,000 - $179,700 = $324,300[cite: 13].",calculation:"Ventas = $504,000\nCMV Estándar = $179,700\nUtilidad Bruta = $324,300"},
-                    {context:"INDUSTRIA TEXTIL[cite: 13] - CIF Presupuestados: $100,000 (Base: 20,000 hs máquina). Horas Reales trabajadas: 18,000 hs. CIF Reales incurridos: $98,000.",text:"¿A cuánto asciende la sobre o subaplicación total de CIF?",options:["a) $8,000 Subaplicados","b) $8,000 Sobreaplicados","c) $2,000 Sobreaplicados","d) $10,000 Subaplicados"],correct:0,explanation:"Tasa CIF = $100,000 / 20,000 hs = $5/hr. CIF Aplicados = 18,000 hs * $5 = $90,000. Variación = CIF Reales ($98,000) - CIF Aplicados ($90,000) = $8,000 Subaplicados (Desfavorable)[cite: 13].",calculation:"CIF Aplicados = 18,000 hs × $5 = $90,000\nVar = $98,000 - $90,000 = $8,000 Subaplicados"},
-                    {context:"VALORACIÓN DE INVENTARIOS EN ESTÁNDAR[cite: 13] - Empresa produce 1,000 u. Inv. Final PT: 200 u. Costo Estándar Unitario: $50. Variación Neta Desfavorable del período: $5,000.",text:"¿A qué valor se activa el Inventario Final de Productos Terminados en el Balance General?",options:["a) $10,000","b) $11,000","c) $9,000","d) $15,000"],correct:0,explanation:"Los inventarios se valúan rigurosamente al costo estándar ($50 * 200 u = $10,000), descargando el 100% de las variaciones del período contra el Estado de Resultados (CMV)[cite: 13].",calculation:"Inv. Final PT = 200 u × $50 (Estándar) = $10,000\nVariaciones → Ajuste a CMV"}
+                    {context:"EMPRESA 'INDUSTRIAL' - Análisis 3 Variaciones de CIF: Presupuesto, Eficiencia, Capacidad.",text:"¿Qué mide la VARIACIÓN CAPACIDAD?",options:["a) Desperdicio de material","b) Utilización de la capacidad instalada fija","c) Precio de insumos","d) Salarios de supervisores"],correct:1,explanation:"La variación capacidad/volumen refleja la absorción de los costos fijos respecto a la capacidad presupuestada.",calculation:"(Hs Presup - Hs Estándar en Prod. Real) × Tasa Fija"},
+                    {context:"FÁBRICA DE MOTORES - Producción real 800 u. Presupuestado 1,000 u. Horas est/u = 5. Tasa CIF Fijo = $4/hr.",text:"¿VARIACIÓN CAPACIDAD?",options:["a) $4,000 D","b) $4,000 F","c) $8,000 D","d) $8,000 F"],correct:0,explanation:"Hs Presup = 5,000. Hs Aplicadas = 4,000. Subabsorción = (5,000 - 4,000) × $4 = $4,000 Desfavorable.",calculation:"(5,000 - 4,000) × $4\n= $4,000 D"},
+                    {context:"EMPRESA 'ENVASE' - Scrap/Mermas por encima de la tolerancia estándar",text:"¿A qué cuenta se imputer la variación anormal?",options:["a) Mayor costo de producto terminado","b) Resultado del ejercicio (Pérdida)","c) Activo Fijo","d) Pasivo"],correct:1,explanation:"Las pérdidas extraordinarias fuera de estándar se reconocen como resultado del período.",calculation:"Mermas Anormales\n→ Resultado del Período"},
+                    {context:"FÁBRICA - Sistema de Costeo Absorvente vs Variable bajo Costo Estándar",text:"¿Dónde se registran las variaciones en el Estado de Resultados?",options:["a) Ajustando el Costo de Mercaderías Vendidas","b) No se registran","c) En el Patrimonio Neto","d) Como Ingreso Bruto"],correct:0,explanation:"Las variaciones se vuelcan en el CMV para expresarlo a costos reales de producción.",calculation:"CMV Estándar +/- Variaciones\n= CMV Real"},
+                    {context:"QUÍMICA - Variación Rendimiento de Materiales",text:"¿Cuándo surge?",options:["a) Cuando cambia el precio","b) Cuando el insumo total obtenido difiere del peso/volumen esperado de la mezcla","c) Por horas extras","d) Por fletes"],correct:1,explanation:"Analiza si la producción física obtenida coincide con el rendimiento técnico proyectado de los insumos ingresados.",calculation:"Entrada MP vs Salida Producto"},
+                    {context:"EJERCICIO 11 (BATISTA - GTP) - Producción y Ventas de Enero: 6,000 u vendidas a $84 c/u. Costo Estándar Unitario: $29.95. Variaciones de producción = $0.",text:"¿A cuánto asciende la UTILIDAD BRUTA PROYECTADA en el Estado de Resultados?",options:["a) $504,000","b) $179,700","c) $324,300","d) $356,600"],correct:2,explanation:"Ventas = 6,000 * $84 = $504,000. CMV Estándar = 6,000 * $29.95 = $179,700. Utilidad Bruta = $504,000 - $179,700 = $324,300.",calculation:"Ventas = $504,000\nCMV Estándar = $179,700\nUtilidad Bruta = $324,300"},
+                    {context:"INDUSTRIA TEXTIL - CIF Presupuestados: $100,000 (Base: 20,000 hs máquina). Horas Reales trabajadas: 18,000 hs. CIF Reales incurridos: $98,000.",text:"¿A cuánto asciende la sobre o subaplicación total de CIF?",options:["a) $8,000 Subaplicados","b) $8,000 Sobreaplicados","c) $2,000 Sobreaplicados","d) $10,000 Subaplicados"],correct:0,explanation:"Tasa CIF = $100,000 / 20,000 hs = $5/hr. CIF Aplicados = 18,000 hs * $5 = $90,000. Variación = CIF Reales ($98,000) - CIF Aplicados ($90,000) = $8,000 Subaplicados (Desfavorable).",calculation:"CIF Aplicados = 18,000 hs × $5 = $90,000\nVar = $98,000 - $90,000 = $8,000 Subaplicados"},
+                    {context:"VALORACIÓN DE INVENTARIOS EN ESTÁNDAR - Empresa produce 1,000 u. Inv. Final PT: 200 u. Costo Estándar Unitario: $50. Variación Neta Desfavorable del período: $5,000.",text:"¿A qué valor se activa el Inventario Final de Productos Terminados en el Balance General?",options:["a) $10,000","b) $11,000","c) $9,000","d) $15,000"],correct:0,explanation:"Los inventarios se valúan rigurosamente al costo estándar ($50 * 200 u = $10,000), descargando el 100% de las variaciones del período contra el Estado de Resultados (CMV).",calculation:"Inv. Final PT = 200 u × $50 (Estándar) = $10,000\nVariaciones → Ajuste a CMV"}
                 ]
             },
             3: {
                 1: [
-                    {context:"EMPRESA 'COMERCIAL'[cite: 13] - Precio Venta $100, Costo Variable $60, Costos Fijos $200,000.",text:"¿PUNTO DE EQUILIBRIO en Unidades?",options:["a) 2,000 u","b) 3,333 u","c) 5,000 u","d) 8,000 u"],correct:2,explanation:"MCU = $100 - $60 = $40. PE = $200,000 / $40 = 5,000 unidades[cite: 13].",calculation:"MCU = $100 - $60 = $40\nPE = $200,000 / $40 = 5,000 u"},
-                    {context:"EMPRESA 'MUEBLES'[cite: 13]",text:"¿Qué es el MARGEN DE CONTRIBUCIÓN?",options:["a) Ventas - Costos Fijos","b) VENTAS - COSTOS VARIABLES","c) Utilidad Neta","d) Precio * Cantidad"],correct:1,explanation:"Es el excedente de las ventas sobre los costos variables destinado a cubrir costos fijos[cite: 13].",calculation:"MC = Ingresos - Costos Variables"},
-                    {context:"DISTRIBUIDORA[cite: 13] - Ventas Actuales 10,000 u. Punto de Equilibrio 7,000 u.",text:"¿MARGEN DE SEGURIDAD?",options:["a) 30%","b) 3,000 u (30%)","c) 70%","d) 17,000 u"],correct:1,explanation:"MS = Ventas Actuales - PE = 10,000 - 7,000 = 3,000 u (30%)[cite: 13].",calculation:"MS = 10,000 - 7,000\n= 3,000 u (30%)"},
-                    {context:"FÁBRICA[cite: 13] - Si los Costos Fijos AUMENTAN...",text:"¿Qué sucede con el Punto de Equilibrio?",options:["a) Disminuye","b) AUMENTA","c) Permanece igual","d) Se vuelve cero"],correct:1,explanation:"Un aumento en la estructura fija requiere mayor volumen de margen de contribución para igualar costos[cite: 13].",calculation:"Mayor CF → Mayor PE"},
-                    {context:"SERVICIOS[cite: 13] - Ratio de Margen de Contribución = 40%. Costos Fijos $80,000.",text:"¿PUNTO DE EQUILIBRIO en PESOS?",options:["a) $200,000","b) $320,000","c) $80,000","d) $120,000"],correct:0,explanation:"PE ($) = CF / Ratio MC = $80,000 / 0.40 = $200,000[cite: 13].",calculation:"PE ($) = $80,000 / 0.40\n= $200,000"},
-                    {context:"FÁBRICA DE POPCORN[cite: 13] - Precio de venta: $50/u. Costo variable unitario: $20/u. Costos fijos mensuales: $60,000.",text:"¿Cuál es la Razón/Ratio de Margen de Contribución?",options:["a) 60%","b) 40%","c) 30%","d) 150%"],correct:0,explanation:"MCU = $50 - $20 = $30/u. Ratio MC = MCU / Precio = $30 / $50 = 0.60 (60%)[cite: 13].",calculation:"MCU = $50 - $20 = $30\nRatio MC = $30 / $50 = 60%"},
-                    {context:"EMPRESA DE CALZADOS[cite: 13] - Ventas actuales: 2,000 pares a $100 c/u. Punto de equilibrio: 1,500 pares.",text:"¿A cuánto asciende el Margen de Seguridad Expresado en PESOS?",options:["a) $50,000","b) $150,000","c) $200,000","d) 500 pares"],correct:0,explanation:"MS (unidades) = 2,000 - 1,500 = 500 pares. MS ($) = 500 pares * $100 = $50,000[cite: 13].",calculation:"MS en u = 2,000 - 1,500 = 500 u\nMS en $ = 500 u × $100 = $50,000"},
-                    {context:"COMERCIO MINORISTA[cite: 13] - Costos Fijos: $150,000. Precio de venta: $250. Costo variable unitario: $100.",text:"¿Cuántas unidades se deben vender para lograr una UTILIDAD OPERATIVA de $90,000?",options:["a) 1,000 u","b) 1,600 u","c) 2,400 u","d) 1,500 u"],correct:2,explanation:"Q = (Costos Fijos + Utilidad Deseada) / MCU = ($150,000 + $90,000) / ($250 - $100) = $240,000 / $150 = 1,600 unidades. Opción corregida: $240,000 / $150 = 1,600 unidades[cite: 13].",calculation:"Q = ($150,000 + $90,000) / $150 = 1,600 u"}
+                    {context:"EMPRESA 'COMERCIAL' - Precio Venta $100, Costo Variable $60, Costos Fijos $200,000.",text:"¿PUNTO DE EQUILIBRIO en Unidades?",options:["a) 2,000 u","b) 3,333 u","c) 5,000 u","d) 8,000 u"],correct:2,explanation:"MCU = $100 - $60 = $40. PE = $200,000 / $40 = 5,000 unidades.",calculation:"MCU = $100 - $60 = $40\nPE = $200,000 / $40 = 5,000 u"},
+                    {context:"EMPRESA 'MUEBLES'",text:"¿Qué es el MARGEN DE CONTRIBUCIÓN?",options:["a) Ventas - Costos Fijos","b) VENTAS - COSTOS VARIABLES","c) Utilidad Neta","d) Precio * Cantidad"],correct:1,explanation:"Es el excedente de las ventas sobre los costos variables destinado a cubrir costos fijos.",calculation:"MC = Ingresos - Costos Variables"},
+                    {context:"DISTRIBUIDORA - Ventas Actuales 10,000 u. Punto de Equilibrio 7,000 u.",text:"¿MARGEN DE SEGURIDAD?",options:["a) 30%","b) 3,000 u (30%)","c) 70%","d) 17,000 u"],correct:1,explanation:"MS = Ventas Actuales - PE = 10,000 - 7,000 = 3,000 u (30%).",calculation:"MS = 10,000 - 7,000\n= 3,000 u (30%)"},
+                    {context:"FÁBRICA - Si los Costos Fijos AUMENTAN...",text:"¿Qué sucede con el Punto de Equilibrio?",options:["a) Disminuye","b) AUMENTA","c) Permanece igual","d) Se vuelve cero"],correct:1,explanation:"Un aumento en la estructura fija requiere mayor volumen de margen de contribución para igualar costos.",calculation:"Mayor CF → Mayor PE"},
+                    {context:"SERVICIOS - Ratio de Margen de Contribución = 40%. Costos Fijos $80,000.",text:"¿PUNTO DE EQUILIBRIO en PESOS?",options:["a) $200,000","b) $320,000","c) $80,000","d) $120,000"],correct:0,explanation:"PE ($) = CF / Ratio MC = $80,000 / 0.40 = $200,000.",calculation:"PE ($) = $80,000 / 0.40\n= $200,000"},
+                    {context:"FÁBRICA DE POPCORN - Precio de venta: $50/u. Costo variable unitario: $20/u. Costos fijos mensuales: $60,000.",text:"¿Cuál es la Razón/Ratio de Margen de Contribución?",options:["a) 60%","b) 40%","c) 30%","d) 150%"],correct:0,explanation:"MCU = $50 - $20 = $30/u. Ratio MC = MCU / Precio = $30 / $50 = 0.60 (60%).",calculation:"MCU = $50 - $20 = $30\nRatio MC = $30 / $50 = 60%"},
+                    {context:"EMPRESA DE CALZADOS - Ventas actuales: 2,000 pares a $100 c/u. Punto de equilibrio: 1,500 pares.",text:"¿A cuánto asciende el Margen de Seguridad Expresado en PESOS?",options:["a) $50,000","b) $150,000","c) $200,000","d) 500 pares"],correct:0,explanation:"MS (unidades) = 2,000 - 1,500 = 500 pares. MS ($) = 500 pares * $100 = $50,000.",calculation:"MS en u = 2,000 - 1,500 = 500 u\nMS en $ = 500 u × $100 = $50,000"},
+                    {context:"COMERCIO MINORISTA - Costos Fijos: $150,000. Precio de venta: $250. Costo variable unitario: $100.",text:"¿Cuántas unidades se deben vender para lograr una UTILIDAD OPERATIVA de $90,000?",options:["a) 1,000 u","b) 1,600 u","c) 2,400 u","d) 1,500 u"],correct:1,explanation:"Q = (Costos Fijos + Utilidad Deseada) / MCU = ($150,000 + $90,000) / ($250 - $100) = $240,000 / $150 = 1,600 unidades.",calculation:"Q = ($150,000 + $90,000) / $150 = 1,600 u"}
                 ],
                 2: [
-                    {context:"EMPRESA MULTIPRODUCTO[cite: 13] - Prod A: MC $20 (60% mezcla), Prod B: MC $50 (40% mezcla). CF = $320,000.",text:"¿PUNTO DE EQUILIBRIO PONDERADO en Unidades Totales?",options:["a) 10,000 u","b) 8,000 u","c) 12,000 u","d) 6,400 u"],correct:0,explanation:"MCU Ponderado = (20*0.6) + (50*0.4) = $32. PE = 320,000 / 32 = 10,000 unidades[cite: 13].",calculation:"MC Ponderado = $32\nPE = $320K / $32 = 10,000 u"},
-                    {context:"EMPRESA 'IND'[cite: 13] - Utilidad Objetivo deseada = $60,000. CF = $120,000. MCU = $30. Tax = 0%.",text:"¿Ventas requeridas en UNIDADES?",options:["a) 4,000 u","b) 6,000 u","c) 2,000 u","d) 8,000 u"],correct:1,explanation:"Unidades = (CF + Utilidad Target) / MCU = $180,000 / 30 = 6,000 u[cite: 13].",calculation:"Unidades = $180,000 / $30\n= 6,000 u"},
-                    {context:"TECNOLÓGICA[cite: 13] - Apalancamiento Operativo (GAO) = 4. Ventas aumentan 10%.",text:"¿Porcentaje de incremento en la UTILIDAD OPERATIVA?",options:["a) 10%","b) 40%","c) 4%","d) 25%"],correct:1,explanation:"% Δ Utilidad = GAO * % Δ Ventas = 4 * 10% = 40%[cite: 13].",calculation:"4 × 10% = 40%"},
-                    {context:"TEXTIL[cite: 13] - Precio $200, CV $120, CF $300,000. Impuesto a las ganancias = 30%. Utilidad Neta deseada = $70,000.",text:"¿UNIDADES a vender?",options:["a) 5,000 u","b) 4,000 u","c) 3,750 u","d) 6,000 u"],correct:0,explanation:"Utilidad Antes Imp. = $70,000 / 0.7 = $100,000. Q = ($300,000 + $100,000) / $80 = 5,000 u[cite: 13].",calculation:"UAI = $100,000\nQ = $400K / $80 = 5,000 u"},
-                    {context:"EMPRESA[cite: 13] - Alto Grado de Apalancamiento Operativo (GAO)",text:"¿Qué indica sobre su estructura de costos?",options:["a) Predominio de Costos Variables","b) PREDOMINIO DE COSTOS FIJOS","c) Bajos costos totales","d) Alto margen de seguridad"],correct:1,explanation:"Un elevado GAO evidencia una estructura intensiva en costos fijos en relación a los variables[cite: 13].",calculation:"Estructura Fija Alta = GAO Alto"},
-                    {context:"EMPRESA MULTIPRODUCTO 'ALFA'[cite: 13] - Vende Prod 1 (Precio $100, CV $60, Mezcla 70%) y Prod 2 (Precio $200, CV $100, Mezcla 30%). CF Totales = $232,000.",text:"¿Cuántas unidades del PRODUCTO 1 se venderán en el punto de equilibrio global?",options:["a) 4,000 u","b) 2,800 u","c) 1,200 u","d) 5,800 u"],correct:1,explanation:"MCU 1 = $40; MCU 2 = $100. MCU Ponderado = ($40 * 0.7) + ($100 * 0.3) = $28 + $30 = $58. PE Total = $232,000 / $58 = 4,000 u. Unidades Prod 1 = 4,000 * 0.70 = 2,800 u[cite: 13].",calculation:"MCU Ponderado = $58\nPE Global = $232,000 / $58 = 4,000 u\nProd 1 = 4,000 × 0.70 = 2,800 u"},
-                    {context:"DISTRIBUIDORA 'BETA'[cite: 13] - Ventas Totales: $500,000. Costos Variables: $300,000. Costos Fijos: $120,000. Utilidad Operativa: $80,000.",text:"¿Cuál es el GRADO DE APALANCAMIENTO OPERATIVO (GAO)?",options:["a) 2.5","b) 1.67","c) 4.0","d) 2.0"],correct:0,explanation:"MC Total = $500,000 - $300,000 = $200,000. GAO = MC / Utilidad Operativa = $200,000 / $80,000 = 2.5[cite: 13].",calculation:"MC = $200,000\nUtilidad = $80,000\nGAO = $200,000 / $80,000 = 2.5"},
-                    {context:"EMPRESA DE SERVICIOS[cite: 13] - Punto de equilibrio actual: 1,000 servicios. Si los costos fijos se incrementan en un 20% y el margen de contribución unitario aumenta en un 10%...",text:"¿Cuál es el NUEVO punto de equilibrio en unidades?",options:["a) 1,200 u","b) 1,091 u","c) 1,100 u","d) 1,000 u"],correct:1,explanation:"Nuevo PE = (CF * 1.20) / (MCU * 1.10) = PE anterior * (1.20 / 1.10) = 1,000 * 1.0909 = 1,091 servicios[cite: 13].",calculation:"Nuevo PE = 1,000 × (1.20 / 1.10) = 1,090.91 ≈ 1,091 u"}
+                    {context:"EMPRESA MULTIPRODUCTO - Prod A: MC $20 (60% mezcla), Prod B: MC $50 (40% mezcla). CF = $320,000.",text:"¿PUNTO DE EQUILIBRIO PONDERADO en Unidades Totales?",options:["a) 10,000 u","b) 8,000 u","c) 12,000 u","d) 6,400 u"],correct:0,explanation:"MCU Ponderado = (20*0.6) + (50*0.4) = $32. PE = 320,000 / 32 = 10,000 unidades.",calculation:"MC Ponderado = $32\nPE = $320K / $32 = 10,000 u"},
+                    {context:"EMPRESA 'IND' - Utilidad Objetivo deseada = $60,000. CF = $120,000. MCU = $30. Tax = 0%.",text:"¿Ventas requeridas en UNIDADES?",options:["a) 4,000 u","b) 6,000 u","c) 2,000 u","d) 8,000 u"],correct:1,explanation:"Unidades = (CF + Utilidad Target) / MCU = $180,000 / 30 = 6,000 u.",calculation:"Unidades = $180,000 / $30\n= 6,000 u"},
+                    {context:"TECNOLÓGICA - Apalancamiento Operativo (GAO) = 4. Ventas aumentan 10%.",text:"¿Porcentaje de incremento en la UTILIDAD OPERATIVA?",options:["a) 10%","b) 40%","c) 4%","d) 25%"],correct:1,explanation:"% Δ Utilidad = GAO * % Δ Ventas = 4 * 10% = 40%.",calculation:"4 × 10% = 40%"},
+                    {context:"TEXTIL - Precio $200, CV $120, CF $300,000. Impuesto a las ganancias = 30%. Utilidad Neta deseada = $70,000.",text:"¿UNIDADES a vender?",options:["a) 5,000 u","b) 4,000 u","c) 3,750 u","d) 6,000 u"],correct:0,explanation:"Utilidad Antes Imp. = $70,000 / 0.7 = $100,000. Q = ($300,000 + $100,000) / $80 = 5,000 u.",calculation:"UAI = $100,000\nQ = $400K / $80 = 5,000 u"},
+                    {context:"EMPRESA - Alto Grado de Apalancamiento Operativo (GAO)",text:"¿Qué indica sobre su estructura de costos?",options:["a) Predominio de Costos Variables","b) PREDOMINIO DE COSTOS FIJOS","c) Bajos costos totales","d) Alto margen de seguridad"],correct:1,explanation:"Un elevado GAO evidencia una estructura intensiva en costos fijos en relación a los variables.",calculation:"Estructura Fija Alta = GAO Alto"},
+                    {context:"EMPRESA MULTIPRODUCTO 'ALFA' - Vende Prod 1 (Precio $100, CV $60, Mezcla 70%) y Prod 2 (Precio $200, CV $100, Mezcla 30%). CF Totales = $232,000.",text:"¿Cuántas unidades del PRODUCTO 1 se venderán en el punto de equilibrio global?",options:["a) 4,000 u","b) 2,800 u","c) 1,200 u","d) 5,800 u"],correct:1,explanation:"MCU 1 = $40; MCU 2 = $100. MCU Ponderado = ($40 * 0.7) + ($100 * 0.3) = $28 + $30 = $58. PE Total = $232,000 / $58 = 4,000 u. Unidades Prod 1 = 4,000 * 0.70 = 2,800 u.",calculation:"MCU Ponderado = $58\nPE Global = $232,000 / $58 = 4,000 u\nProd 1 = 4,000 × 0.70 = 2,800 u"},
+                    {context:"DISTRIBUIDORA 'BETA' - Ventas Totales: $500,000. Costos Variables: $300,000. Costos Fijos: $120,000. Utilidad Operativa: $80,000.",text:"¿Cuál es el GRADO DE APALANCAMIENTO OPERATIVO (GAO)?",options:["a) 2.5","b) 1.67","c) 4.0","d) 2.0"],correct:0,explanation:"MC Total = $500,000 - $300,000 = $200,000. GAO = MC / Utilidad Operativa = $200,000 / $80,000 = 2.5.",calculation:"MC = $200,000\nUtilidad = $80,000\nGAO = $200,000 / $80,000 = 2.5"},
+                    {context:"EMPRESA DE SERVICIOS - Punto de equilibrio actual: 1,000 servicios. Si los costos fijos se incrementan en un 20% y el margen de contribución unitario aumenta en un 10%...",text:"¿Cuál es el NUEVO punto de equilibrio en unidades?",options:["a) 1,200 u","b) 1,091 u","c) 1,100 u","d) 1,000 u"],correct:1,explanation:"Nuevo PE = (CF * 1.20) / (MCU * 1.10) = PE anterior * (1.20 / 1.10) = 1,000 * 1.0909 = 1,091 servicios.",calculation:"Nuevo PE = 1,000 × (1.20 / 1.10) = 1,090.91 ≈ 1,091 u"}
                 ],
                 3: [
-                    {context:"EMPRESA 'BIENESTAR'[cite: 13] - Vende 2 productos (A y B). Si la mezcla cambia desplazándose hacia el producto con MENOR Margen de Contribución...",text:"¿Qué ocurre con el Punto de Equilibrio Global?",options:["a) Disminuye","b) AUMENTA","c) Permanece constante","d) Se vuelve negativo"],correct:1,explanation:"Al caer el margen ponderado, se requiere comercializar más volumen para cubrir la estructura fija[cite: 13].",calculation:"Menor MC Promedio\n→ Mayor PE Global"},
-                    {context:"MODELO CVU[cite: 13] - Supuestos restrictivos del modelo tradicional",text:"¿Cuál de los siguientes es un SUPUESTO del modelo?",options:["a) El precio varía según el volumen","b) Los costos variables unitarios cambian por economías de escala","c) El comportamiento de ingresos y costos es LINEAL en el rango relevante","d) Existen inventarios finales crecientes"],correct:2,explanation:"El modelo presupone linealidad constante en funciones de ingreso y costo dentro del rango relevante[cite: 13].",calculation:"Linealidad = Rango Relevante"},
-                    {context:"EMPRESA 'METAL'[cite: 13] - Punto de Cierre Financiero (PE de Caja)",text:"¿Diferencia con el Punto de Equilibrio Económico?",options:["a) Excluye Costos Variables","b) EXCLUYE EROGACIONES NO DESEMBOLSABLES (ej. Depreciaciones)","c) Incluye Utilidad Deseada","d) Es siempre mayor"],correct:1,explanation:"El punto de cierre considera exclusivamente los gastos erogables en efectivo, ignorando depreciaciones[cite: 13].",calculation:"PE Caja = (CF - Depreciaciones) / MCU"},
-                    {context:"EMPRESA[cite: 13] - Ventas $1,000,000, CV $600,000, CF $300,000. Utilidad $100,000.",text:"¿Calcular el GRADO DE APALANCAMIENTO OPERATIVO (GAO)?",options:["a) 4.0","b) 2.5","c) 3.0","d) 1.5"],correct:0,explanation:"GAO = MC / Utilidad = $400,000 / $100,000 = 4.0[cite: 13].",calculation:"MC = $400,000\nUtilidad = $100,000\nGAO = 4.0"},
-                    {context:"EMPRESA 'FARMACÉUTICA'[cite: 13] - Análisis de Sensibilidad CVU",text:"¿Si el precio disminuye 10% y el volumen aumenta 15%?",options:["a) La utilidad siempre sube","b) Depende de la magnitud del Margen de Contribución original","c) El punto de equilibrio disminuye","d) Los costos fijos bajan"],correct:1,explanation:"El impacto final de la medida requiere evaluar el margen unitario previo y la elasticidad de demanda[cite: 13].",calculation:"Δ Utilidad = f(MC original, Elasticidad)"},
-                    {context:"EMPRESA INDUSTRIAL[cite: 13] - Costos Fijos Totales: $500,000 (incluye $100,000 de Depreciaciones de planta). Precio: $200. Costo Variable Unitario: $120.",text:"¿A cuánto asciende el PUNTO DE CIERRE FINANCIERO (Caja) en unidades?",options:["a) 6,250 u","b) 5,000 u","c) 2,500 u","d) 3,750 u"],correct:1,explanation:"CF Erogables = $500,000 - $100,000 = $400,000. MCU = $200 - $120 = $80. PE Caja = $400,000 / $80 = 5,000 unidades[cite: 13].",calculation:"CF Erogables = $400,000\nMCU = $80\nPE Caja = $400,000 / $80 = 5,000 u"},
-                    {context:"ANÁLISIS DE SENSIBILIDAD CVU[cite: 13] - Una empresa opera con un GAO de 5.0 y un Margen de Seguridad del 20%. Si las ventas físicas caen un 15%...",text:"¿En qué porcentaje se reducirá la Utilidad Operativa de la empresa?",options:["a) 15%","b) 30%","c) 75%","d) 100%"],correct:2,explanation:"% Δ Utilidad Operativa = GAO * % Δ Ventas = 5.0 * (-15%) = -75%[cite: 13].",calculation:"% Δ Utilidad = 5.0 × (-15%) = -75%"},
-                    {context:"EMPRESA CON IMPUESTOS A LAS GANANCIAS[cite: 13] - CF: $210,000. Precio: $50. CV Unitario: $20. Tasa de Impuesto: 30%. La empresa desea lograr una Utilidad Neta después de impuestos de $42,000.",text:"¿Cuál es el nivel de VENTAS EN PESOS necesario para lograr dicha meta?",options:["a) $450,000","b) $350,000","c) $270,000","d) $900,000"],correct:0,explanation:"Utilidad Antes de Impuestos = $42,000 / (1 - 0.30) = $60,000. Q = ($210,000 + $60,000) / ($50 - $20) = $270,000 / $30 = 9,000 u. Ventas en $ = 9,000 u * $50 = $450,000[cite: 13].",calculation:"UAI = $42,000 / 0.70 = $60,000\nQ = $270,000 / $30 = 9,000 u\nVentas $ = 9,000 × $50 = $450,000"}
+                    {context:"EMPRESA 'BIENESTAR' - Vende 2 productos (A y B). Si la mezcla cambia desplazándose hacia el producto con MENOR Margen de Contribución...",text:"¿Qué ocurre con el Punto de Equilibrio Global?",options:["a) Disminuye","b) AUMENTA","c) Permanece constante","d) Se vuelve negativo"],correct:1,explanation:"Al caer el margen ponderado, se requiere comercializar más volumen para cubrir la estructura fija.",calculation:"Menor MC Promedio\n→ Mayor PE Global"},
+                    {context:"MODELO CVU - Supuestos restrictivos del modelo tradicional",text:"¿Cuál de los siguientes es un SUPUESTO del modelo?",options:["a) El precio varía según el volumen","b) Los costos variables unitarios cambian por economías de escala","c) El comportamiento de ingresos y costos es LINEAL en el rango relevante","d) Existen inventarios finales crecientes"],correct:2,explanation:"El modelo presupone linealidad constante en funciones de ingreso y costo dentro del rango relevante.",calculation:"Linealidad = Rango Relevante"},
+                    {context:"EMPRESA 'METAL' - Punto de Cierre Financiero (PE de Caja)",text:"¿Diferencia con el Punto de Equilibrio Económico?",options:["a) Excluye Costos Variables","b) EXCLUYE EROGACIONES NO DESEMBOLSABLES (ej. Depreciaciones)","c) Incluye Utilidad Deseada","d) Es siempre mayor"],correct:1,explanation:"El punto de cierre considera exclusivamente los gastos erogables en efectivo, ignorando depreciaciones.",calculation:"PE Caja = (CF - Depreciaciones) / MCU"},
+                    {context:"EMPRESA - Ventas $1,000,000, CV $600,000, CF $300,000. Utilidad $100,000.",text:"¿Calcular el GRADO DE APALANCAMIENTO OPERATIVO (GAO)?",options:["a) 4.0","b) 2.5","c) 3.0","d) 1.5"],correct:0,explanation:"GAO = MC / Utilidad = $400,000 / $100,000 = 4.0.",calculation:"MC = $400,000\nUtilidad = $100,000\nGAO = 4.0"},
+                    {context:"EMPRESA 'FARMACÉUTICA' - Análisis de Sensibilidad CVU",text:"¿Si el precio disminuye 10% y el volumen aumenta 15%?",options:["a) La utilidad siempre sube","b) Depende de la magnitud del Margen de Contribución original","c) El punto de equilibrio disminuye","d) Los costos fijos bajan"],correct:1,explanation:"El impacto final de la medida requiere evaluar el margen unitario previo y la elasticidad de demanda.",calculation:"Δ Utilidad = f(MC original, Elasticidad)"},
+                    {context:"EMPRESA INDUSTRIAL - Costos Fijos Totales: $500,000 (incluye $100,000 de Depreciaciones de planta). Precio: $200. Costo Variable Unitario: $120.",text:"¿A cuánto asciende el PUNTO DE CIERRE FINANCIERO (Caja) en unidades?",options:["a) 6,250 u","b) 5,000 u","c) 2,500 u","d) 3,750 u"],correct:1,explanation:"CF Erogables = $500,000 - $100,000 = $400,000. MCU = $200 - $120 = $80. PE Caja = $400,000 / $80 = 5,000 unidades.",calculation:"CF Erogables = $400,000\nMCU = $80\nPE Caja = $400,000 / $80 = 5,000 u"},
+                    {context:"ANÁLISIS DE SENSIBILIDAD CVU - Una empresa opera con un GAO de 5.0 y un Margen de Seguridad del 20%. Si las ventas físicas caen un 15%...",text:"¿En qué porcentaje se reducirá la Utilidad Operativa de la empresa?",options:["a) 15%","b) 30%","c) 75%","d) 100%"],correct:2,explanation:"% Δ Utilidad Operativa = GAO * % Δ Ventas = 5.0 * (-15%) = -75%.",calculation:"% Δ Utilidad = 5.0 × (-15%) = -75%"},
+                    {context:"EMPRESA CON IMPUESTOS A LAS GANANCIAS - CF: $210,000. Precio: $50. CV Unitario: $20. Tasa de Impuesto: 30%. La empresa desea lograr una Utilidad Neta después de impuestos de $42,000.",text:"¿Cuál es el nivel de VENTAS EN PESOS necesario para lograr dicha meta?",options:["a) $450,000","b) $350,000","c) $270,000","d) $900,000"],correct:0,explanation:"Utilidad Antes de Impuestos = $42,000 / (1 - 0.30) = $60,000. Q = ($210,000 + $60,000) / ($50 - $20) = $270,000 / $30 = 9,000 u. Ventas en $ = 9,000 u * $50 = $450,000.",calculation:"UAI = $42,000 / 0.70 = $60,000\nQ = $270,000 / $30 = 9,000 u\nVentas $ = 9,000 × $50 = $450,000"}
                 ]
             },
             4: {
                 1: [
-                    {context:"EMPRESA DE CALZADOS[cite: 13] - Capacidad ociosa disponible. Costo Variable Unitario: $30. Costo Fijo Asignado: $15. Pedido especial de 500 u a un precio de $38 c/u.",text:"¿Cuál es el margen incremental por unidad si se acepta el pedido especial?",options:["a) -$7 / u","b) +$8 / u","c) +$23 / u","d) $0 / u"],correct:1,explanation:"Los costos fijos asignados son irrelevantes por haber capacidad ociosa. Margen Incremental = Precio Especial - CV Unitario = $38 - $30 = +$8/u[cite: 13].",calculation:"Precio Incremental: $38\n- Costo Variable: $30\n= Margen Incremental: +$8/u"},
-                    {context:"TOMA DE DECISIONES A CORTO PLAZO[cite: 13] - Concepto clave",text:"¿Qué constituye un COSTO RELEVANTE en decisiones de corto plazo?",options:["a) Todos los costos fijos pasados","b) Costos e ingresos futuros que DIFIEREN entre las alternativas","c) Costos hundidos irrecuperables","d) Las amortizaciones acumuladas"],correct:1,explanation:"Son relevantes únicamente aquellos costos e ingresos futuros que varían según la alternativa seleccionada[cite: 13].",calculation:"Costo Relevante = Futuro + Diferencial"},
-                    {context:"FABRICAR O COMPRAR (Make or Buy)[cite: 13] - Fabricar pieza X: MP $10, MOD $12, CIF Var $5, CIF Fijos $8. Proveedor externo la ofrece a $30.",text:"¿Qué opción es más conveniente económicamente y por qué monto unitario de ahorro?",options:["a) Comprar, ahorra $3","b) Fabricar, ahorra $3","c) Comprar, ahorra $5","d) Fabricar, ahorra $8"],correct:1,explanation:"Costo Relevante de Fabricar = MP ($10) + MOD ($12) + CIF Var ($5) = $27/u (los CIF fijos son evitables o no según el caso, en el estándar no cambian). Fabricar a $27 vs Comprar a $30 conviene Fabricar ahorrando $3/u[cite: 13].",calculation:"Costo Var Fabricación = $10 + $12 + $5 = $27\nPrecio Comprar = $30\nAhorro Fabricar = $3/u"},
-                    {context:"ELIMINAR UN LÍNEA DE PRODUCTO[cite: 13] - Línea 'Z' presenta: Ventas $100K, Costos Variables $60K, Costos Fijos Directos $25K, Costos Fijos Indirectos Asignados $20K.",text:"¿Qué sucede con la Utilidad General si se elimina la línea 'Z'?",options:["a) Aumenta en $5,000","b) Disminuye en $15,000","c) Aumenta en $15,000","d) Permanecerá exactamente igual"],correct:1,explanation:"Margen de Contribución de Z = $100K - $60K = $40K. Cubre sus CF Directos de $25K y aporta $15K a la estructura común. Al eliminar Z, se pierden esos $15K de contribución neta[cite: 13].",calculation:"MC de Z = $40,000\n- CF Directos Evitables = $25,000\nImpacto negativo de eliminar = -$15,000"},
-                    {context:"VENTA EN EL PUNTO DE SEPARACIÓN O PROCESAMIENTO ADICIONAL[cite: 13]",text:"¿Cuál es la regla decisoria para procesar un coproducto más allá del punto de separación?",options:["a) Comparar el ingreso incremental con el costo incremental","b) Asignar los costos conjuntos previos","c) Minimizar los costos variables totales","d) Procesar siempre para vender más caro"],correct:0,explanation:"Solo se debe procesar más allá del punto de separación si el ingreso adicional generado supera los costos adicionales de dicho procesamiento[cite: 13].",calculation:"Ingreso Incremental > Costo Incremental → Procesar"},
-                    {context:"PEDIDO ESPECIAL[cite: 13] - Oferta especial de 1,000 u a $40/u. Costo variable de producción: $25. Gastos de venta variables especiales: $5. Capacidad ociosa existente.",text:"¿Cuál es la UTILIDAD INCREMENTAL total del pedido?",options:["a) $40,000","b) $15,000","c) $10,000","d) -$5,000"],correct:2,explanation:"Beneficio unitario incremental = $40 (Precio) - $25 (CV) - $5 (Gasto Vta Especial) = $10/u. Utilidad Total = 1,000 u * $10 = $10,000[cite: 13].",calculation:"Precio: $40\n- CV: $25\n- Gasto Especial: $5\n= MC Incremental: $10/u\nUtilidad Total = 1,000 × $10 = $10,000"},
-                    {context:"MEZCLA OPTIMA DE PRODUCTOS[cite: 13] - Insumo limitado (Horas Máquina). Producto A: MC $30/u, usa 2 hs máq. Producto B: MC $40/u, usa 4 hs máq.",text:"¿Qué producto se debe priorizar en la producción?",options:["a) Producto B por tener mayor MC unitario","b) Producto A por tener mayor MC por hora máquina","c) Producir partes iguales","d) Indiferente"],correct:1,explanation:"MC por hora máquina: Prod A = $30 / 2 hs = $15/hr. Prod B = $40 / 4 hs = $10/hr. Se debe priorizar el Producto A por optimizar el factor limitante[cite: 13].",calculation:"MC/hr Prod A = $30 / 2 = $15/hr\nMC/hr Prod B = $40 / 4 = $10/hr\nPrioridad = Producto A"},
-                    {context:"FABRICAR O COMPRAR[cite: 13] - Pieza W: Costo de fabricar internamente $80 (inc. $20 CF asignados irrecuperables). Precio de compra externo $70.",text:"¿Conviene fabricar o comprar la pieza W?",options:["a) Comprar, ahorra $10 por unidad","b) Fabricar, ahorra $10 por unidad","c) Comprar, ahorra $20 por unidad","d) Indiferente"],correct:1,explanation:"Costo evitable de fabricar = $80 - $20 = $60. Comprar externamente cuesta $70. Conviene seguir fabricando internamente a $60, ahorrando $10/u respecto a los $70[cite: 13].",calculation:"Costo Relevante Fabricar = $60\nPrecio Comprar = $70\nAhorro por Fabricar = $10/u"}
+                    {context:"EMPRESA DE CALZADOS - Capacidad ociosa disponible. Costo Variable Unitario: $30. Costo Fijo Asignado: $15. Pedido especial de 500 u a un precio de $38 c/u.",text:"¿Cuál es el margen incremental por unidad si se acepta el pedido especial?",options:["a) -$7 / u","b) +$8 / u","c) +$23 / u","d) $0 / u"],correct:1,explanation:"Los costos fijos asignados son irrelevantes por haber capacidad ociosa. Margen Incremental = Precio Especial - CV Unitario = $38 - $30 = +$8/u.",calculation:"Precio Incremental: $38\n- Costo Variable: $30\n= Margen Incremental: +$8/u"},
+                    {context:"TOMA DE DECISIONES A CORTO PLAZO - Concepto clave",text:"¿Qué constituye un COSTO RELEVANTE en decisiones de corto plazo?",options:["a) Todos los costos fijos pasados","b) Costos e ingresos futuros que DIFIEREN entre las alternativas","c) Costos hundidos irrecuperables","d) Las amortizaciones acumuladas"],correct:1,explanation:"Son relevantes únicamente aquellos costos e ingresos futuros que varían según la alternativa seleccionada.",calculation:"Costo Relevante = Futuro + Diferencial"},
+                    {context:"FABRICAR O COMPRAR (Make or Buy) - Fabricar pieza X: MP $10, MOD $12, CIF Var $5, CIF Fijos $8. Proveedor externo la ofrece a $30.",text:"¿Qué opción es más conveniente económicamente y por qué monto unitario de ahorro?",options:["a) Comprar, ahorra $3","b) Fabricar, ahorra $3","c) Comprar, ahorra $5","d) Fabricar, ahorra $8"],correct:1,explanation:"Costo Relevante de Fabricar = MP ($10) + MOD ($12) + CIF Var ($5) = $27/u (los CIF fijos no cambian). Fabricar a $27 vs Comprar a $30 conviene Fabricar ahorrando $3/u.",calculation:"Costo Var Fabricación = $10 + $12 + $5 = $27\nPrecio Comprar = $30\nAhorro Fabricar = $3/u"},
+                    {context:"ELIMINAR UN LÍNEA DE PRODUCTO - Línea 'Z' presenta: Ventas $100K, Costos Variables $60K, Costos Fijos Directos $25K, Costos Fijos Indirectos Asignados $20K.",text:"¿Qué sucede con la Utilidad General si se elimina la línea 'Z'?",options:["a) Aumenta en $5,000","b) Disminuye en $15,000","c) Aumenta en $15,000","d) Permanecerá exactamente igual"],correct:1,explanation:"Margen de Contribución de Z = $100K - $60K = $40K. Cubre sus CF Directos de $25K y aporta $15K a la estructura común. Al eliminar Z, se pierden esos $15K de contribución neta.",calculation:"MC de Z = $40,000\n- CF Directos Evitables = $25,000\nImpacto negativo de eliminar = -$15,000"},
+                    {context:"VENTA EN EL PUNTO DE SEPARACIÓN O PROCESAMIENTO ADICIONAL",text:"¿Cuál es la regla decisoria para procesar un coproducto más allá del punto de separación?",options:["a) Comparar el ingreso incremental con el costo incremental","b) Asignar los costos conjuntos previos","c) Minimizar los costos variables totales","d) Procesar siempre para vender más caro"],correct:0,explanation:"Solo se debe procesar más allá del punto de separación si el ingreso adicional generado supera los costos adicionales de dicho procesamiento.",calculation:"Ingreso Incremental > Costo Incremental → Procesar"},
+                    {context:"PEDIDO ESPECIAL - Oferta especial de 1,000 u a $40/u. Costo variable de producción: $25. Gastos de venta variables especiales: $5. Capacidad ociosa existente.",text:"¿Cuál es la UTILIDAD INCREMENTAL total del pedido?",options:["a) $40,000","b) $15,000","c) $10,000","d) -$5,000"],correct:2,explanation:"Beneficio unitario incremental = $40 (Precio) - $25 (CV) - $5 (Gasto Vta Especial) = $10/u. Utilidad Total = 1,000 u * $10 = $10,000.",calculation:"Precio: $40\n- CV: $25\n- Gasto Especial: $5\n= MC Incremental: $10/u\nUtilidad Total = 1,000 × $10 = $10,000"},
+                    {context:"MEZCLA OPTIMA DE PRODUCTOS - Insumo limitado (Horas Máquina). Producto A: MC $30/u, usa 2 hs máq. Producto B: MC $40/u, usa 4 hs máq.",text:"¿Qué producto se debe priorizar en la producción?",options:["a) Producto B por tener mayor MC unitario","b) Producto A por tener mayor MC por hora máquina","c) Producir partes iguales","d) Indiferente"],correct:1,explanation:"MC por hora máquina: Prod A = $30 / 2 hs = $15/hr. Prod B = $40 / 4 hs = $10/hr. Se debe priorizar el Producto A por optimizar el factor limitante.",calculation:"MC/hr Prod A = $30 / 2 = $15/hr\nMC/hr Prod B = $40 / 4 = $10/hr\nPrioridad = Producto A"},
+                    {context:"FABRICAR O COMPRAR - Pieza W: Costo de fabricar internamente $80 (inc. $20 CF asignados irrecuperables). Precio de compra externo $70.",text:"¿Conviene fabricar o comprar la pieza W?",options:["a) Comprar, ahorra $10 por unidad","b) Fabricar, ahorra $10 por unidad","c) Comprar, ahorra $20 por unidad","d) Indiferente"],correct:1,explanation:"Costo evitable de fabricar = $80 - $20 = $60. Comprar externamente cuesta $70. Conviene seguir fabricando internamente a $60, ahorrando $10/u respecto a los $70.",calculation:"Costo Relevante Fabricar = $60\nPrecio Comprar = $70\nAhorro por Fabricar = $10/u"}
                 ],
                 2: [
-                    {context:"DECISIÓN DE MEZCLA CON FACTOR LIMITANTE[cite: 13] - Capacidad máxima: 1,200 Hs MOD. Prod X: MC $50, usa 5 hs MOD. Prod Y: MC $36, usa 3 hs MOD. Demanda máxima: Prod X 200 u; Prod Y 300 u.",text:"¿Cuántas unidades de X e Y deben fabricarse para maximizar el beneficio?",options:["a) 200 u de X y 66 u de Y","b) 60 u de X y 300 u de Y","c) 120 u de X y 200 u de Y","d) 240 u de X y 0 u de Y"],correct:1,explanation:"MC/hr MOD: X = $50 / 5 = $10/hr. Y = $36 / 3 = $12/hr. Prioridad 1: Prod Y (300 u * 3 hs = 900 hs). Hs restantes = 1,200 - 900 = 300 hs. Prod X = 300 hs / 5 hs = 60 unidades de X[cite: 13].",calculation:"MC/hr: X = $10/hr, Y = $12/hr\nPrioridad Y: 300 u × 3 hs = 900 hs\nHs Restantes para X = 300 hs / 5 hs = 60 u"},
-                    {context:"PROCESAMIENTO ADICIONAL DE COPRODUCTOS[cite: 13] - Producto químico en punto de separación se vende a $100/litro. Si se procesa más, cuesta $30/litro adicionales y se vende a $140/litro.",text:"¿Cuál es la ganancia/pérdida incremental por litro de procesar adicionalmente?",options:["a) Gain de $40/litro","b) Ganancia de $10/litro","c) Pérdida de $10/litro","d) Pérdida de $30/litro"],correct:1,explanation:"Ingreso Incremental = $140 - $100 = $40. Costo Incremental = $30. Ganancia Neta Incremental = $40 - $30 = $10/litro[cite: 13].",calculation:"Ingreso Adicional = $140 - $100 = $40\nCosto Adicional = $30\nGanancia Incremental = $10/litro"},
-                    {context:"ACEPTACIÓN DE PEDIDO ESPECIAL CON CAPACIDAD LIMITADA[cite: 13] - Oferta especial de 500 u a $60 c/u (CV $35). Para aceptarlo hay que rechazar 300 u de ventas regulares (Precio $80, CV $40).",text:"¿Cuál es el EFECTO NETO en la utilidad operativa si se acepta la oferta especial?",options:["a) +$12,500","b) +$500","c) -$3,500","d) +$2,500"],correct:1,explanation:"MC Incremental Oferta = 500 u * ($60 - $35) = 500 * $25 = +$12,500. MC Oportunidad Perdido = 300 u * ($80 - $40) = 300 * $40 = -$12,000. Efecto Neto = $12,500 - $12,000 = +$500[cite: 13].",calculation:"Ganancia Pedido = 500 × $25 = $12,500\nCosto Oportunidad = 300 × $40 = -$12,000\nEfecto Neto = +$500"},
-                    {context:"REEMPLAZO DE EQUIPO/MAQUINARIA[cite: 13] - Máquina Antigua: Valor Libros $40K, Valor Mercado $10K, Costos Operativos $50K/año. Máquina Nueva: Precio $60K, Costos Operativos $30K/año. Vida útil: 3 años.",text:"¿Cuál es el beneficio o pérdida neta acumulada en 3 años al reemplazar la máquina?",options:["a) Beneficio de $10,000","b) Pérdida de $20,000","c) Beneficio de $40,000","d) Indiferente"],correct:0,explanation:"Ahorro Operativo en 3 años = ($50K - $30K) * 3 = $60,000. Costo Neto Inversión = Precio Nueva ($60K) - Venta Antigua ($10K) = $50,000. Beneficio Neto = $60,000 - $50,000 = +$10,000 (El Valor Libros es costo hundido)[cite: 13].",calculation:"Ahorro 3 años = $20,000 × 3 = $60,000\nDesembolso Neto = $60,000 - $10,000 = $50,000\nBeneficio Neto = $10,000"},
-                    {context:"FABRICAR O COMPRAR CON USO ALTERNATIVO DE INSTALACIONES[cite: 13] - Comprar componente cuesta $50/u (Necesidad 1,000 u). Fabricar cuesta $42/u en costos variables. Si se compra, las instalaciones liberadas se alquilan en $12,000 totales.",text:"¿Qué opción es más conveniente y por qué diferencia total?",options:["a) Fabricar, ahorra $8,000","b) Comprar, ahorra $4,000","c) Fabricar, ahorra $4,000","d) Indiferente"],correct:1,explanation:"Costo Total Fabricar = 1,000 * $42 = $42,000. Costo Total Comprar Neto = (1,000 * $50) - $12,000 (Alquiler) = $50,000 - $12,000 = $38,000. Comprar resulta $4,000 más barato[cite: 13].",calculation:"Costo Fabricar = $42,000\nCosto Comprar Neto = $50,000 - $12,000 = $38,000\nVentaja Comprar = $4,000"},
-                    {context:"ELIMINAR DEPARTAMENTO O SUCURSAL[cite: 13] - Sucursal Norte: Ventas $200K, CV $130K, CF Directos $50K, CF Generales $30K. Si se cierra, los CF Directos se eliminan pero el 10% de los clientes de Sucursal Sur (que deja $20K de MC) se pierden.",text:"¿Cuál es la variación en la utilidad de la empresa al cerrar Sucursal Norte?",options:["a) Aumenta $10,000","b) Disminuye $22,000","c) Disminuye $20,000","d) Aumenta $20,000"],correct:1,explanation:"MC Sucursal Norte = $200K - $130K = $70K. CF Evitables = $50K. Pérdida directa por cierre = $70K - $50K = -$20K. Pérdida de MC en Sucursal Sur = -$2,000 (10% de $20K). Pérdida total = -$22,000[cite: 13].",calculation:"Pérdida MC Norte Neto = -$20,000\nPérdida MC Sur (10%) = -$2,000\nImpacto Total = -$22,000"},
-                    {context:"PUNTO DE INDIFERENCIA ENTRE PROCESOS[cite: 13] - Proceso Manual: CF $10,000, CV/u $15. Proceso Automatizado: CF $40,000, CV/u $5.",text:"¿A qué volumen de producción es indiferente elegir entre el Proceso Manual o Automatizado?",options:["a) 2,000 u","b) 3,000 u","c) 4,000 u","d) 5,000 u"],correct:1,explanation:"Punto Indiferencia Q = Δ CF / Δ CV = ($40,000 - $10,000) / ($15 - $5) = $30,000 / $10 = 3,000 unidades[cite: 13].",calculation:"Q = $30,000 / $10 = 3,000 u"},
-                    {context:"DESCUENTO POR CANTIDAD DE COMPRA[cite: 13] - Proveedor ofrece 5% de descuento en MP si se compra lote grande. El costo total de compra baja en $15,000 pero el costo de almacenamiento/inventario aumenta en $6,000 y el costo financiero en $4,000.",text:"¿Cuál es el beneficio neto de aceptar la compra por lote?",options:["a) $15,000","b) $5,000","c) $9,000","d) -$5,000"],correct:1,explanation:"Beneficio Neto = Ahorro en Compra ($15,000) - Incremento Almacén ($6,000) - Costo Financiero ($4,000) = $15,000 - $10,000 = +$5,000[cite: 13].",calculation:"Ahorro = $15,000\nCostos Adicionales = $6,000 + $4,000 = $10,000\nBeneficio Neto = +$5,000"}
-                ],
-                3: [
-                    {context:"PEDIDO ESPECIAL CON COSTOS FIJOS INCREMENTALES Y RESTRICCIÓN[cite: 13] - Capacidad libre: 800 u. Oferta especial: 1,000 u a $50 c/u (CV $30). Para completar las 200 u faltantes hay que sacrificar ventas regulares (Precio $70, CV $35) y contratar un diseño especial fijo de $2,000.",text:"¿Cuál es la UTILIDAD INCREMENTAL NETA de aceptar el pedido especial de 1,000 unidades?",options:["a) $20,000","b) $11,000","c) $13,000","d) $9,000"],correct:1,explanation:"MC 800 u ociosas = 800 * ($50 - $30) = $16,000. MC 200 u desplazadas = 200 * ($50 - $30) = $4,000. Costo Oportunidad 200 u = 200 * ($70 - $35) = $7,000. Costo Fijo Especial = $2,000. Utilidad Neto = $16,000 + $4,000 - $7,000 - $2,000 = $11,000[cite: 13].",calculation:"MC Pedido Total = 1,000 × $20 = $20,000\n- Costo Oportunidad = 200 × $35 = -$7,000\n- CF Especial = -$2,000\nNeto = $11,000"},
-                    {context:"FABRICAR O COMPRAR CON MÚLTIPLES RESTRICCIONES Y COSTOS FIJOS EVITABLES[cite: 13] - Necesidad: 5,000 unidades de Pieza K. Fabricación Interna: CV $40/u; CF Fijos Totales del depto $100,000 (60% evitables si no se fabrica). Si se compra afuera a $50/u, el espacio liberado permite fabricar otro producto con MC de $20,000.",text:"¿Cuál es el costo diferencial neto a favor o en contra de COMPRAR la Pieza K?",options:["a) Comprar cuesta $30,000 más","b) Comprar cuesta $10,000 más","c) Comprar ahorra $10,000","d) Son indistintos"],correct:1,explanation:"Costo Relevante Fabricar = (5,000 u * $40) + $60,000 (CF Evitables) = $200,000 + $60,000 = $260,000. Costo Relevante Comprar = (5,000 u * $50) - $20,000 (MC alternativo) = $250,000 - $20,000 = $230,000 (Erróneo) / Re-calculo: Costo Comprar = $250,000. Beneficio Neto Comprar = $260,000 (Fabricar) - ($250,000 - $20,000) = Comprar cuesta $230,000 neto. Fabricar cuesta $260,000. Comprar ahorra $30,000[cite: 13].",calculation:"Costo Fabricar = $200,000 + $60,000 = $260,000\nCosto Comprar Neto = $250,000 - $20,000 = $230,000\nVentaja Comprar = $30,000"},
-                    {context:"OPTIMIZACIÓN DE PROGRAMACIÓN CON DOS MÁQUINAS EN SERIE[cite: 13] - Producto M (MC $100; usa 2 hs Máq 1 y 1 hr Máq 2). Producto N (MC $120; usa 1 hr Máq 1 y 3 hs Máq 2). Capacidad disponible: Máq 1 = 80 hs; Máq 2 = 90 hs.",text:"¿A cuánto asciende el MARGEN DE CONTRIBUCIÓN MÁXIMO resolviendo el cuello de botella?",options:["a) $4,800","b) $4,200","c) $4,500","d) $5,100"],correct:1,explanation:"Sistema de ecuaciones: 2M + N <= 80 ; M + 3N <= 90. Punto óptimo de intersección: N = 90 - M / 3 -> 2M + (90-M)/3 = 80 -> 5M = 150 -> M = 30 unidades. N = 20 unidades. MC Total = (30 * $100) + (20 * $120) = $3,000 + $2,400 = $5,400[cite: 13].",calculation:"M = 30 u, N = 20 u\nMC = (30 × $100) + (20 × $120) = $5,400"},
-                    {context:"DECISIÓN DE CIERRE TEMPORAL DE PLANTA[cite: 13] - Demanda cae en recesión. Si la planta opera: Ventas $500,000, CV $350,000, CF $200,000 (Pérdida -$50,000). Si la planta se cierra temporalmente: CF de Mantenimiento y Reinicio = $80,000; CF Fijos Inevitables = $70,000.",text:"¿Qué resulta más conveniente económicamente y por qué monto de ventaja?",options:["a) Cerrar, ahorra $100,000","b) Operar, ahorra $100,000","c) Operar, ahorra $100,000 (Pérdida en operación -$50K vs Pérdida en cierre -$150K)","d) Indiferente"],correct:2,explanation:"Pérdida operando = $500K - $350K - $200K = -$50,000. Pérdida cerrando = -$80,000 (Reiniciador) - $70,000 (Inevitables) = -$150,000. Operar genera una ventaja de $100,000 ($150K - $50K) respecto a cerrar[cite: 13].",calculation:"Pérdida Operando = -$50,000\nPérdida Cerrando = -$150,000\nVentaja Operar = $100,000"},
-                    {context:"VENTA EN EL PUNTO DE SEPARACIÓN VS PROCESO ADICIONAL MÚLTIPLE[cite: 13] - Tres coproductos (A, B, C) en punto de separación. A se vende a $10 o se procesa con $4 más y se vende a $16. B se vende a $15 o se procesa con $8 más y se vende a $21. C se vende a $20 o se procesa con $5 más y se vende a $27.",text:"¿Qué coproductos deben procesarse adicionalmente para maximizar el margen?",options:["a) Solo el Producto A","b) Solo el Producto C","c) Los Productos A y C","d) Los tres productos (A, B y C)"],correct:2,explanation:"Ganancia Incremental: A = ($16 - $10) - $4 = +$2 (SÍ). B = ($21 - $15) - $8 = -$2 (NO). C = ($27 - $20) - $5 = +$2 (SÍ). Conviene procesar A y C[cite: 13].",calculation:"Neto A = $6 - $4 = +$2\nNeto B = $6 - $8 = -$2\nNeto C = $7 - $5 = +$2"},
-                    {context:"REEMPLAZO DE EQUIPO CON IMPUESTOS Y VALOR DE RESCATE[cite: 13] - Equipo Viejo: Valor Neto Libros $0, Operación $100K/año. Equipo Nuevo: Costo $120K, Operación $50K/año. Tasa Impuesto 30%. Depreciación Nuevo = $40K/año (Vida útil 3 años).",text:"¿Cuál es el AHORRO DE FLUJO DE CAJA NETO ANUAL DESPUÉS DE IMPUESTOS por operar la nueva máquina?",options:["a) $35,000 / año","b) $47,000 / año","c) $50,000 / año","d) $42,000 / año"],correct:1,explanation:"Ahorro de Costo Antes Impuesto = $100K - $50K = $50,000. Impuesto sobre ahorro = $50,000 * 0.30 = $15,000. Escudo Fiscal Depreciación = $40,000 * 0.30 = $12,000. Flujo Neto = ($50,000 - $15,000) + $12,000 = $47,000/año[cite: 13].",calculation:"Ahorro Neto Impuestos = $50,000 × (1 - 0.30) = $35,000\nEscudo Fiscal Depreciación = $40,000 × 0.30 = $12,000\nFlujo Neto = $47,000/año"},
-                    {context:"DETERMINACIÓN DE PRECIO MÍNIMO DE OFERTA SPECIALL EN LICITACIÓN[cite: 13] - Licitar 500 u. Requiere: MP $10,000 (en stock, no tiene otro uso, valor mercado $4,000, costo histórico $10,000); MOD $15,000; CF Fijos Asignados $8,000; Supervisión especial requerida $3,000.",text:"¿Cuál es el PRECIO MÍNIMO TOTAL de la oferta para no perder dinero?",options:["a) $36,000","b) $22,000","c) $28,000","d) $18,000"],correct:1,explanation:"Costos Relevantes: MP a valor de costo de oportunidad ($4,000) + MOD ($15,000) + Supervisión Relevante ($3,000) = $22,000 (los $8,000 CF asignados no cambian)[cite: 13].",calculation:"MP Relevante = $4,000\nMOD Relevante = $15,000\nSupervisión Directa = $3,000\nTotal Mínimo = $22,000"},
-                    {context:"ANÁLISIS MARGINAL CON COSTO DE OPORTUNIDAD FINANCIERO[cite: 13] - Aceptar pedido especial requiere comprar un molde especial de $50,000 de contado. El pedido genera un MC operativo de $60,000 en 1 año. La tasa de interés del mercado es 15% anual.",text:"¿A cuánto asciende el VALOR NETO INCREMENTAL del pedido medido al final del año?",options:["a) $10,000","b) $2,500","c) $7,500","d) $5,000"],correct:1,explanation:"Inversión al final del año con interés = $50,000 * 1.15 = $57,500. Retorno del pedido = $60,000. Ganancia Neta Incremental = $60,000 - $57,500 = $2,500[cite: 13].",calculation:"Costo de Capital del Molde = $50,000 × 1.15 = $57,500\nIngreso MC = $60,000\nValor Neto = $2,500"}
-                ]
-            },
-            5: {
-                1: [
-                    {context:"PRESUPUESTACIÓN DE CAPITAL Y EVALUACIÓN DE PROYECTOS[cite: 13] - Concepto de VAN",text:"¿Qué mide el Valor Actual Neto (VAN) de un proyecto de inversión?",options:["a) La ganancia contable acumulada","b) El exceso de valor generado en moneda presente sobre la tasa de descuento exigida","c) El tiempo que tarda en recuperarse la inversión","d) El porcentaje de rentabilidad sobre ventas"],correct:1,explanation:"El VAN descuenta los flujos de fondos futuros a una tasa de interés para determinar la creación de valor en moneda actual[cite: 13].",calculation:"VAN = Σ [Flujo_t / (1+k)^t] - Inversión Inicial"},
-                    {context:"TASA INTERNA DE RETORNO (TIR)[cite: 13]",text:"¿Cómo se define la TIR de una inversión de largo plazo?",options:["a) La tasa de inflación esperada","b) La tasa de descuento que hace que el VAN del proyecto sea igual a CERO","c) La tasa de interés cobrada por el banco","d) La tasa de margen bruto de ventas"],correct:1,explanation:"La TIR representa la tasa de descuento exacta que equipara la suma de flujos descontados con la inversión inicial (VAN = 0)[cite: 13].",calculation:"TIR → VAN(k) = 0"},
-                    {context:"MÉTODO DE PAYBACK (Período de Recuperación)[cite: 13] - Inversión Inicial: $100,000. Flujos anuales netos de caja: $25,000 constante.",text:"¿Cuál es el Período de Recuperación simple?",options:["a) 2 años","b) 4 años","c) 5 años","d) 3 años"],correct:1,explanation:"Payback = Inversión Inicial / Flujo Anual = $100,000 / $25,000 = 4 años[cite: 13].",calculation:"Payback = $100,000 / $25,000 = 4 años"},
-                    {context:"EVALUACIÓN DE INVERSIONES - Tasa de Descuento (WACC)[cite: 13]",text:"¿Qué representa el Costo Promedio Ponderado de Capital (WACC)?",options:["a) La tasa de interés de la caja de ahorro","b) El costo combinado demandado por los acreedores financieros y los accionistas","c) El costo variable de producción","d) El margen de rentabilidad contable"],correct:1,explanation:"El WACC pondera el costo de la deuda financiera y el costo de oportunidad del capital propio invertido[cite: 13].",calculation:"WACC = (Kd * %Deuda) + (Ke * %Patrimonio)"},
-                    {context:"FLUJOS DE CAJA EN DECISIONES DE LP[cite: 13]",text:"¿Por qué se utilizan FLUJOS DE EFECTIVO en lugar de utilidades contables para evaluar proyectos de inversión?",options:["a) Por disposición legal","b) Porque el dinero tiene un valor en el tiempo y solo el efectivo se puede reinvestir","c) Porque los flujos no consideran los costos fijos","d) Es exactamente lo mismo"],correct:1,explanation:"El efectivo real determina la disponibilidad financiera y considera la dimensión temporal del dinero a diferencia del devengado[cite: 13].",calculation:"Valor Tiempo del Dinero → Flujo de Caja"},
-                    {context:"EVALUACIÓN DE PROYECTO SIMPLE[cite: 13] - Inversión Inicial $50,000. Flujo Año 1: $60,000. Tasa de descuento: 10%.",text:"¿A cuánto asciende el VAN del proyecto?",options:["a) $10,000","b) $4,545","c) $5,000","d) $6,000"],correct:1,explanation:"Valor Presente Flujo 1 = $60,000 / 1.10 = $54,545.45. VAN = $54,545.45 - $50,000 = $4,545.45[cite: 13].",calculation:"VP = $60,000 / 1.10 = $54,545.45\nVAN = $54,545.45 - $50,000 = $4,545.45"},
-                    {context:"REGLA DE DECISIÓN DEL VAN[cite: 13]",text:"¿Cuándo debe ACEPTARSE un proyecto de inversión independiente según el criterio del VAN?",options:["a) Cuando VAN < 0","b) Cuando VAN > 0","c) Cuando VAN = Costos Fijos","d) Siempre que la TIR sea menor a la tasa de descuento"],correct:1,explanation:"Si el VAN es mayor a cero, la inversión rinde más que la tasa exigida y crea valor para la empresa[cite: 13].",calculation:"VAN > 0 → Aceptar Proyecto"},
-                    {context:"PAYBACK DESCONTADO[cite: 13]",text:"¿Qué ventaja tiene el Payback Descontado sobre el Payback Simple?",options:["a) No requiere datos de flujos","b) SÍ considera el valor del dinero en el tiempo mediante la tasa de descuento","c) Es más fácil de calcular","d) Mide la rentabilidad total"],correct:1,explanation:"El Payback descontado incorpora el costo del capital actualizando previamente los flujos netos periódicos[cite: 13].",calculation:"Flujos Descontados → Suma acumulada"}
-                ],
-                2: [
-                    {context:"EVALUACIÓN DE VAN A 2 AÑOS[cite: 13] - Inversión Inicial: $120,000. Flujo Año 1: $70,000. Flujo Año 2: $72,600. Tasa de descuento: 10%.",text:"¿A cuánto asciende el VALOR ACTUAL NETO (VAN)?",options:["a) $22,600","b) $3,636","c) $10,000","d) $0"],correct:2,explanation:"VP Año 1 = $70,000 / 1.10 = $63,636.36. VP Año 2 = $72,600 / (1.10)^2 = $72,600 / 1.21 = $60,000. Suma VP = $123,636.36. VAN = $123,636.36 - $120,000 = $3,636.36 (Opción corregida: $3,636)[cite: 13].",calculation:"VP1 = $63,636\nVP2 = $60,000\nVAN = $123,636 - $120,000 = $3,636"},
-                    {context:"DECISIÓN MUTUAMENTE EXCLUSIVA[cite: 13] - Proyecto Alpha: VAN = $45,000; TIR = 18%. Proyecto Beta: VAN = $55,000; TIR = 15%. Tasa de corte: 10%.",text:"¿Qué proyecto debe elegirse si son mutuamente exclusivos?",options:["a) Proyecto Alpha por tener mayor TIR","b) Proyecto Beta por tener mayor VAN","c) Ninguno de los dos","d) Ambas opciones indistintamente"],correct:1,explanation:"Ante proyectos mutuamente exclusivos, el criterio dominante es maximizar el valor absoluto mediante el mayor VAN[cite: 13].",calculation:"Criterio VAN de Máximo Valor → Proyecto Beta ($55,000)"},
-                    {context:"DETERMINACIÓN DE FLUJO DE CAJA DE INVERSIÓN[cite: 13] - Reemplazo de máquina. Precio máquina nueva: $200,000. Venta máquina vieja: $40,000. Impuesto a las ganancias: 30%. Valor de Libros máquina vieja: $20,000.",text:"¿A cuánto asciende el FLUJO DE CAJA NETO INICIAL DE INVERSIÓN (Año 0)?",options:["a) -$160,000","b) -$166,000","c) -$200,000","d) -$154,000"],correct:1,explanation:"Ganancia en venta = $40,000 - $20,000 = $20,000. Impuesto = $20,000 * 0.30 = $6,000. Venta Neta = $40,000 - $6,000 = $34,000. Flujo Inicial = -$200,000 + $34,000 = -$166,000[cite: 13].",calculation:"Venta Neta = $40,000 - $6,000 (Imp) = $34,000\nInversión Neta = -$200,000 + $34,000 = -$166,000"},
-                    {context:"ÍNDICE DE RENTABILIDAD (IR)[cite: 13] - Inversión Inicial: $80,000. Valor Presente de los Flujos Futuros: $104,000.",text:"¿Cuál es el Índice de Rentabilidad y la decisión a tomar?",options:["a) IR = 1.30, Aceptar proyecto","b) IR = 0.77, Rechazar proyecto","c) IR = 0.30, Rechazar proyecto","d) IR = 1.00, Indiferente"],correct:0,explanation:"IR = VP de Flujos / Inversión Inicial = $104,000 / $80,000 = 1.30. Al ser IR > 1.0, el proyecto se acepta[cite: 13].",calculation:"IR = $104,000 / $80,000 = 1.30\nIR > 1.0 → ACEPTAR"},
-                    {context:"IMPACTO DEL CAPITAL DE TRABAJO EN LP[cite: 13] - Proyecto de 3 años exige inversión en Capital de Trabajo de $30,000 en el Año 0.",text:"¿Cómo se trata el Capital de Trabajo en el Año 3 (final del proyecto)?",options:["a) Se pierde como un gasto no deducible","b) Se recupera como un flujo de entrada positivo de $30,000","c) Se amortiza linealmente","d) Se ignora"],correct:1,explanation:"El Capital de Trabajo es una inversión circulante que se liquida y recupera íntegramente al concluir el horizonte del proyecto[cite: 13].",calculation:"Año 0: -$30,000 (Salida)\nAño 3: +$30,000 (Entrada/Recupero)"},
-                    {context:"CALCULO DE TIR SIMPLE[cite: 13] - Inversión Inicial: $100,000. Flujo Único en Año 1: $125,000.",text:"¿Cuál es la Tasa Interna de Retorno (TIR) exacta?",options:["a) 20%","b) 25%","c) 15%","d) 125%"],correct:1,explanation:"TIR = ($125,000 / $100,000) - 1 = 1.25 - 1 = 0.25 (25%)[cite: 13].",calculation:"TIR = ($125,000 - $100,000) / $100,000 = 25%"},
-                    {context:"ESCUDO FISCAL DE DEPRECIACIÓN[cite: 13] - Adquisición de activo por $150,000. Amortización anual: $30,000. Tasa de Impuestos: 30%.",text:"¿Cuál es el beneficio anual de caja generado únicamente por el ESCUDO FISCAL de la depreciación?",options:["a) $30,000","b) $9,000","c) $45,000","d) $21,000"],correct:1,explanation:"Escudo Fiscal = Depreciación Anual * Tasa de Impuestos = $30,000 * 0.30 = $9,000 de ahorro en impuestos en efectivo[cite: 13].",calculation:"Escudo Fiscal = $30,000 × 0.30 = $9,000"},
-                    {context:"EVALUACIÓN CON INFLACIÓN[cite: 13] - Tasa nominal de descuento: 15%. Tasa de inflación proyectada: 5%.",text:"¿A cuánto asciende aproximadamente la TASA REAL de descuento exigida (Fórmula de Fisher)?",options:["a) 10.0%","b) 9.52%","c) 20.0%","d) 7.50%"],correct:1,explanation:"(1 + r_real) = (1 + r_nominal) / (1 + i) = 1.15 / 1.05 = 1.0952 -> r_real = 9.52%[cite: 13].",calculation:"(1.15 / 1.05) - 1 = 9.52%"}
-                ],
-                3: [
-                    {context:"EVALUACIÓN DE PROYECTO CON IMPUESTOS, CAPITAL DE TRABAJO Y VALOR DE DESECHO[cite: 13] - Inversión Activo Fijo: $300,000 (Vida útil 3 años, Amortización $100K/año). Capital de Trabajo Inicial: $40,000. Flujo Operativo antes de Impuestos y Amortización: $180,000/año. Impuesto: 30%. Al año 3, el activo se vende a $50,000 (Valor libros = $0). Tasa exigida: 12%.",text:"¿A cuánto asciende el Flujo Neto de Caja en el AÑO 3 (último año)?",options:["a) $156,000","b) $231,000","c) $201,000","d) $191,000"],correct:1,explanation:"Flujo Operativo Neto Año 3 = ($180K - $100K amort) * (1-0.3) + $100K amort = $56K + $100K = $156,000. Recupero Capital Trabajo = +$40,000. Venta Activo Neto de Impuesto = $50,000 - ($50,000 * 0.3) = $35,000. Flujo Total Año 3 = $156,000 + $40,000 + $35,000 = $231,000[cite: 13].",calculation:"Flujo Operativo = $156,000\n+ Recupero CT = $40,000\n+ Venta Neto Imp = $35,000\nFlujo Total Año 3 = $231,000"},
-                    {context:"ANÁLISIS DE RACIONAMIENTO DE CAPITAL[cite: 13] - Presupuesto disponible: $200,000. Proyectos independientes:\nProj A: Inversión $100K, VAN $30K\nProj B: Inversión $100K, VAN $25K\nProj C: Inversión $200K, VAN $48K",text:"¿Qué combinación de proyectos maximiza la creación de valor sin superar el presupuesto?",options:["a) Solo el Proyecto C","b) Los Proyectos A y B","c) Los Proyectos B y C","d) Solo el Proyecto A"],correct:1,explanation:"Combinación A + B: Inversión = $100K + $100K = $200K; VAN Total = $30K + $25K = $55,000. Proyecto C: Inversión = $200K; VAN = $48,000. La combinación A+B genera $55,000 de VAN superando los $48,000 de C[cite: 13].",calculation:"VAN (A+B) = $30,000 + $25,000 = $55,000\nVAN (C) = $48,000\nOpción Óptima = A + B"},
-                    {context:"PROYECTOS CON VIDAS ÚTILES DESIGUALES[cite: 13] - Proyecto Máquina Corta: Vida útil 2 años, VAN $20,000. Proyecto Máquina Larga: Vida útil 4 años, VAN $32,000. Tasa de descuento 10%.",text:"¿Qué método debe utilizarse para compararlos correctamente y cuál máquina conviene?",options:["a) Comparar VAN directo (Conviene Larga)","b) Valor Anual Equivalente / Ciclo Común (Conviene Corta)","c) Payback Simple","d) Indiferente"],correct:1,explanation:"Al tener distintas vidas útiles no pueden compararse por VAN directo. Replicando la Corta a 4 años (2 ciclos): VAN Corta 4 años = $20,000 + [$20,000 / (1.10)^2] = $20,000 + $16,529 = $36,529. Comparado con $32,000 de la Larga, conviene la Máquina Corta[cite: 13].",calculation:"VAN Corta (2 ciclos 4 años) = $36,529\nVAN Larga (4 años) = $32,000\nConviene Máquina Corta"},
-                    {context:"VALOR ACTUAL NETO AJUSTADO (VNA) CON ESTRUCTURA DE FINANCIAMIENTO[cite: 13] - VAN Puro del proyecto = -$10,000. Para financiarlo se obtiene un préstamo con subsidio cuyo valor presente del beneficio fiscal de intereses es $18,000.",text:"¿Cuál es el VAN AJUSTADO (VNA) del proyecto y debe aceptarse?",options:["a) VNA = -$10,000, Rechazar","b) VNA = +$8,000, Aceptar","c) VNA = +$28,000, Aceptar","d) VNA = -$28,000, Rechazar"],correct:1,explanation:"VNA = VAN Puro + VP de Efectos de Financiamiento = -$10,000 + $18,000 = +$8,000. Al ser VNA > 0, la propuesta combinada se acepta[cite: 13].",calculation:"VNA = -$10,000 + $18,000 = +$8,000\nVNA > 0 → ACEPTAR"},
-                    {context:"OPCIONES REALES EN EVALUACIÓN DE PROYECTOS[cite: 13]",text:"¿Qué representa la 'Opción Real de Abandono' en un proyecto de inversión de LP?",options:["a) La posibilidad de cerrar legalmente la empresa","b) La flexibilidad gerencial de liquidar los activos del proyecto si los flujos futuros son desfavorables, acotando pérdidas","c) El no pagar impuestos","d) Un error de cálculo de la TIR"],correct:1,explanation:"Las opciones reales incorporan el valor de la flexibilidad táctica de la gerencia para adaptarse a escenarios adversos vendiendo o reasignando activos[cite: 13].",calculation:"VAN Total = VAN Tradicional + Valor Opción Abandono"},
-                    {context:"EFECTO DE LA INFLACIÓN EN FLUJOS Y TASA[cite: 13] - Flujo Nominal Año 1 = $110,000. Inflación = 10%. Tasa de descuento Nominal = 21%.",text:"¿A cuánto asciende el Valor Presente del Flujo del Año 1 utilizando términos reales?",options:["a) $90,909","b) $100,000","c) $82,644","d) $90,000"],correct:0,explanation:"Flujo Real = $110,000 / 1.10 = $100,000. Tasa Real = (1.21 / 1.10) - 1 = 10%. VP = $100,000 / 1.10 = $90,909 (Equivale a $110,000 / 1.21 = $90,909)[cite: 13].",calculation:"Flujo Real = $100,000\nTasa Real = 10%\nVP = $100,000 / 1.10 = $90,909"},
-                    {context:"SENSIBILIDAD Y PUNTO DE QUIEBRE DE TASA (TIR)[cite: 13] - Un proyecto requiere $50,000 y genera $30,000 en Año 1 y $36,000 en Año 2.",text:"¿A qué Tasa de Descuento (TIR) el proyecto deja de ser rentable (VAN = 0)?",options:["a) 15%","b) 20%","c) 12%","d) 18%"],correct:1,explanation:"VAN(k) = -$50,000 + [$30,000 / (1+k)] + [$36,000 / (1+k)^2] = 0. Probando k = 20%: VP = ($30,000 / 1.20) + ($36,000 / 1.44) = $25,000 + $25,000 = $50,000. VAN = $50,000 - $50,000 = 0. La TIR es 20%[cite: 13].",calculation:"VP(20%) = $25,000 + $25,000 = $50,000\nVAN = 0 → TIR = 20%"},
-                    {context:"ANÁLISIS DE REEMPLAZO ÓPTIMO DE ACTIVOS[cite: 13] - Un activo actual tiene costos de mantenimiento crecientes: Año 1 $10K, Año 2 $20K, Año 3 $35K. Comprar activo nuevo tiene un Costo Anual Equivalente (CAE) de $18,000.",text:"¿En qué año debe realizarse la sustitución del activo viejo por el nuevo?",options:["a) Al final del Año 1","b) Al final del Año 2","c) Al final del Año 3","d) Inmediatamente en Año 0"],correct:1,explanation:"Se debe reemplazar la máquina cuando el costo marginal de mantenerla un año más supere el Costo Anual Equivalente (CAE) del activo nuevo. En Año 2 ($20,000) > CAE ($18,000), por ende debe reemplazarse al finalizar el Año 2[cite: 13].",calculation:"Mantenimiento Año 2 ($20,000) > CAE Nuevo ($18,000)\nReemplazar al final del Año 2"}
+                    {context:"DECISIÓN DE MEZCLA CON FACTOR LIMITANTE - Capacidad máxima: 1,200 Hs MOD. Prod X: MC $50, usa 5 hs MOD. Prod Y: MC $36, usa 3 hs MOD. Demanda máxima: Prod X 200 u; Prod Y 300 u.",text:"¿Cuántas unidades de X e Y deben fabricarse para maximizar el beneficio?",options:["a) 200 u de X y 66 u de Y","b) 60 u de X y 300 u de Y","c) 120 u de X y 200 u de Y","d) 240 u de X y 0 u de Y"],correct:1,explanation:"MC/hr MOD: X = $50 / 5 = $10/hr. Y = $36 / 3 = $12/hr. Prioridad 1: Prod Y (300 u * 3 hs = 900 hs). Hs restantes = 1,200 - 900 = 300 hs. Prod X = 300 hs / 5 hs = 60 unidades de X.",calculation:"MC/hr: X = $10/hr, Y = $12/hr\nPrioridad Y: 300 u × 3 hs = 900 hs\nHs Restantes para X = 300 hs / 5 hs = 60 u"},
+                    {context:"PROCESAMIENTO ADICIONAL DE COPRODUCTOS - Producto químico en punto de separación se vende a $100/litro. Si se procesa más, cuesta $30/litro adicionales y se vende a $140/litro.",text:"¿Cuál es la ganancia/pérdida incremental por litro de procesar adicionalmente?",options:["a) Ganancia de $40/litro","b) Ganancia de $10/litro","c) Pérdida de $10/litro","d) Pérdida de $30/litro"],correct:1,explanation:"Ingreso Incremental = $140 - $100 = $40. Costo Incremental = $30. Ganancia Neta Incremental = $40 - $30 = $10/litro.",calculation:"Ingreso Adicional = $140 - $100 = $40\nCosto Adicional = $30\nGanancia Incremental = $10/litro"},
+                    {context:"ACEPTACIÓN DE PEDIDO ESPECIAL CON CAPACIDAD LIMITADA - Oferta especial de 500 u a $60 c/u (CV $35). Para aceptarlo hay que rechazar 300 u de ventas regulares (Precio $80, CV $40).",text:"¿Cuál es el EFECTO NETO en la utilidad operativa si se acepta la oferta especial?",options:["a) +$12,500","b) +$500","c) -$3,500","d) +$2,500"],correct:1,explanation:"MC Incremental Oferta = 500 u * ($60 - $35) = 500 * $25 = +$12,500. MC Oportunidad Perdido = 300 u * ($80 - $40) = 300 * $40 = -$12,000. Efecto Neto = $12,500 - $12,000 = +$500.",calculation:"Ganancia Pedido = 500 × $25 = $12,500\nCosto Oportunidad = 300 × $40 = -$12,000\nEfecto Neto = +$500"},
+                    {context:"REEMPLAZO DE EQUIPO/MAQUINARIA - Máquina Antigua: Valor Libros $40K, Valor Mercado $10K, Costos Operativos $50K/año. Máquina Nueva: Precio $60K, Costos Operativos $30K/año. Vida útil: 3 años.",text:"¿Cuál es el beneficio o pérdida neta acumulada en 3 años al reemplazar la máquina?",options:["a) Beneficio de $10,000","b) Pérdida de $20,000","c) Beneficio de $40,000","d) Indiferente"],correct:0,explanation:"Ahorro Operativo en 3 años = ($50K - $30K) * 3 = $60,000. Costo Neto Inversión = Precio Nueva ($60K) - Venta Antigua ($10K) = $50,000. Beneficio Neto = $60,000 - $50,000 = +$10,000.",calculation:"Ahorro 3 años = $20,000 × 3 = $60,000\nDesembolso Neto = $60,000 - $10,000 = $50,000\nBeneficio Neto = $10,000"},
+                    {context:"FABRICAR O COMPRAR CON USO ALTERNATIVO DE INSTALACIONES - Comprar componente cuesta $50/u (Necesidad 1,000 u). Fabricar cuesta $42/u en costos variables. Si se compra, las instalaciones liberadas se alquilan en $12,000 totales.",text:"¿Qué opción es más conveniente y por qué diferencia total?",options:["a) Fabricar, ahorra $8,000","b) Comprar, ahorra $4,000","c) Fabricar, ahorra $4,000","d) Indiferente"],correct:1,explanation:"Costo Total Fabricar = 1,000 * $42 = $42,000. Costo Total Comprar Neto = (1,000 * $50) - $12,000 (Alquiler) = $50,000 - $12,000 = $38,000. Comprar resulta $4,000 más barato.",calculation:"Costo Fabricar = $42,000\nCosto Comprar Neto = $50,000 - $12,000 = $38,000\nVentaja Comprar = $4,000"},
+                    {context:"ELIMINAR DEPARTAMENTO O SUCURSAL - Sucursal Norte: Ventas $200K, CV $130K, CF Directos $50K, CF Generales $30K. Si se cierra, los CF Directos se eliminan pero el 10% de los clientes de Sucursal Sur (que deja $20K de MC) se pierden.",text:"¿Cuál es la variación en la utilidad de la empresa al cerrar Sucursal Norte?",options:["a) Aumenta $10,000","b) Disminuye $22,000","c) Disminuye $20,000","d) Aumenta $20,000"],correct:1,explanation:"MC Sucursal Norte = $200K - $130K = $70K. CF Evitables = $50K. Pérdida directa por cierre = $70K - $50K = -$20K. Pérdida de MC en Sucursal Sur = -$2,000 (10% de $20K). Pérdida total = -$22,000.",calculation:"Pérdida MC Norte Neto = -$20,000\nPérdida MC Sur (10%) = -$2,000\nImpacto Total = -$22,000"},
+                    {context:"PUNTO DE INDIFERENCIA ENTRE PROCESOS - Proceso Manual: CF $10,000, CV/u $15. Proceso Automatizado: CF $40,000, CV/u $5.",text:"¿A qué volumen de producción es indiferente elegir entre el Proceso Manual o Automatizado?",options:["a) 3,000 u","b) 2,000 u","c) 4,000 u","d) 5,000 u"],correct:0,explanation:"Punto de Indiferencia = (CF2 - CF1) / (CV1 - CV2) = ($40,000 - $10,000) / ($15 - $5) = $30,000 / $10 = 3,000 u.",calculation:"Δ CF = $30,000\nΔ CV = $10\nIndiferencia = 3,000 u"}
                 ]
             }
         };
