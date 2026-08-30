@@ -13,68 +13,71 @@
         
         body {
             font-family: 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif;
-            background: linear-gradient(135deg, #f5f3f9 0%, #faf8ff 25%, #f0f4ff 50%, #fef5f7 75%, #f5f3f9 100%);
+            background: #E9E4ED;
+            background-image: 
+                radial-gradient(at 10% 10%, rgba(123, 44, 191, 0.12) 0px, transparent 50%),
+                radial-gradient(at 90% 90%, rgba(60, 9, 108, 0.15) 0px, transparent 50%),
+                radial-gradient(at 50% 50%, rgba(157, 78, 221, 0.08) 0px, transparent 70%);
             background-attachment: fixed;
-            background-size: 400% 400%;
             min-height: 100vh;
             padding: 20px;
-            color: #2d1b4e;
+            color: #2B2635;
         }
         
         .container {
             max-width: 1000px;
             margin: 0 auto;
-            background: linear-gradient(135deg, rgba(255, 255, 255, 0.9) 0%, rgba(248, 245, 255, 0.95) 100%);
+            background: rgba(255, 255, 255, 0.88);
             backdrop-filter: blur(16px);
             -webkit-backdrop-filter: blur(16px);
             border-radius: 24px;
             padding: 35px;
-            box-shadow: 0 20px 60px rgba(157, 78, 221, 0.15), 0 0 40px rgba(199, 125, 255, 0.1);
-            border: 2px solid rgba(199, 125, 255, 0.3);
-            color: #2d1b4e;
+            box-shadow: 0 20px 50px rgba(123, 44, 191, 0.12), 0 0 30px rgba(157, 78, 221, 0.1);
+            border: 1px solid rgba(157, 78, 221, 0.3);
+            color: #2b1e4a;
         }
         
         .header {
             text-align: center;
             margin-bottom: 35px;
-            border-bottom: 2px solid rgba(199, 125, 255, 0.25);
+            border-bottom: 1px solid rgba(157, 78, 221, 0.25);
             padding-bottom: 25px;
         }
         
         .header h1 {
             font-size: 2.8em;
-            background: linear-gradient(135deg, #7b2cbf 0%, #9d4edd 50%, #c77dff 100%);
+            background: linear-gradient(135deg, #3c096c 0%, #7b2cbf 50%, #9d4edd 100%);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
             font-weight: 800;
             letter-spacing: -0.5px;
             margin-bottom: 8px;
-            text-shadow: 0 0 20px rgba(199, 125, 255, 0.2);
+            text-shadow: 0 2px 10px rgba(123, 44, 191, 0.15);
         }
         
         .header p {
-            color: #7b2cbf;
+            color: #5a4b7c;
             font-size: 1.1em;
             font-weight: 600;
         }
         
         .login-screen {
-            background: linear-gradient(135deg, rgba(255, 255, 255, 0.8) 0%, rgba(245, 240, 255, 0.9) 100%);
+            background: rgba(255, 255, 255, 0.95);
             padding: 40px;
             border-radius: 20px;
             max-width: 480px;
             margin: 40px auto;
-            border: 2px solid rgba(199, 125, 255, 0.4);
-            box-shadow: 0 15px 45px rgba(157, 78, 221, 0.12);
+            border: 1px solid rgba(157, 78, 221, 0.35);
+            box-shadow: 0 15px 35px rgba(123, 44, 191, 0.1);
             backdrop-filter: blur(10px);
         }
         
         .login-screen h2 {
-            color: #7b2cbf;
+            color: #3c096c;
             text-align: center;
             margin-bottom: 25px;
             font-size: 1.8em;
-            text-shadow: 0 0 10px rgba(199, 125, 255, 0.15);
+            text-shadow: 0 0 10px rgba(199, 125, 255, 0.2);
         }
         
         .form-group {
@@ -83,9 +86,9 @@
         
         .form-group label {
             display: block;
-            color: #9d4edd;
+            color: #7b2cbf;
             margin-bottom: 8px;
-            font-weight: 600;
+            font-weight: 700;
             font-size: 0.95em;
             letter-spacing: 0.5px;
         }
@@ -93,19 +96,18 @@
         .form-group input {
             width: 100%;
             padding: 14px 16px;
-            border: 2px solid rgba(157, 78, 221, 0.3);
+            border: 1px solid rgba(157, 78, 221, 0.4);
             border-radius: 12px;
             font-size: 1em;
-            background: rgba(255, 255, 255, 0.7);
-            color: #2d1b4e;
+            background: #f8f5fc;
+            color: #2b1e4a;
             transition: all 0.3s ease;
         }
         
         .form-group input:focus {
             outline: none;
-            border-color: #ffb703;
-            box-shadow: 0 0 15px rgba(255, 183, 3, 0.25);
-            background: rgba(255, 255, 255, 0.95);
+            border-color: #d97706;
+            box-shadow: 0 0 15px rgba(217, 119, 6, 0.25);
         }
         
         /* AVATARES INTERACTIVOS MEJORADOS */
@@ -120,9 +122,9 @@
         .avatar-btn {
             font-size: 1.8em;
             padding: 12px 16px;
-            border: 2px solid rgba(199, 125, 255, 0.4);
+            border: 2px solid rgba(157, 78, 221, 0.3);
             border-radius: 16px;
-            background: linear-gradient(135deg, rgba(255, 255, 255, 0.8), rgba(248, 240, 255, 0.9));
+            background: #f3edf9;
             cursor: pointer;
             transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
             position: relative;
@@ -136,16 +138,16 @@
             left: -50%;
             width: 200%;
             height: 200%;
-            background: radial-gradient(circle, rgba(199, 125, 255, 0.3) 0%, transparent 60%);
+            background: radial-gradient(circle, rgba(123,44,191,0.15) 0%, transparent 60%);
             opacity: 0;
             transition: opacity 0.3s ease;
         }
 
         .avatar-btn:hover {
             transform: translateY(-5px) scale(1.12);
-            border-color: #c77dff;
-            background: linear-gradient(135deg, rgba(199, 125, 255, 0.2), rgba(157, 78, 221, 0.15));
-            box-shadow: 0 10px 25px rgba(199, 125, 255, 0.25);
+            border-color: #7b2cbf;
+            background: #eadaf7;
+            box-shadow: 0 10px 20px rgba(123, 44, 191, 0.2), 0 0 15px rgba(199, 125, 255, 0.2);
         }
 
         .avatar-btn:hover::after {
@@ -153,38 +155,38 @@
         }
 
         .avatar-btn.selected {
-            border-color: #ffb703;
-            background: linear-gradient(135deg, rgba(255, 183, 3, 0.15), rgba(255, 200, 50, 0.1));
-            box-shadow: 0 0 25px rgba(255, 183, 3, 0.35);
+            border-color: #d97706;
+            background: #fef3c7;
+            box-shadow: 0 0 20px rgba(217, 119, 6, 0.3), inset 0 0 10px rgba(217, 119, 6, 0.2);
             transform: scale(1.15);
             animation: avatarPulse 2s infinite ease-in-out;
         }
 
         @keyframes avatarPulse {
-            0%, 100% { box-shadow: 0 0 15px rgba(255, 183, 3, 0.3); }
-            50% { box-shadow: 0 0 30px rgba(255, 183, 3, 0.6); }
+            0%, 100% { box-shadow: 0 0 15px rgba(217, 119, 6, 0.3); }
+            50% { box-shadow: 0 0 25px rgba(217, 119, 6, 0.6), 0 0 10px rgba(255, 255, 255, 0.8); }
         }
 
         .error-message {
-            color: #d90429;
-            background: rgba(217, 4, 41, 0.12);
+            color: #dc2626;
+            background: #fee2e2;
             padding: 12px;
             border-radius: 10px;
             text-align: center;
             margin-bottom: 15px;
             font-weight: 600;
-            border: 1px solid rgba(217, 4, 41, 0.3);
+            border: 1px solid #fca5a5;
         }
         
         .success-message {
-            color: #06d6a0;
-            background: rgba(6, 214, 160, 0.12);
+            color: #059669;
+            background: #d1fae5;
             padding: 12px;
             border-radius: 10px;
             text-align: center;
             margin-bottom: 15px;
             font-weight: 600;
-            border: 1px solid rgba(6, 214, 160, 0.3);
+            border: 1px solid #6ee7b7;
         }
         
         .screen {
@@ -200,13 +202,13 @@
             display: flex;
             justify-content: space-between;
             align-items: center;
-            background: linear-gradient(135deg, rgba(199, 125, 255, 0.15) 0%, rgba(157, 78, 221, 0.1) 100%);
+            background: linear-gradient(135deg, #2e1065 0%, #581c87 100%);
             padding: 22px 30px;
             border-radius: 20px;
             margin-bottom: 30px;
-            border: 2px solid rgba(199, 125, 255, 0.3);
-            box-shadow: 0 10px 30px rgba(157, 78, 221, 0.1);
-            color: #2d1b4e;
+            border: 1px solid rgba(199, 125, 255, 0.4);
+            box-shadow: 0 10px 25px rgba(123, 44, 191, 0.2);
+            color: #FFFFFF;
         }
         
         .player-stats {
@@ -220,7 +222,7 @@
         }
         
         .stat-label {
-            color: #ff8c42;
+            color: #fbbf24;
             font-size: 0.8em;
             font-weight: 700;
             letter-spacing: 1.5px;
@@ -229,19 +231,19 @@
         .stat-value {
             font-size: 1.8em;
             font-weight: 800;
-            color: #7b2cbf;
+            color: #ffffff;
             margin-top: 2px;
-            text-shadow: 0 0 8px rgba(199, 125, 255, 0.2);
+            text-shadow: 0 0 8px rgba(255, 255, 255, 0.3);
         }
         
         .avatar-display {
             text-align: center;
             font-size: 3.5em;
-            background: linear-gradient(135deg, rgba(199, 125, 255, 0.2), rgba(157, 78, 221, 0.15));
+            background: rgba(255, 255, 255, 0.15);
             padding: 12px 24px;
             border-radius: 20px;
-            border: 2px solid rgba(199, 125, 255, 0.4);
-            box-shadow: 0 0 25px rgba(199, 125, 255, 0.2);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            box-shadow: 0 0 20px rgba(255, 255, 255, 0.2);
             animation: floatAvatar 3s ease-in-out infinite;
             cursor: pointer;
             transition: transform 0.2s ease;
@@ -267,14 +269,14 @@
             transition: all 0.25s ease;
             font-weight: 700;
             letter-spacing: 0.5px;
-            box-shadow: 0 4px 15px rgba(157, 78, 221, 0.25);
+            box-shadow: 0 4px 15px rgba(123, 44, 191, 0.3);
             border: 1px solid rgba(255, 255, 255, 0.2);
         }
         
         button:hover {
             transform: translateY(-2px);
-            box-shadow: 0 8px 25px rgba(157, 78, 221, 0.4);
-            background: linear-gradient(135deg, #9d4edd 0%, #c77dff 100%);
+            box-shadow: 0 6px 20px rgba(157, 78, 221, 0.4);
+            background: linear-gradient(135deg, #6b21a8 0%, #7e22ce 100%);
         }
 
         button:active {
@@ -282,34 +284,34 @@
         }
         
         .btn-success {
-            background: linear-gradient(135deg, #38b000 0%, #70e000 100%);
-            color: #FFFFFF;
+            background: linear-gradient(135deg, #16a34a 0%, #22c55e 100%);
+            color: #ffffff;
             font-weight: 800;
-            box-shadow: 0 4px 15px rgba(112, 224, 0, 0.3);
+            box-shadow: 0 4px 15px rgba(34, 197, 94, 0.3);
         }
 
         .btn-success:hover {
-            background: linear-gradient(135deg, #70e000 0%, #9ef01a 100%);
-            box-shadow: 0 8px 25px rgba(112, 224, 0, 0.4);
+            background: linear-gradient(135deg, #15803d 0%, #16a34a 100%);
+            box-shadow: 0 6px 20px rgba(34, 197, 94, 0.4);
         }
         
         .btn-warning {
-            background: linear-gradient(135deg, #ffb703 0%, #fb8500 100%);
-            color: #FFFFFF;
+            background: linear-gradient(135deg, #d97706 0%, #f59e0b 100%);
+            color: #ffffff;
             font-weight: 800;
-            box-shadow: 0 4px 15px rgba(255, 183, 3, 0.25);
+            box-shadow: 0 4px 15px rgba(245, 158, 11, 0.3);
         }
         
         .btn-secondary {
-            background: rgba(199, 125, 255, 0.15);
+            background: #f0eaf8;
             color: #7b2cbf;
             box-shadow: none;
-            border: 2px solid rgba(199, 125, 255, 0.4);
+            border: 1px solid rgba(123, 44, 191, 0.3);
         }
         
         .btn-secondary:hover {
-            background: rgba(199, 125, 255, 0.25);
-            color: #7b2cbf;
+            background: #e0d2f5;
+            color: #3c096c;
         }
         
         .map-container {
@@ -320,89 +322,92 @@
         }
         
         .level-card {
-            background: linear-gradient(135deg, rgba(255, 255, 255, 0.8), rgba(248, 240, 255, 0.9));
+            background: #ffffff;
             padding: 24px;
             border-radius: 18px;
-            border: 2px solid rgba(199, 125, 255, 0.25);
+            border: 1px solid rgba(157, 78, 221, 0.25);
             text-align: center;
             cursor: pointer;
             transition: all 0.3s ease;
             position: relative;
             backdrop-filter: blur(8px);
+            box-shadow: 0 4px 15px rgba(123, 44, 191, 0.08);
         }
         
         .level-card:hover:not(.locked) {
             transform: translateY(-6px);
-            border-color: #c77dff;
-            box-shadow: 0 15px 40px rgba(199, 125, 255, 0.2);
-            background: linear-gradient(135deg, rgba(255, 255, 255, 0.95), rgba(248, 235, 255, 0.95));
+            border-color: #7b2cbf;
+            box-shadow: 0 12px 30px rgba(123, 44, 191, 0.2);
+            background: #fcfaff;
         }
         
         .level-card.completed {
-            background: linear-gradient(135deg, rgba(6, 214, 160, 0.15), rgba(6, 214, 160, 0.08));
-            border-color: rgba(6, 214, 160, 0.4);
+            background: #f0fdf4;
+            border-color: rgba(16, 185, 129, 0.5);
         }
         
         .level-card.locked {
             opacity: 0.6;
             cursor: not-allowed;
-            background: rgba(200, 200, 200, 0.1);
-            border-color: rgba(150, 150, 150, 0.2);
+            background: #f1f5f9;
+            border-color: rgba(203, 213, 225, 0.8);
         }
         
         .level-icon {
             font-size: 2.8em;
             margin-bottom: 12px;
-            filter: drop-shadow(0 0 8px rgba(199, 125, 255, 0.2));
+            filter: drop-shadow(0 4px 6px rgba(123, 44, 191, 0.2));
         }
         
         .level-title {
-            color: #7b2cbf;
+            color: #581c87;
             font-weight: 800;
             margin-bottom: 8px;
             font-size: 1.15em;
         }
         
         .level-progress {
-            color: #5a3a7d;
+            color: #5a4b7c;
             font-size: 0.85em;
             margin: 12px 0;
+            font-weight: 600;
         }
         
         .badge {
             display: inline-block;
-            background: rgba(199, 125, 255, 0.15);
+            background: rgba(123, 44, 191, 0.12);
             color: #7b2cbf;
             padding: 6px 14px;
             border-radius: 20px;
             font-size: 0.8em;
             font-weight: 700;
             margin-top: 8px;
-            border: 1px solid rgba(199, 125, 255, 0.4);
+            border: 1px solid rgba(123, 44, 191, 0.3);
         }
         
         .progress-bar-small {
-            background: rgba(157, 78, 221, 0.15);
+            background: #e2e8f0;
             border-radius: 10px;
             overflow: hidden;
             height: 8px;
             margin: 12px 0;
-            border: 1px solid rgba(199, 125, 255, 0.2);
+            border: 1px solid rgba(0, 0, 0, 0.05);
         }
         
         .progress-fill {
-            background: linear-gradient(90deg, #7b2cbf 0%, #00f2fe 100%);
+            background: linear-gradient(90deg, #7b2cbf 0%, #0284c7 100%);
             height: 100%;
             width: 0%;
             transition: width 0.4s ease;
         }
         
         .question-header {
-            background: linear-gradient(135deg, rgba(255, 255, 255, 0.8), rgba(248, 245, 255, 0.9));
+            background: #ffffff;
             padding: 20px;
             border-radius: 16px;
             margin-bottom: 20px;
-            border: 2px solid rgba(199, 125, 255, 0.25);
+            border: 1px solid rgba(157, 78, 221, 0.3);
+            box-shadow: 0 4px 15px rgba(123, 44, 191, 0.06);
         }
         
         .question-meta {
@@ -417,7 +422,7 @@
         }
         
         .meta-label {
-            color: #7b2cbf;
+            color: #5a4b7c;
             font-size: 0.8em;
             font-weight: 700;
         }
@@ -425,41 +430,41 @@
         .meta-value {
             font-size: 1.5em;
             font-weight: 800;
-            color: #ff8c42;
+            color: #d97706;
         }
         
         .progress-bar {
             width: 100%;
             height: 10px;
-            background: rgba(199, 125, 255, 0.15);
+            background: #e2e8f0;
             border-radius: 10px;
             overflow: hidden;
             margin-bottom: 25px;
-            border: 1px solid rgba(199, 125, 255, 0.2);
+            border: 1px solid rgba(0, 0, 0, 0.05);
         }
         
         .progress-fill-main {
             height: 100%;
-            background: linear-gradient(90deg, #7b2cbf 0%, #ffb703 100%);
+            background: linear-gradient(90deg, #7b2cbf 0%, #d97706 100%);
             width: 0%;
             transition: width 0.4s ease;
         }
         
         .case-context {
-            background: linear-gradient(135deg, rgba(199, 125, 255, 0.12), rgba(157, 78, 221, 0.08));
+            background: #fffbebf0;
             padding: 20px;
-            border-left: 4px solid #ffb703;
+            border-left: 4px solid #d97706;
             margin-bottom: 25px;
             border-radius: 10px;
-            color: #2d1b4e;
+            color: #2b1e4a;
             line-height: 1.7;
             font-size: 0.98em;
-            box-shadow: inset 0 0 15px rgba(199, 125, 255, 0.05);
+            box-shadow: 0 2px 10px rgba(217, 119, 6, 0.1);
         }
         
         .question-text {
             font-size: 1.25em;
-            color: #2d1b4e;
+            color: #1e1b4b;
             margin-bottom: 22px;
             font-weight: 700;
             line-height: 1.5;
@@ -475,21 +480,21 @@
         }
         
         .difficulty-basic {
-            background: rgba(6, 214, 160, 0.15);
-            color: #06d6a0;
-            border: 1px solid rgba(6, 214, 160, 0.4);
+            background: #d1fae5;
+            color: #047857;
+            border: 1px solid #a7f3d0;
         }
         
         .difficulty-medium {
-            background: rgba(255, 183, 3, 0.15);
-            color: #ff8c42;
-            border: 1px solid rgba(255, 183, 3, 0.4);
+            background: #fef3c7;
+            color: #b45309;
+            border: 1px solid #fde68a;
         }
         
         .difficulty-hard {
-            background: rgba(217, 4, 41, 0.15);
-            color: #d90429;
-            border: 1px solid rgba(217, 4, 41, 0.4);
+            background: #fee2e2;
+            color: #b91c1c;
+            border: 1px solid #fca5a5;
         }
         
         .options {
@@ -501,57 +506,58 @@
         
         .option {
             padding: 16px 20px;
-            border: 2px solid rgba(199, 125, 255, 0.25);
-            background: rgba(255, 255, 255, 0.7);
+            border: 1px solid rgba(157, 78, 221, 0.3);
+            background: #ffffff;
             border-radius: 14px;
             cursor: pointer;
             transition: all 0.25s ease;
-            color: #2d1b4e;
-            font-weight: 500;
+            color: #2b1e4a;
+            font-weight: 600;
             display: flex;
             align-items: center;
             justify-content: space-between;
             user-select: none;
+            box-shadow: 0 2px 8px rgba(123, 44, 191, 0.05);
         }
         
         .option:hover {
-            border-color: #c77dff;
-            background: rgba(199, 125, 255, 0.12);
+            border-color: #7b2cbf;
+            background: #f5eefa;
             transform: translateX(6px);
         }
         
         .option.selected {
-            border-color: #ffb703;
-            background: rgba(255, 183, 3, 0.15);
-            color: #2d1b4e;
-            box-shadow: 0 0 15px rgba(255, 183, 3, 0.2);
+            border-color: #d97706;
+            background: #fffbe8;
+            color: #1e1b4b;
+            box-shadow: 0 0 15px rgba(217, 119, 6, 0.2);
         }
         
         .option.correct {
-            border-color: #06d6a0 !important;
-            background: rgba(6, 214, 160, 0.2) !important;
-            color: #2d1b4e !important;
+            border-color: #10b981 !important;
+            background: #d1fae5 !important;
+            color: #065f46 !important;
             font-weight: 700;
         }
         
         .option.incorrect {
-            border-color: #d90429 !important;
-            background: rgba(217, 4, 41, 0.2) !important;
-            color: #2d1b4e !important;
+            border-color: #ef4444 !important;
+            background: #fee2e2 !important;
+            color: #991b1b !important;
             font-weight: 700;
         }
         
         .explanation {
-            background: linear-gradient(135deg, rgba(199, 125, 255, 0.15), rgba(157, 78, 221, 0.1));
-            border: 2px solid rgba(199, 125, 255, 0.3);
+            background: #ffffff;
+            border: 2px solid #9d4edd;
             padding: 22px;
             border-radius: 14px;
             margin: 20px 0;
             display: none;
-            color: #2d1b4e;
+            color: #2b1e4a;
             line-height: 1.7;
             animation: fadeIn 0.4s ease;
-            box-shadow: 0 8px 25px rgba(199, 125, 255, 0.1);
+            box-shadow: 0 8px 25px rgba(123, 44, 191, 0.12);
         }
 
         @keyframes fadeIn {
@@ -564,34 +570,34 @@
         }
         
         .explanation h4 {
-            color: #ff8c42;
+            color: #7b2cbf;
             margin-bottom: 10px;
             font-size: 1.1em;
         }
         
         .explanation p {
-            color: #5a3a7d;
+            color: #4c3d6e;
             margin-bottom: 10px;
         }
 
         .explanation-section {
-            background: rgba(199, 125, 255, 0.08);
+            background: #f8f5fc;
             padding: 12px 15px;
             border-radius: 8px;
             margin-top: 10px;
-            border-left: 3px solid #c77dff;
+            border-left: 3px solid #7b2cbf;
         }
         
         .calculation {
-            background: rgba(245, 240, 255, 0.8);
+            background: #111827;
             padding: 15px;
             border-radius: 10px;
             margin: 10px 0;
             font-family: monospace;
-            color: #7b2cbf;
-            border-left: 3px solid #70e000;
+            color: #4ade80;
+            border-left: 3px solid #22c55e;
             white-space: pre-wrap;
-            border: 1px solid rgba(112, 224, 0, 0.3);
+            border: 1px solid rgba(34, 197, 94, 0.3);
         }
         
         .buttons {
@@ -603,20 +609,21 @@
         }
         
         .score-box {
-            background: linear-gradient(135deg, rgba(199, 125, 255, 0.15), rgba(157, 78, 221, 0.1));
-            border: 2px solid rgba(199, 125, 255, 0.3);
+            background: #ffffff;
+            border: 1px solid rgba(157, 78, 221, 0.3);
             padding: 30px;
             border-radius: 20px;
             margin: 20px 0;
             text-align: center;
+            box-shadow: 0 4px 20px rgba(123, 44, 191, 0.08);
         }
         
         .score-number {
             font-size: 3.2em;
             font-weight: 800;
-            color: #ff8c42;
+            color: #d97706;
             margin: 10px 0;
-            text-shadow: 0 0 15px rgba(255, 183, 3, 0.2);
+            text-shadow: 0 2px 10px rgba(217, 119, 6, 0.2);
         }
         
         .medal {
@@ -624,17 +631,824 @@
             margin: 15px 0;
             text-align: center;
             animation: bounce 0.8s infinite alternate ease-in-out;
-            filter: drop-shadow(0 0 15px rgba(255, 183, 3, 0.3));
+            filter: drop-shadow(0 4px 10px rgba(217, 119, 6, 0.3));
         }
 
         .review-card {
-            background: rgba(255, 255, 255, 0.7);
+            background: #ffffff;
             border-radius: 14px;
             padding: 18px;
             margin-bottom: 15px;
-            border-left: 5px solid rgba(199, 125, 255, 0.3);
-            box-shadow: 0 4px 15px rgba(157, 78, 221, 0.08);
+            border-left: 5px solid rgba(157, 78, 221, 0.5);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
             text-align: left;
         }
 
-        .review-card.correct
+        .review-card.correct-card {
+            border-left-color: #10b981;
+            background: #f0fdf4;
+        }
+
+        .review-card.incorrect-card {
+            border-left-color: #ef4444;
+            background: #fef2f2;
+        }
+
+        .review-card h5 {
+            font-size: 1.05em;
+            margin-bottom: 8px;
+            color: #1e1b4b;
+        }
+
+        .review-tag {
+            display: inline-block;
+            padding: 4px 12px;
+            border-radius: 12px;
+            font-size: 0.78em;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+
+        .tag-correct { background: #d1fae5; color: #047857; border: 1px solid #a7f3d0; }
+        .tag-incorrect { background: #fee2e2; color: #b91c1c; border: 1px solid #fca5a5; }
+        
+        @keyframes bounce {
+            0% { transform: translateY(0); }
+            100% { transform: translateY(-12px); }
+        }
+        
+        @media (max-width: 700px) {
+            .container {
+                padding: 20px;
+            }
+            
+            .header h1 {
+                font-size: 2em;
+            }
+            
+            .player-info {
+                flex-direction: column;
+                gap: 20px;
+            }
+            
+            .player-stats {
+                width: 100%;
+                justify-content: space-around;
+            }
+            
+            .map-container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>⚔️ COSTOS II RPG</h1>
+            <p>Aventura Académica - Domina la gestión para convertirte en Maestro de Costos</p>
+        </div>
+        
+        <div class="screen active" id="loginScreen">
+            <div class="login-screen">
+                <h2>🎮 Perfil de Jugador</h2>
+                <div id="errorMsg" class="error-message" style="display:none;"></div>
+                <div id="successMsg" class="success-message" style="display:none;"></div>
+                
+                <div class="form-group">
+                    <label for="playerName">Nombre de Estudiante:</label>
+                    <input type="text" id="playerName" placeholder="Ej: Guada" maxlength="20" onkeydown="if(event.key === 'Enter') loginPlayer()">
+                </div>
+                
+                <div class="form-group">
+                    <label>Elige tu Avatar:</label>
+                    <div class="avatar-options">
+                        <button onclick="selectAvatar('⚔️', this)" class="avatar-btn selected" title="Guerrero">⚔️</button>
+                        <button onclick="selectAvatar('🧙', this)" class="avatar-btn" title="Mago">🧙</button>
+                        <button onclick="selectAvatar('🗡️', this)" class="avatar-btn" title="Pícaro">🗡️</button>
+                        <button onclick="selectAvatar('🛡️', this)" class="avatar-btn" title="Paladín">🛡️</button>
+                        <button onclick="selectAvatar('👨‍💼', this)" class="avatar-btn" title="Ejecutivo">👨‍💼</button>
+                    </div>
+                    <div style="text-align: center; margin-top: 15px; color: #d97706; font-weight: bold;">
+                        Avatar seleccionado: <span id="selectedAvatar">⚔️</span>
+                    </div>
+                </div>
+                
+                <button class="btn-success" onclick="loginPlayer()" style="width: 100%; margin-top: 20px;">INGRESAR AL JUEGO</button>
+            </div>
+        </div>
+        
+        <div class="screen" id="mapScreen">
+            <div class="player-info">
+                <div class="player-stats">
+                    <div class="stat">
+                        <div class="stat-label">JUGADOR</div>
+                        <div class="stat-value" id="playerDisplayName">-</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-label">EXPERIENCIA</div>
+                        <div class="stat-value" id="playerXP">0 XP</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-label">NIVEL</div>
+                        <div class="stat-value" id="playerLevel">1</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-label">PROGRESO</div>
+                        <div class="stat-value" id="playerProgress">0/3</div>
+                    </div>
+                </div>
+                <div class="avatar-display" id="playerAvatar" title="Tu Héroe">⚔️</div>
+            </div>
+            
+            <h2 style="color: #3c096c; margin: 30px 0 15px 0; text-align: center; font-size: 1.5em; text-shadow: 0 0 10px rgba(199, 125, 255, 0.3);">SELECCIONA UN NIVEL</h2>
+            
+            <div class="map-container" id="levelMap"></div>
+            
+            <button class="btn-secondary" onclick="logoutPlayer()" style="width: 100%; margin-top: 30px;">CERRAR SESIÓN</button>
+        </div>
+
+        <div class="screen" id="difficultyScreen">
+            <div class="login-screen" style="max-width: 500px;">
+                <h2 style="color: #3c096c; margin-bottom: 10px;">⚔️ Elige Dificultad</h2>
+                <p id="selectedLevelName" style="color: #7b2cbf; text-align: center; margin-bottom: 25px; font-weight: 700; font-size: 1.1em;"></p>
+                
+                <button class="btn-success" onclick="startLevelWithDifficulty(1)" style="width: 100%; margin: 8px 0; padding: 14px;">
+                    🟢 BÁSICO (+100 XP)
+                </button>
+                <button class="btn-success" onclick="startLevelWithDifficulty(2)" style="width: 100%; margin: 8px 0; background: linear-gradient(135deg, #d97706 0%, #f59e0b 100%); color: #ffffff; padding: 14px;">
+                    🟠 INTERMEDIO (+200 XP)
+                </button>
+                <button class="btn-success" onclick="startLevelWithDifficulty(3)" style="width: 100%; margin: 8px 0; background: linear-gradient(135deg, #dc2626 0%, #ef4444 100%); color: #fff; padding: 14px;">
+                    🔴 AVANZADO (+300 XP)
+                </button>
+                
+                <button class="btn-secondary" onclick="backToMap()" style="width: 100%; margin-top: 18px;">← Volver al Mapa</button>
+            </div>
+        </div>
+        
+        <div class="screen" id="questionScreen">
+            <div class="question-header">
+                <div class="question-meta">
+                    <div class="meta-item">
+                        <div class="meta-label">NIVEL</div>
+                        <div class="meta-value" id="currentLevelDisplay">1</div>
+                    </div>
+                    <div class="meta-item">
+                        <div class="meta-label">PREGUNTA</div>
+                        <div class="meta-value" id="questionNumber">1/8</div>
+                    </div>
+                    <div class="meta-item">
+                        <div class="meta-label">RECOMPENSA MÁX.</div>
+                        <div class="meta-value" id="levelXP">0 XP</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="progress-bar">
+                <div class="progress-fill-main" id="progressFill"></div>
+            </div>
+            
+            <div id="difficultyDisplay" style="text-align: center; margin-bottom: 15px;"></div>
+            <div id="caseContext" class="case-context" style="display:none;"></div>
+            <div class="question-text" id="questionText"></div>
+            <div class="options" id="optionsContainer"></div>
+            
+            <div class="explanation" id="explanation">
+                <h4>💡 EXPLICACIÓN TÉCNICA Y ANÁLISIS DE ENFOQUE</h4>
+                <div id="explanationText"></div>
+                <div id="calculationSteps"></div>
+            </div>
+            
+            <div class="buttons">
+                <button class="btn-secondary" onclick="backToMap()">← VOLVER</button>
+                <button class="btn-success" id="submitBtn" onclick="submitAnswer()">RESPONDER (Enter)</button>
+                <button onclick="nextQuestion()" id="nextBtn" style="display:none;">SIGUIENTE (Enter) →</button>
+            </div>
+        </div>
+        
+        <div class="screen" id="resultsScreen">
+            <h2 id="levelResultTitle" style="color: #3c096c; text-align: center; font-size: 2em; margin-bottom: 20px; text-shadow: 0 0 10px rgba(199, 125, 255, 0.4);">¡NIVEL COMPLETADO!</h2>
+            <div class="medal" id="medalDisplay">🎉</div>
+            
+            <div class="score-box">
+                <div style="color: #7b2cbf; font-weight: 700;">EXPERIENCIA OBTENIDA</div>
+                <div class="score-number" id="finalScore">0 XP</div>
+                <p style="font-size: 1.1em; color: #2b1e4a;">Respuestas correctas: <strong id="correctCount" style="color: #059669;">0</strong>/8</p>
+                <p id="performanceMsg" style="margin-top: 15px; color: #5a4b7c; font-weight: 600;"></p>
+                <div id="penaltyDetail" style="margin-top: 10px; font-size: 0.9em; color: #dc2626; font-weight: 600;"></div>
+            </div>
+
+            <div style="background: #ffffff; padding: 25px; border-radius: 18px; margin: 25px 0; border: 1px solid rgba(157, 78, 221, 0.3); box-shadow: 0 4px 15px rgba(123, 44, 191, 0.05);">
+                <h3 style="color: #d97706; margin-bottom: 15px; text-align: center;">🔍 DESGLOSE Y ENFOQUE DE ESTUDIO</h3>
+                <p style="color: #5a4b7c; text-align: center; font-size: 0.9em; margin-bottom: 20px;">
+                    Analiza los temas en los que acertaste y aquellos que requieren mayor repaso conceptual:
+                </p>
+                <div id="reviewContainer"></div>
+            </div>
+            
+            <div style="background: #ffffff; padding: 20px; border-radius: 16px; margin: 20px 0; border: 1px solid rgba(157, 78, 221, 0.3); box-shadow: 0 4px 15px rgba(123, 44, 191, 0.05);">
+                <h3 style="color: #d97706; margin-bottom: 15px;">📊 RESUMEN GENERAL</h3>
+                <p style="color: #2b1e4a; margin: 8px 0;"><strong>Total XP:</strong> <span id="totalXPResult">0</span></p>
+                <p style="color: #2b1e4a; margin: 8px 0;"><strong>Niveles Evaluables Completados:</strong> <span id="levelsCompletedResult">0/3</span></p>
+                <p style="color: #2b1e4a; margin: 8px 0;"><strong>Nivel de Perfil:</strong> <span id="avatarLevelResult">1</span></p>
+            </div>
+            
+            <div id="leaderboardResult" style="background: #ffffff; padding: 20px; border-radius: 16px; margin: 25px 0; border: 1px solid rgba(157, 78, 221, 0.3); box-shadow: 0 4px 15px rgba(123, 44, 191, 0.05);"></div>
+            
+            <div class="buttons" style="margin-top: 30px;">
+                <button class="btn-secondary" onclick="backToMap()">← VOLVER AL MAPA</button>
+                <button class="btn-warning" onclick="retryCurrentDifficulty()">🔁 REPETIR ESTA DIFICULTAD</button>
+                <button class="btn-success" id="nextLevelBtn" style="display:none;" onclick="goToNextLevel()">SIGUIENTE NIVEL →</button>
+            </div>
+        </div>
+    </div>
+    
+    <script>
+        // ==================== VARIABLES GLOBALES ====================
+        let currentPlayer = null;
+        let players = {};
+        let currentLevel = null;
+        let currentDifficulty = null;
+        let currentQuestion = 0;
+        let levelXP = 0;
+        let answers = [];
+        let answered = false;
+        let selectedAvatar = '⚔️';
+        
+        const LEVELS = {
+            1: { name: "Presupuestación Integral", icon: "📋", enabled: true },
+            2: { name: "Costos Estándares", icon: "🔢", enabled: true },
+            3: { name: "Análisis CVU", icon: "📈", enabled: true },
+            4: { name: "Decisiones CP", icon: "🎯", enabled: false },
+            5: { name: "Decisiones LP", icon: "💰", enabled: false }
+        };
+        
+        const XP_VALUES = { 1: 100, 2: 200, 3: 300 };
+        const DIFFICULTY_NAMES = { 1: 'BÁSICO 🟢', 2: 'INTERMEDIO 🟠', 3: 'AVANZADO 🔴' };
+        const DIFFICULTY_CLASSES = { 1: 'difficulty-basic', 2: 'difficulty-medium', 3: 'difficulty-hard' };
+        
+        // ==================== FUNCIONES DE ALMACENAMIENTO ====================
+        function loadPlayers() {
+            const saved = localStorage.getItem('costos_players');
+            if (saved) players = JSON.parse(saved);
+        }
+        
+        function savePlayers() {
+            localStorage.setItem('costos_players', JSON.stringify(players));
+        }
+        
+        function selectAvatar(emoji, btnElement) {
+            selectedAvatar = emoji;
+            document.getElementById('selectedAvatar').textContent = emoji;
+            
+            document.querySelectorAll('.avatar-btn').forEach(b => b.classList.remove('selected'));
+            if (btnElement) {
+                btnElement.classList.add('selected');
+            }
+        }
+        
+        // ==================== LOGIN ====================
+        function loginPlayer() {
+            const nameInput = document.getElementById('playerName').value.trim();
+            const errorMsg = document.getElementById('errorMsg');
+            const successMsg = document.getElementById('successMsg');
+            
+            errorMsg.style.display = 'none';
+            successMsg.style.display = 'none';
+            
+            if (!nameInput) {
+                errorMsg.textContent = '⚠️ Por favor ingresa tu nombre';
+                errorMsg.style.display = 'block';
+                return;
+            }
+            
+            if (nameInput.length < 3) {
+                errorMsg.textContent = '⚠️ El nombre debe tener al menos 3 caracteres';
+                errorMsg.style.display = 'block';
+                return;
+            }
+            
+            if (players[nameInput]) {
+                currentPlayer = players[nameInput];
+                successMsg.textContent = `✅ ¡Bienvenido de vuelta, ${nameInput}!`;
+                successMsg.style.display = 'block';
+                setTimeout(() => showMap(), 800);
+            } else {
+                currentPlayer = {
+                    name: nameInput,
+                    avatar: selectedAvatar,
+                    xp: 0,
+                    level: 1,
+                    completedLevels: [],
+                    levelProgress: {},
+                    createdAt: new Date().toISOString()
+                };
+                players[nameInput] = currentPlayer;
+                savePlayers();
+                
+                successMsg.textContent = `🎉 ¡Jugador ${nameInput} creado! ¡Bienvenido!`;
+                successMsg.style.display = 'block';
+                setTimeout(() => showMap(), 1000);
+            }
+        }
+        
+        // ==================== PANTALLA DE MAPA ====================
+        function showMap() {
+            document.getElementById('loginScreen').classList.remove('active');
+            document.getElementById('difficultyScreen').classList.remove('active');
+            document.getElementById('questionScreen').classList.remove('active');
+            document.getElementById('resultsScreen').classList.remove('active');
+            document.getElementById('mapScreen').classList.add('active');
+            
+            document.getElementById('playerDisplayName').textContent = currentPlayer.name;
+            document.getElementById('playerXP').textContent = currentPlayer.xp + " XP";
+            document.getElementById('playerLevel').textContent = currentPlayer.level;
+            
+            const activeCompleted = currentPlayer.completedLevels.filter(l => l <= 3).length;
+            document.getElementById('playerProgress').textContent = activeCompleted + "/3";
+            document.getElementById('playerAvatar').textContent = currentPlayer.avatar;
+            
+            renderLevelMap();
+        }
+        
+        function renderLevelMap() {
+            const mapContainer = document.getElementById('levelMap');
+            mapContainer.innerHTML = '';
+            
+            for (let i = 1; i <= 5; i++) {
+                const level = LEVELS[i];
+                const isCompleted = currentPlayer.completedLevels.includes(i);
+                const isLocked = !level.enabled || (i > 1 && !currentPlayer.completedLevels.includes(i - 1));
+                const progress = currentPlayer.levelProgress[i] || { 1: false, 2: false, 3: false };
+                
+                let completedDiff = 0;
+                if (progress[1]) completedDiff++;
+                if (progress[2]) completedDiff++;
+                if (progress[3]) completedDiff++;
+                
+                const card = document.createElement('div');
+                card.className = `level-card ${isCompleted ? 'completed' : ''} ${isLocked ? 'locked' : ''}`;
+                
+                let badges = '';
+                if (progress[1]) badges += '🟢 ';
+                if (progress[2]) badges += '🟠 ';
+                if (progress[3]) badges += '🔴 ';
+                
+                const progressPercent = (completedDiff / 3) * 100;
+                
+                let badgeHTML = '';
+                if (!level.enabled) {
+                    badgeHTML = '<div class="badge" style="background: rgba(220, 38, 38, 0.15); color:#dc2626; border-color:rgba(220, 38, 38, 0.3);">🔒 NO ENTRA</div>';
+                } else if (isCompleted) {
+                    badgeHTML = '<div class="badge" style="background: rgba(5, 150, 105, 0.15); color:#059669; border-color:rgba(5, 150, 105, 0.3);">👑 COMPLETADO</div>';
+                } else if (isLocked) {
+                    badgeHTML = '<div class="badge" style="background: rgba(0, 0, 0, 0.05); color:#5a4b7c; border-color:rgba(0, 0, 0, 0.1);">🔒 BLOQUEADO</div>';
+                } else {
+                    badgeHTML = '<div class="badge">▶️ JUGAR</div>';
+                }
+                
+                card.innerHTML = `
+                    <div class="level-icon">${level.icon}</div>
+                    <div class="level-title">Nivel ${i}</div>
+                    <div style="color: #5a4b7c; margin: 8px 0; font-weight: 600; font-size: 0.95em;">${level.name}</div>
+                    
+                    ${level.enabled ? `
+                    <div class="progress-bar-small">
+                        <div class="progress-fill" style="width: ${progressPercent}%;"></div>
+                    </div>
+                    <div class="level-progress">${completedDiff}/3 dificultades<br>${badges}</div>
+                    ` : '<div style="color:#5a4b7c; font-size:0.8em; margin: 15px 0;">Unidad fuera de temario</div>'}
+                    
+                    ${badgeHTML}
+                `;
+                
+                if (!isLocked && level.enabled) {
+                    card.onclick = () => selectLevel(i);
+                }
+                
+                mapContainer.appendChild(card);
+            }
+        }
+        
+        function selectLevel(levelNum) {
+            currentLevel = levelNum;
+            showDifficultyScreen();
+        }
+        
+        function showDifficultyScreen() {
+            document.getElementById('mapScreen').classList.remove('active');
+            document.getElementById('difficultyScreen').classList.add('active');
+            document.getElementById('selectedLevelName').textContent = `Nivel ${currentLevel}: ${LEVELS[currentLevel].name}`;
+        }
+        
+        function startLevelWithDifficulty(difficulty) {
+            document.getElementById('difficultyScreen').classList.remove('active');
+            
+            if (!currentPlayer.levelProgress[currentLevel]) {
+                currentPlayer.levelProgress[currentLevel] = { 1: false, 2: false, 3: false };
+            }
+            
+            currentDifficulty = difficulty;
+            levelXP = XP_VALUES[difficulty];
+            currentQuestion = 0;
+            answers = [];
+            answered = false;
+            
+            document.getElementById('mapScreen').classList.remove('active');
+            document.getElementById('resultsScreen').classList.remove('active');
+            document.getElementById('questionScreen').classList.add('active');
+            
+            document.getElementById('currentLevelDisplay').textContent = currentLevel + ` - ${DIFFICULTY_NAMES[difficulty]}`;
+            document.getElementById('difficultyDisplay').innerHTML = `<span class="difficulty-badge ${DIFFICULTY_CLASSES[difficulty]}">${DIFFICULTY_NAMES[difficulty]}</span>`;
+            
+            showQuestion();
+        }
+
+        function retryCurrentDifficulty() {
+            startLevelWithDifficulty(currentDifficulty);
+        }
+        
+        // ==================== PREGUNTAS ====================
+        function showQuestion() {
+            const questions = PREGUNTAS_PRACTICAS[currentLevel][currentDifficulty];
+            const q = questions[currentQuestion];
+            
+            document.getElementById('questionNumber').textContent = (currentQuestion + 1) + "/" + questions.length;
+            document.getElementById('levelXP').textContent = levelXP + " XP";
+            
+            const progress = ((currentQuestion + 1) / questions.length) * 100;
+            document.getElementById('progressFill').style.width = progress + '%';
+            
+            if (q.context) {
+                document.getElementById('caseContext').style.display = 'block';
+                document.getElementById('caseContext').innerHTML = `<strong style="color:#d97706;">📌 CASO DE ESTUDIO / ENTORNO:</strong><br>${q.context}`;
+            } else {
+                document.getElementById('caseContext').style.display = 'none';
+            }
+            
+            document.getElementById('questionText').textContent = q.text;
+            
+            const optionsContainer = document.getElementById('optionsContainer');
+            optionsContainer.innerHTML = '';
+            q.options.forEach((option, index) => {
+                const optionDiv = document.createElement('div');
+                optionDiv.className = 'option';
+                optionDiv.innerHTML = `<span><strong style="opacity:0.6; margin-right:8px;">[${index + 1}]</strong>${option}</span><span style="font-size: 1.1em; opacity:0.5;">⚪</span>`;
+                optionDiv.onclick = () => selectOption(index);
+                optionDiv.id = 'option-' + index;
+                optionsContainer.appendChild(optionDiv);
+            });
+            
+            document.getElementById('explanation').classList.remove('show');
+            document.getElementById('submitBtn').style.display = 'block';
+            document.getElementById('nextBtn').style.display = 'none';
+            answered = false;
+        }
+        
+        function selectOption(index) {
+            if (answered) return;
+            document.querySelectorAll('.option').forEach(o => {
+                o.classList.remove('selected');
+                o.querySelector('span:last-child').textContent = '⚪';
+            });
+            const sel = document.getElementById('option-' + index);
+            if (sel) {
+                sel.classList.add('selected');
+                sel.querySelector('span:last-child').textContent = '🔘';
+                answers[currentQuestion] = index;
+            }
+        }
+        
+        function submitAnswer() {
+            if (answers[currentQuestion] === undefined) {
+                alert('Por favor selecciona una respuesta antes de responder.');
+                return;
+            }
+            
+            answered = true;
+            const questions = PREGUNTAS_PRACTICAS[currentLevel][currentDifficulty];
+            const q = questions[currentQuestion];
+            const selected = document.getElementById('option-' + answers[currentQuestion]);
+            
+            if (answers[currentQuestion] === q.correct) {
+                selected.classList.add('correct');
+                selected.querySelector('span:last-child').textContent = '✅';
+            } else {
+                selected.classList.add('incorrect');
+                selected.querySelector('span:last-child').textContent = '❌';
+                const correctOpt = document.getElementById('option-' + q.correct);
+                correctOpt.classList.add('correct');
+                correctOpt.querySelector('span:last-child').textContent = '✅';
+            }
+            
+            document.getElementById('explanationText').innerHTML = `
+                <div class="explanation-section">
+                    <strong>📘 Fundamento Teórico:</strong> ${q.explanation}
+                </div>
+            `;
+            
+            if (q.calculation) {
+                document.getElementById('calculationSteps').innerHTML = '<div class="calculation">🧮 PASO A PASO CÁLCULO TÉCNICO:\n' + q.calculation + '</div>';
+            } else {
+                document.getElementById('calculationSteps').innerHTML = '';
+            }
+            
+            document.getElementById('explanation').classList.add('show');
+            document.getElementById('submitBtn').style.display = 'none';
+            document.getElementById('nextBtn').style.display = 'block';
+        }
+        
+        function nextQuestion() {
+            const questions = PREGUNTAS_PRACTICAS[currentLevel][currentDifficulty];
+            currentQuestion++;
+            if (currentQuestion < questions.length) {
+                showQuestion();
+            } else {
+                showResults();
+            }
+        }
+
+        // ATAJOS DE TECLADO PARA RESPONDER Y NAVEGAR
+        document.addEventListener('keydown', (e) => {
+            const questionScreen = document.getElementById('questionScreen');
+            if (!questionScreen.classList.contains('active')) return;
+            
+            if (['1', '2', '3', '4'].includes(e.key)) {
+                selectOption(parseInt(e.key) - 1);
+            } else if (e.key === 'Enter') {
+                if (!answered) {
+                    submitAnswer();
+                } else {
+                    nextQuestion();
+                }
+            }
+        });
+        
+        // ==================== RESULTADOS Y LÓGICA DE RECORTE PROPORCIONAL ====================
+        function showResults() {
+            document.getElementById('questionScreen').classList.remove('active');
+            document.getElementById('resultsScreen').classList.add('active');
+            
+            const questions = PREGUNTAS_PRACTICAS[currentLevel][currentDifficulty];
+            const correctCount = answers.filter((ans, idx) => ans === questions[idx].correct).length;
+            const totalQ = questions.length;
+            const accuracy = correctCount / totalQ;
+            
+            let earnedXP = 0;
+            let penaltyMsg = "";
+            
+            if (accuracy >= 0.85) {
+                earnedXP = levelXP;
+                penaltyMsg = "✨ ¡Rendimiento superior (≥ 85%)! Obtienes la totalidad del XP del nivel.";
+            } else {
+                const difficultyFactor = 1 - (currentDifficulty * 0.08); 
+                earnedXP = Math.max(0, Math.round(levelXP * accuracy * difficultyFactor));
+                
+                const lostXP = levelXP - earnedXP;
+                penaltyMsg = `⚠️ Más de 1 error cometido. Se aplicó un recorte de ${lostXP} XP proporcional a la dificultad (${DIFFICULTY_NAMES[currentDifficulty]}).`;
+            }
+            
+            currentPlayer.xp += earnedXP;
+            
+            if (!currentPlayer.levelProgress[currentLevel]) {
+                currentPlayer.levelProgress[currentLevel] = { 1: false, 2: false, 3: false };
+            }
+            
+            const minToPass = Math.ceil(totalQ * 0.6);
+            if (correctCount >= minToPass) {
+                currentPlayer.levelProgress[currentLevel][currentDifficulty] = true;
+                if (!currentPlayer.completedLevels.includes(currentLevel)) {
+                    currentPlayer.completedLevels.push(currentLevel);
+                    currentPlayer.completedLevels.sort();
+                }
+            }
+            
+            const newLevel = Math.floor(currentPlayer.xp / 500) + 1;
+            if (newLevel > currentPlayer.level) {
+                currentPlayer.level = newLevel;
+            }
+            
+            savePlayers();
+            
+            document.getElementById('levelResultTitle').textContent = `${LEVELS[currentLevel].name.toUpperCase()}`;
+            document.getElementById('finalScore').textContent = earnedXP + " / " + levelXP + " XP";
+            document.getElementById('correctCount').textContent = `${correctCount}/${totalQ}`;
+            document.getElementById('penaltyDetail').textContent = penaltyMsg;
+            
+            let medal = '🎉', msg = '';
+            if (correctCount === totalQ) {
+                medal = '🥇';
+                msg = '¡DESEMPEÑO PERFECTO! Dominio absoluto de la materia.';
+            } else if (accuracy >= 0.85) {
+                medal = '🥈';
+                msg = '¡EXCELENTE TRABAJO! Superaste el umbral del 85% de efectividad.';
+            } else if (correctCount >= minToPass) {
+                medal = '🥉';
+                msg = 'Aprobado, pero con áreas de mejora para consolidar el estudio.';
+            } else {
+                medal = '📚';
+                msg = `No alcanzaste el mínimo para consolidar (${minToPass}/${totalQ}). Revisa las explicaciones e inténtalo nuevamente.`;
+            }
+            
+            document.getElementById('medalDisplay').textContent = medal;
+            document.getElementById('performanceMsg').textContent = msg;
+            
+            renderReviewSummary(questions);
+            
+            document.getElementById('totalXPResult').textContent = currentPlayer.xp + " XP";
+            const activeCompleted = currentPlayer.completedLevels.filter(l => l <= 3).length;
+            document.getElementById('levelsCompletedResult').textContent = activeCompleted + "/3";
+            document.getElementById('avatarLevelResult').textContent = currentPlayer.level;
+            
+            const nextLevelBtn = document.getElementById('nextLevelBtn');
+            if (currentLevel < 3) {
+                nextLevelBtn.style.display = 'inline-block';
+                nextLevelBtn.textContent = 'SIGUIENTE NIVEL →';
+            } else {
+                nextLevelBtn.style.display = 'none';
+            }
+            
+            updateLeaderboardDisplay();
+        }
+
+        // ==================== RESUMEN Y ENFOQUE DE ESTUDIO ====================
+        function renderReviewSummary(questions) {
+            const container = document.getElementById('reviewContainer');
+            container.innerHTML = '';
+
+            questions.forEach((q, idx) => {
+                const userAns = answers[idx];
+                const isCorrect = userAns === q.correct;
+                
+                const card = document.createElement('div');
+                card.className = `review-card ${isCorrect ? 'correct-card' : 'incorrect-card'}`;
+                
+                const userText = userAns !== undefined ? q.options[userAns] : 'Sin responder';
+                const correctText = q.options[q.correct];
+
+                card.innerHTML = `
+                    <span class="review-tag ${isCorrect ? 'tag-correct' : 'tag-incorrect'}">
+                        ${isCorrect ? '✅ RESPONDIDA CORRECTAMENTE' : '❌ REQUIERE REPASO'}
+                    </span>
+                    <h5>Pregunta ${idx + 1}: ${q.text}</h5>
+                    <p style="font-size:0.9em; margin: 4px 0; color:#5a4b7c;">
+                        <strong>Tu respuesta:</strong> ${userText}
+                    </p>
+                    ${!isCorrect ? `<p style="font-size:0.9em; margin: 4px 0; color:#059669;"><strong>Respuesta correcta:</strong> ${correctText}</p>` : ''}
+                    <div style="margin-top: 10px; font-size: 0.85em; background: rgba(0,0,0,0.03); padding: 10px; border-radius: 8px;">
+                        <strong>📌 Enfoque de Estudio:</strong> ${q.explanation}
+                    </div>
+                `;
+                container.appendChild(card);
+            });
+        }
+        
+        function updateLeaderboardDisplay() {
+            const sorted = Object.values(players).sort((a, b) => b.xp - a.xp);
+            const container = document.getElementById('leaderboardResult');
+            let html = '<h3 style="color: #d97706; margin-bottom: 15px;">🏆 RANKING DE JUGADORES</h3>';
+            sorted.slice(0, 5).forEach((player, index) => {
+                let medal = '';
+                if (index === 0) medal = '🥇';
+                else if (index === 1) medal = '🥈';
+                else if (index === 2) medal = '🥉';
+                else medal = '🎮';
+                html += `
+                    <div style="display: flex; justify-content: space-between; padding: 10px; border-bottom: 1px solid rgba(157, 78, 221, 0.2); color: #2b1e4a;">
+                        <div><strong>${medal} #${index + 1} ${player.avatar} ${player.name}</strong></div>
+                        <div><strong style="color:#059669;">${player.xp} XP</strong> (Niv. ${player.level})</div>
+                    </div>
+                `;
+            });
+            container.innerHTML = html;
+        }
+        
+        function backToMap() {
+            showMap();
+        }
+        
+        function goToNextLevel() {
+            document.getElementById('resultsScreen').classList.remove('active');
+            if (currentLevel < 3) {
+                currentLevel++;
+                showDifficultyScreen();
+            } else {
+                backToMap();
+            }
+        }
+        
+        function logoutPlayer() {
+            currentPlayer = null;
+            document.getElementById('mapScreen').classList.remove('active');
+            document.getElementById('loginScreen').classList.add('active');
+            document.getElementById('playerName').value = '';
+            document.getElementById('errorMsg').style.display = 'none';
+            document.getElementById('successMsg').style.display = 'none';
+        }
+        
+        loadPlayers();
+    </script>
+
+    <script>
+        // ==================== BASE DE DATOS DE PREGUNTAS EXTENDIDAS ====================
+        const PREGUNTAS_PRACTICAS = {
+            1: {
+                1: [
+                    {context:"EMPRESA 'TEXTIL ARGENTINA' - Presupuesta 50,000 u. Inv. inicial: 3,000 u. Inv. final: 8,000 u.",text:"¿Cuántas unidades debe PRODUCIR?",options:["a) 50,000 u","b) 55,000 u","c) 45,000 u","d) 58,000 u"],correct:1,explanation:"La ecuación fundamental de producción coordina el flujo de existencias físicas. Mantiene la premisa de satisfacer las ventas planeadas asegurando además el stock de reserva final requerido.",calculation:"Producción = Ventas Proyectadas + Inv. Final Deseado - Inv. Inicial\nProducción = 50,000 + 8,000 - 3,000 = 55,000 unidades"},
+                    {context:"EMPRESA 'PANIFICADORA DEL SUR'",text:"¿Cuál es el 'HILO CONDUCTOR' del presupuesto integral?",options:["a) Costos fijos","b) PRESUPUESTO DE VENTAS (unidades)","c) Presupuesto de caja","d) Inversión"],correct:1,explanation:"El presupuesto de ventas en unidades físicas constituye el punto de partida técnico o hilo conductor. Determina el nivel operativo de producción que luego desencadena las compras de insumos, contratación de mano de obra y proyección de flujos monetarios.",calculation:"Ventas (unidades) → Programa Producción → Presupuesto MP/MOD/CIF → Estados Proyectados"},
+                    {context:"EMPRESA 'MUEBLES CÓRDOBA'",text:"¿Cuál es la diferencia entre presupuestos operativos y financieros?",options:["a) Operativos=ingresos","b) Operativos=devengado, Financieros=percibido","c) No hay diferencia","d) Operativos=mensuales"],correct:1,explanation:"Los presupuestos operativos miden la gestión económica bajo el criterio del devengado (generación de costos y ventas sin importar el cobro/pago), mientras que los financieros (como el presupuesto de caja) miden liquidez bajo el criterio de lo percibido/pagado.",calculation:"Operativos → Estado de Resultados Proyectado (Devengado)\nFinancieros → Cash Flow / Presupuesto de Tesorería (Percibido)"},
+                    {context:"EMPRESA 'CONFECCIONES LUXE' - Costo real $220K, Presupuestado $200K",text:"¿Cuál es la VARIACIÓN?",options:["a) $20,000 Favorable","b) $20,000 Desfavorable","c) Neutral","d) $10,000"],correct:1,explanation:"Toda erogación de costo real que supere la pauta presupuestada provoca una desviación desfavorable, dado que reduce el margen de utilidad operativa planificado.",calculation:"Variación Costo = Costo Presupuestado - Costo Real\n$200,000 - $220,000 = -$20,000 (DESFAVORABLE)"},
+                    {context:"FÁBRICA 'ACEROS'",text:"¿Cuándo una variación es DESFAVORABLE?",options:["a) Costo muy alto","b) AUMENTA costos O REDUCE ingresos","c) Presupuesto pequeño","d) Siempre"],correct:1,explanation:"En el análisis presupuestario, cualquier desviación respecto al estándar o presupuesto que atente negativamente contra el resultado operativo final (vender a menor precio o consumir más recursos) es calificada como desfavorable.",calculation:"Desfavorable = Δ Cuentas que reducen Resultado Neto (Costos ↑ o Ingresos ↓)"},
+                    {context:"EJERCICIO 5 (GTP) - Ventas proyectadas: 25,000 u. Inv. Inicial PT: 1,500 u. Política: incrementar 500 u de inv. final cada período.",text:"¿Cuántas unidades se deben PRODUCIR en el próximo período?",options:["a) 25,000 u","b) 25,500 u","c) 24,500 u","d) 26,000 u"],correct:1,explanation:"Primero se determina el inventario final deseado sumando el incremento planificado al stock inicial existente. Posteriormente se aplica la fórmula presupuestaria de producción.",calculation:"Inv. Final = 1,500 + 500 = 2,000 u\nProducción = 25,000 (Ventas) + 2,000 (Inv. Final) - 1,500 (Inv. Inicial) = 25,500 u"},
+                    {context:"EJERCICIO 8 (GTP) - Ventas Nov: 1,980 u. Inv. Final: 200 u. Inv. Inicial: 170 u. Horas MOD/u: 15 hs. Tarifa: $15/hr. Cargas Sociales: 35%.",text:"¿A cuánto asciende el costo total de SUELDOS de MOD (sin cargas sociales)?",options:["a) $452,250","b) $610,537.50","c) $445,500","d) $158,287.50"],correct:0,explanation:"Se calcula primero el volumen de producción física, luego las horas de mano de obra necesarias y finalmente el sueldo base sin adición de cargas previsionales.",calculation:"Producción = 1,980 + 200 - 170 = 2,010 u\nHoras MOD = 2,010 u × 15 hs = 30,150 hs\nSueldos Base MOD = 30,150 hs × $15/hr = $452,250"},
+                    {context:"EJERCICIO 6 (GTP) - Período 1: Unidades a producir = 800 u. Consumo MP por unidad = 2 Kg. Precio MP = $10/Kg.",text:"¿Cuál es el Costo Total de Materia Prima a UTILIZAR en el Período 1?",options:["a) $15,000","b) $16,000","c) $160,000","d) $26,000"],correct:1,explanation:"El costo de utilización/consumo de materia prima depende directamente del volumen presupuestado de producción multiplicado por la norma de estándar físico y por el valor unitario de compra.",calculation:"Consumo Físico MP = 800 u × 2 Kg/u = 1,600 Kg\nCosto MP Utilizar = 1,600 Kg × $10/Kg = $16,000"}
+                ],
+                2: [
+                    {context:"EMPRESA 'BEBIDAS PREMIUM' - Presupuesta 60,000 litros, CMg $2.50. Vende 50,000 litros.",text:"¿IMPACTO por volumen menor?",options:["a) $15,000 D","b) $25,000 D","c) $25,000 F","d) $50,000 D"],correct:1,explanation:"Dejar de vender unidades respecto a la pauta presupuestada priva a la empresa de obtener la contribución marginal unitaria proyectada de esas unidades no colocadas.",calculation:"Diferencia Volumen = 60,000 - 50,000 = 10,000 litros no vendidos\nContribución Marginal Perdida = 10,000 lts × $2.50 = $25,000 DESFAVORABLE"},
+                    {context:"DISTRIBUIDORA 'LOGÍSTICA' - Compra $500K. Paga 50% contado, 50% en 30 días.",text:"¿FLUJO DE EFECTIVO en presupuestación?",options:["a) $500,000","b) $250,000","c) $750,000","d) $0"],correct:1,explanation:"En la formulación del Presupuesto de Tesorería (Financiero), únicamente se registran los movimientos de entrada y salida efectiva de caja durante el mes bajo análisis.",calculation:"Erogación Total Compra = $500,000\nDesembolso Efectivo Mes Actual (50%) = $250,000"},
+                    {context:"EMPRESA 'CONFECCIONES' - CF $400K, CMg $30/u, Presupuesto 20,000 u",text:"¿PUNTO DE EQUILIBRIO?",options:["a) 10,000 u","b) 13,333 u","c) 16,667 u","d) 20,000 u"],correct:1,explanation:"El punto de equilibrio físico indica el umbral mínimo de unidades donde los ingresos totales compensan de manera exacta los costos fijos y variables totales.",calculation:"PE (unidades) = Costos Fijos Totales / Contribución Marginal Unitaria\nPE = $400,000 / $30 = 13,333.33 ≈ 13,333 unidades"},
+                    {context:"FÁBRICA 'ACEROS' - Variación de cantidad en MOD",text:"¿RESPONSABLE?",options:["a) Gerente Compras","b) JEFE DE PLANTA","c) Gerente Ventas","d) Controller"],correct:1,explanation:"El uso eficiente de las horas de mano de obra en el taller o línea de montaje es responsabilidad operativa del Jefe de Planta o Producción, a diferencia de las variaciones de precio/tarifa de compras.",calculation:"Eficiencia/Cantidad MOD → Jefe de Planta\nTarifa/Precio MOD → Gerente RRHH o Negociación Colectiva"},
+                    {context:"PANADERÍA - Consumo 20,000 kg. Inv. inicial 1,500 kg. Inv. final 2,500 kg.",text:"¿COMPRA DE HARINA?",options:["a) 18,000 kg","b) 19,000 kg","c) 21,000 kg","d) 23,000 kg"],correct:2,explanation:"Para determinar el volumen de compras de materias primas se parte del requerimiento de consumo del plan de producción ajustado por la variación deseada en el stock de insumos.",calculation:"Compras MP = Consumo Requerido + Inv. Final MP - Inv. Inicial MP\nCompras = 20,000 + 2,500 - 1,500 = 21,000 kg"},
+                    {context:"EJERCICIO 9 (GTP) - Método Punto Alto - Punto Bajo para Energía: 6,000 hs MOD ($1,320) y 9,000 hs MOD ($1,680).",text:"¿Cuál es la TASA VARIABLE por hora MOD y el COSTO FIJO de Energía?",options:["a) TV: $0.67/hr, CF: $0","b) TV: $0.12/hr, CF: $600","c) TV: $0.79/hr, CF: $4,500","d) TV: $0.12/hr, CF: $720"],correct:1,explanation:"El método Punto Alto - Punto Bajo segrega costos semivariables dividiendo la variación monetaria de costos entre la variación física del nivel de actividad.",calculation:"Tasa Variable = ($1,680 - $1,320) / (9,000 hs - 6,000 hs) = $360 / 3,000 hs = $0.12/hr\nCosto Fijo = Costo Total - (Hs × TV) = $1,320 - (6,000 × $0.12) = $600"},
+                    {context:"EJERCICIO 10 (GTP - TEKLA) - Nivel base 100,000 Hs Máq. Reparaciones: $2 p/h máq (aumentará 20%). Otros: $160,000 (80% fijos, se reducirá 30%).",text:"¿Cuál es el TASA VARIABLE total revisada por Hora Máquina de 'Otros'?",options:["a) $0.32 p/h","b) $0.224 p/h","c) $0.16 p/h","d) $2.40 p/h"],correct:1,explanation:"Se aísla la porción variable original del rubro 'Otros' (20% de $160,000), se obtiene su cuota por hora máquina y luego se aplica el descuento proyectado del 30%.",calculation:"Componente Var Original = 20% de $160,000 = $32,000\nTasa Var Original = $32,000 / 100,000 hs = $0.32 p/h\nTasa Var Revisada (-30%) = $0.32 × (1 - 0.30) = $0.224 p/h"},
+                    {context:"EJERCICIO 11 (BATISTA) - Producción: 8,000 u. Tarifa MOD: $2.20/hr (incluye 10% cargas sociales). Hs MOD/u = 6 hs.",text:"¿Cuál es el Costo Total de Cargas Sociales de MOD presupuestado para enero?",options:["a) $96,000","b) $9,600","c) $105,600","d) $10,560"],correct:1,explanation:"Si la tarifa total con cargas del 10% es $2.20, la tarifa base de sueldos es $2.00 ($2.00 + 10% = $2.20). Con ello se proyecta la masa salarial y la sobrecarga previsional.",calculation:"Hs Totales MOD = 8,000 u × 6 hs = 48,000 hs\nSueldos Base = 48,000 hs × $2.00 = $96,000\nCargas Sociales (10%) = $96,000 × 0.10 = $9,600"}
+                ],
+                3: [
+                    {context:"TEXTIL - Venta real $1.2M vs Presup $1M. Costo variable real 65% vs Presup 60%. CF real $200K vs $180K",text:"¿VARIACIÓN DE UTILIDAD OPERATIVA?",options:["a) +$20,000 F","b) -$20,000 D","c) $0","d) +$50,000 F"],correct:2,explanation:"Se compara la utilidad neta presupuestada versus la utilidad neta real obtenida. Los mayores ingresos absorbedores son contrarrestados exactamente por el incremento en costos.",calculation:"Utilidad Presup = $1,000,000 - $600,000 - $180,000 = $220,000\nUtilidad Real = $1,200,000 - $780,000 - $200,000 = $220,000\nVariación Neta de Utilidad = $0"},
+                    {context:"FÁBRICA 'AUTO-PARTES' - Modifica presupuesto a mitad de año por inflación (30% -> 60%)",text:"¿Qué TIPO de presupuesto aplica?",options:["a) Estático","b) PRESUPUESTO FLEXIBLE / REVISADO","c) Base Cero","d) Kaizen"],correct:1,explanation:"Ante alteraciones significativas en el contexto macroeconómico o niveles de actividad, el presupuesto flexible recalcula las pautas de costos ajustándolas a las nuevas premisas de operación.",calculation:"Herramienta Adaptativa: Presupuesto Flexible / Revisado por volatilidad macro"},
+                    {context:"EMPRESA 'ELECTRO' - Presupuesto Base Cero (PBC)",text:"¿CARACTERÍSTICA PRINCIPAL?",options:["a) Suma % año anterior","b) JUSTIFICA CADA GASTO desde cero","c) Solo para ventas","d) No usa costos fijos"],correct:1,explanation:"El Presupuesto Base Cero (PBC) elimina el sesgo incrementalista de copiar presupuestos pasados. Exige que cada responsable demuestre la necesidad y eficiencia de cada renglón de gasto desde un nivel cero.",calculation:"Metodología PBC = Evaluación del paquete de decisión sin arrastre histórico"},
+                    {context:"LÁCTEOS - Producción real 45,000 u. Presupuestado 50,000 u. Costo fijo total $500K.",text:"¿VARIACIÓN DE VOLUMEN de CF?",options:["a) $0","b) $50,000 D","c) $50,000 F","d) $25,000 D"],correct:1,explanation:"Operar por debajo de la capacidad presupuestada provoca una subabsorción de costos fijos de estructura, ya que menos unidades absorben la misma masa de CF.",calculation:"Tasa Fija = $500,000 / 50,000 u = $10/u\nSubabsorción de CF = (50,000 - 45,000 u) × $10 = $50,000 DESFAVORABLE"},
+                    {context:"CONSULTORA - Presupuesto de Tesorería proyecta déficit en Mes 3",text:"¿MEDIDA PREVENTIVA recomendada?",options:["a) Reducir ventas","b) Negociar línea de crédito o adelantar cobros","c) Aumentar CF","d) No hacer nada"],correct:1,explanation:"La función esencial del Presupuesto Financiero es alertar sobre baches de liquidez con anticipación para tomar medidas de financiamiento al menor costo posible.",calculation:"Déficit de Caja Anticipado → Gestión Financiera Preventiva (Líneas de crédito/Cobranzas)"},
+                    {context:"EJERCICIO 10 (GTP - TEKLA) - Fórmula de Presupuesto Flexible: Costos Fijos = $661,600; Tasa Variable = $6.924 por hora máquina.",text:"¿Cuál es el Presupuesto Total de CIF para un nivel de actividad de 150,000 Hs Máquina?",options:["a) $1,180,900","b) $1,700,200","c) $1,354,000","d) $1,038,600"],correct:1,explanation:"Se aplica la ecuación lineal de comportamiento de costos ($Y = a + bX$) reemplazando la variable independiente de volumen $X$ por el nivel real o proyectado de horas máquina.",calculation:"CIF Presupuestado = Costos Fijos Totales + (Tasa Variable × Horas Máquina)\nCIF = $661,600 + ($6.924 × 150,000 hs) = $661,600 + $1,038,600 = $1,700,200"},
+                    {context:"EJERCICIO 6 (GTP) - Período 2 por Costeo por Absorción. Ventas: $15,000,000. Costo de Ventas: $322,174.",text:"¿A cuánto asciende la UTILIDAD BRUTA del Período 2?",options:["a) $9,792,000","b) $14,677,826","c) $12,500,000","d) $14,792,000"],correct:1,explanation:"En el Estado de Resultados bajo el método de Costeo por Absorción, la Utilidad Bruta surge de restar directamente el Costo de Mercaderías Vendidas (CMV absorvente) a los ingresos netos por ventas.",calculation:"Utilidad Bruta = Ventas Totales - Costo de Ventas (CMV)\nUtilidad Bruta = $15,000,000 - $322,174 = $14,677,826"},
+                    {context:"EJERCICIO 11 (BATISTA) - Presupuesto Financiero de Enero. Saldo Inicial de Caja: $9,600. Colocación excedente mes anterior: $200. Rendimiento de inversiones: $15. Ventas cobradas contado: $504,000. Egresos operativos y de capital totales: $376,640. Saldo mínimo deseado de caja: $9,600.",text:"¿Cuánto es el monto a colocar en INVERSIONES TRANSITORIAS al final de enero?",options:["a) $137,175","b) $127,575","c) $128,000","d) $147,400"],correct:1,explanation:"Se determinan los fondos totales disponibles, se restan las salidas operativas totales para hallar el saldo final disponible y luego se reserva la caja mínima normativa.",calculation:"Total Disponible = $9,600 + $200 + $15 + $504,000 = $513,815\n(-) Egresos Totales = $376,640\n(=) Saldo de Caja Previsto = $137,175\n(-) Saldo Mínimo de Caja a Mantener = $9,600\n(=) Excedente a Colocar en Inversiones = $127,575"}
+                ]
+            },
+            2: {
+                1: [
+                    {context:"FÁBRICA 'PLÁSTICOS' - Estándar: 2 kg/u a $10/kg. Real: 2.2 kg/u a $10/kg para 1,000 u.",text:"¿VARIACIÓN EFICIENCIA/CANTIDAD?",options:["a) $2,000 F","b) $2,000 D","c) $0","d) $1,000 D"],correct:1,explanation:"La variación cantidad/eficiencia de materiales aísla el desvío físico en el consumo valorizándolo a la tarifa/precio estándar planificado.",calculation:"Var. Cantidad MP = (Cantidad Real Consumida - Cantidad Estándar Permitida) × Precio Estándar\nVar. Cantidad = (2.2 kg/u - 2.0 kg/u) × 1,000 u × $10/kg = 200 kg × $10 = $2,000 DESFAVORABLE"},
+                    {context:"EMPRESA 'QUÍMICA'",text:"¿Qué representa un COSTO ESTÁNDAR?",options:["a) El costo histórico","b) El costo QUE DEBERÍA SER en condiciones eficientes","c) El precio de mercado","d) Un promedio"],correct:1,explanation:"A diferencia del costo histórico (que registra lo acontecido de forma ex-post), el costo estándar es una meta o patrón normativo calculated ex-ante que indica cuánto debe costar un producto en condiciones de eficiencia operativa razonable.",calculation:"Costo Estándar = Norma Técnica x Precio Estándar de Insumos"},
+                    {context:"MECÁNICA - Estándar: 3 hrs MOD/u. Real: 2.8 hrs MOD/u.",text:"¿EFICIENCIA DE MANO DE OBRA?",options:["a) Desfavorable","b) FAVORABLE","c) Neutra","d) No computable"],correct:1,explanation:"Consumir menos tiempo de mano de obra directa del previsto por la tarjeta estándar para completar las unidades físicas genera un ahorro neto eficiente.",calculation:"Horas Reales (2.8 hs) < Horas Estándar (3.0 hs) → VARIACIÓN FAVORABLE"},
+                    {context:"TEXTIL - Precio estándar $5/m. Precio real $4.5/m. Compra: 5,000 m.",text:"¿VARIACIÓN PRECIO?",options:["a) $2,500 D","b) $2,500 F","c) $500 F","d) $500 D"],correct:1,explanation:"Pagar un precio de adquisición por unidad de insumo menor al valor nominal fijado en la hoja estándar produce una variación favorable de precio.",calculation:"Var. Precio MP = (Precio Real - Precio Estándar) × Cantidad Real Comprada\nVar. Precio = ($4.50 - $5.00) × 5,000 m = -$0.50 × 5,000 = -$2,500 (FAVORABLE)"},
+                    {context:"FÁBRICA - Tarifa real MOD $12/hr. Tarifa estándar $10/hr. Horas reales: 1,000 hrs.",text:"¿VARIACIÓN TARIFA?",options:["a) $2,000 F","b) $2,000 D","c) $10,000 D","d) $1,000 F"],correct:1,explanation:"Un sobrecosto salarial en la tarifa horaria aplicada a las horas reales efectivamente trabajadas genera una variación de tarifa o salario desfavorable.",calculation:"Var. Tarifa MOD = (Tarifa Real - Tarifa Estándar) × Horas Reales Trabajadas\nVar. Tarifa = ($12 - $10) × 1,000 hs = $2 × 1,000 = $2,000 DESFAVORABLE"},
+                    {context:"HOJA DE COSTO ESTÁNDAR (BATISTA - GTP) - Materiales: 20 Kg a $0.40/Kg. MOD: 6 Hs a $2.20/Hr.",text:"¿Cuál es el Costo Estándar Directo (Materiales + MOD) por unidad de producto?",options:["a) $8.00","b) $13.20","c) $21.20","d) $29.95"],correct:2,explanation:"Se consolida el valor unitario de los factores primos de producción multiplicando las especificaciones de cantidad física por sus respectivas cotizaciones unitarias estándar.",calculation:"Materiales Directos = 20 Kg × $0.40/Kg = $8.00/u\nMano de Obra Directa = 6 Hs × $2.20/Hr = $13.20/u\nCosto Estándar Directo Unitario = $8.00 + $13.20 = $21.20 por unidad"},
+                    {context:"FÁBRICA DE MUEBLES - Estándar: 4 metros de madera a $50/metro. Producción real: 100 sillas usando 450 metros de madera a $50/metro.",text:"¿A cuánto asciende la Variación Cantidad de Materiales?",options:["a) $2,500 D","b) $2,500 F","c) $500 D","d) $500 F"],correct:0,explanation:"Se compara la cantidad total de insumos consumidos contra las especificaciones estándar permitidas para las 100 unidades terminadas en el período.",calculation:"Cantidad Estándar Permitida = 100 u × 4 m/u = 400 metros\nVar. Cantidad = (450 m - 400 m) × $50/metro = 50 m × $50 = $2,500 DESFAVORABLE"},
+                    {context:"PLANTAS INDUSTRIALES - Tarifa Estándar MOD: $15/hr. Horas Estándar permitidas para la producción real: 1,200 hs. Horas Reales trabajadas: 1,100 hs.",text:"¿Cuál es la Variación Eficiencia de la Mano de Obra Directa?",options:["a) $1,500 Desfavorable","b) $1,500 Favorable","c) $16,500 Favorable","d) $1,000 Favorable"],correct:1,explanation:"Ahorrar 100 horas de labor respecto de la norma autorizada genera una variación eficiencia positiva valorizada a la tarifa estándar preestablecida.",calculation:"Var. Eficiencia MOD = (Horas Reales - Horas Estándar Permitidas) × Tarifa Estándar\nVar. Eficiencia = (1,100 hs - 1,200 hs) × $15/hr = -100 hs × $15 = -$1,500 (FAVORABLE)"}
+                ],
+                2: [
+                    {context:"METALÚRGICA - Horas presup. 10,000. Horas reales 9,500. CIF Fijos presup. $100K. CIF Fijos reales $102K.",text:"¿VARIACIÓN PRESUPUESTO DE CIF FIJOS?",options:["a) $2,000 D","b) $2,000 F","c) $5,000 D","d) $7,000 D"],correct:0,explanation:"En los CIF fijos, la variación presupuesto (o gasto) mide exclusivamente la diferencia entre la erogación o devengamiento real frente al presupuesto estático fijado.",calculation:"Var. Presupuesto CIF Fijos = CIF Fijos Reales - CIF Fijos Presupuestados\nVar. Presupuesto = $102,000 - $100,000 = $2,000 DESFAVORABLE"},
+                    {context:"EMPRESA 'CALZADO' - Estándar Cuero: 1.5 m² a $20/m². Real: 1,400 m² a $22/m² para producir 1,000 pares.",text:"¿VARIACIÓN PRECIO Y CANTIDAD?",options:["a) P: $2,800 D, C: $2,000 F","b) P: $2,000 F, C: $2,800 D","c) P: $1,000 D, C: $1,000 F","d) P: $0, C: $0"],correct:0,explanation:"Se calculan separadamente los desvíos de precio y de consumo sobre el lote producido de 1,000 pares.",calculation:"Estándar Permitido = 1,000 pares × 1.5 m² = 1,500 m²\nVar. Precio = ($22 - $20) × 1,400 m² reales = $2,800 DESFAVORABLE\nVar. Cantidad = (1,400 m² - 1,500 m²) × $20 estándar = -$2,000 (FAVORABLE)"},
+                    {context:"ALIMENTICIA - Mezcla de MP: Estándar A=60%, B=40%. Real A=50%, B=50%. MP 'B' es más costosa.",text:"¿IMPACTO DE VARIACIÓN MEZCLA?",options:["a) Favorable","b) DESFAVORABLE","c) Sin impacto","d) Solo en volumen"],correct:1,explanation:"Si la receta o composición real altera la ponderación sustituyendo insumos económicos por componentes de mayor costo unitario estándar, la variación mezcla resultará desfavorable.",calculation:"Mayor % real de la MP 'B' (cara) en el mix total → Costo Promedio del Mix sube → DESFAVORABLE"},
+                    {context:"FÁBRICA - Estándar MOD: 2 hrs a $15/hr. Real: 2.1 hrs a $14/hr.",text:"¿VARIACIÓN TOTAL MOD por unidad?",options:["a) $0.60 F","b) $0.60 D","c) $1.00 D","d) $0.40 F"],correct:0,explanation:"Se compara el costo estándar unitario absoluto contra el costo real incurrido efectivamente por unidad producida.",calculation:"Costo Estándar Unitario = 2 hs × $15 = $30.00\nCosto Real Unitario = 2.1 hs × $14 = $29.40\nVariación Neta = $29.40 - $30.00 = -$0.60 por unidad (FAVORABLE)"},
+                    {context:"FÁBRICA - Tasa de aplicación de CIF basada en Hs Hombre.",text:"¿Si aumenta la eficiencia de la mano de obra?",options:["a) Aumenta CIF aplicado","b) Disminuye CIF aplicado","c) No cambia","d) Faltan datos"],correct:1,explanation:"Dado que los CIF se absorben en función de las horas aplicadas de trabajo, al mejorar la productividad y utilizar menos tiempo por producto, la carga absorbida por aplicación disminuye.",calculation:"Menos horas trabajadas → Menor absorción por aplicación (Horas × Tasa CIF)"},
+                    {context:"EJERCICIO 11 (BATISTA - GTP) - Presupuesto CIF Enero: NAP = 48,000 Hs MOD. CIF Variables = $1.20/hr. CIF Fijos = $12,400.",text:"¿Cuál es la TASA TOTAL PRETERMINADA DE CIF por hora de MOD?",options:["a) $1.20 / hr","b) $1.458 / hr","c) $0.258 / hr","d) $2.00 / hr"],correct:1,explanation:"Se calcula la masa total de CIF sumando la estimación variable y fija a la Nivel de Actividad Presupuestado (NAP) y se divide por las horas base.",calculation:"CIF Variables Totales = 48,000 hs × $1.20 = $57,600\nCIF Totales = $57,600 + $12,400 (Fijos) = $70,000\nTasa Total CIF = $70,000 / 48,000 hs = $1.4583 por hora de MOD"},
+                    {context:"EJERCICIO 11 (BATISTA - GTP) - Hoja de Costo Estándar: Materiales $8.00, MOD $13.20. CIF: 6 hs MOD * $1.458/hr = $8.75.",text:"¿Cuál es el COSTO ESTÁNDAR UNITARIO COMPLETO de la unidad terminada?",options:["a) $21.20","b) $29.95","c) $28.75","d) $22.65"],correct:1,explanation:"Consolida la absorción de los tres elementos fundamentales del costo de fabricación asignados a cada unidad terminada en la hoja madre de costos.",calculation:"Materiales Directos = $8.00\nMano de Obra Directa = $13.20\nCIF (6 hs × $1.4583) = $8.75\nCosto Estándar Unitario Total = $8.00 + $13.20 + $8.75 = $29.95"},
+                    {context:"EMPRESA METALÚRGICA - MOD Estándar: 500 hs a $10/hr. Real: 520 hs a $11/hr.",text:"¿Cuál es la Variación Tarifa y la Variación Eficiencia de la MOD?",options:["a) Tarifa: $520 D, Eficiencia: $200 D","b) Tarifa: $500 D, Eficiencia: $200 D","c) Tarifa: $520 F, Eficiencia: $200 F","d) Tarifa: $200 D, Eficiencia: $520 D"],correct:0,explanation:"Se aplican secuencialmente las fórmulas estándar de desglose para Mano de Obra Directa.",calculation:"Var. Tarifa = (Tarifa Real - Tarifa Est) × Horas Reales = ($11 - $10) × 520 hs = $520 DESFAVORABLE\nVar. Eficiencia = (Horas Reales - Horas Est) × Tarifa Est = (520 - 500 hs) × $10 = $200 DESFAVORABLE"}
+                ],
+                3: [
+                    {context:"EMPRESA 'INDUSTRIAL' - Análisis 3 Variaciones de CIF: Presupuesto, Eficiencia, Capacidad.",text:"¿Qué mide la VARIACIÓN CAPACIDAD?",options:["a) Desperdicio de material","b) Utilización de la capacidad instalada fija","c) Precio de insumos","d) Salarios de supervisores"],correct:1,explanation:"La variación capacidad o volumen computa el costo sub/sobreabsorbido de la infraestructura fija disponible al operar a un nivel de actividad distinto al NAP proyectado.",calculation:"Var. Capacidad = (Horas Presupuestadas NAP - Horas Estándar en Prod. Real) × Tasa Fija CIF"},
+                    {context:"FÁBRICA DE MOTORES - Producción real 800 u. Presupuestado 1,000 u. Horas est/u = 5. Tasa CIF Fijo = $4/hr.",text:"¿VARIACIÓN CAPACIDAD?",options:["a) $4,000 D","b) $4,000 F","c) $8,000 D","d) $8,000 F"],correct:0,explanation:"Al producir 200 unidades menos que la meta planificada, se dejaron de aplicar horas estándar de la capacidad disponible para absorber costos fijos.",calculation:"Horas Presupuestadas = 1,000 u × 5 hs = 5,000 hs\nHoras Aplicadas en Prod. Real = 800 u × 5 hs = 4,000 hs\nVar. Capacidad = (5,000 hs - 4,000 hs) × $4/hr = $4,000 DESFAVORABLE"},
+                    {context:"EMPRESA 'ENVASE' - Scrap/Mermas por encima de la tolerancia estándar",text:"¿A qué cuenta se imputa la variación anormal?",options:["a) Mayor costo de producto terminado","b) Resultado del ejercicio (Pérdida)","c) Activo Fijo","d) Pasivo"],correct:1,explanation:"Las desperdicios o mermas normales forman parte del costo estándar del producto. Por el contrario, todo desperdicio anormal/excesivo se reconoce en forma directa como una pérdida del período para evitar sobrevaluar inventarios.",calculation:"Desperdicio Anormal → Estado de Resultados (Pérdida Operativa del Ejercicio)"},
+                    {context:"FÁBRICA - Sistema de Costeo Absorvente vs Variable bajo Costo Estándar",text:"¿Dónde se registran las variaciones en el Estado de Resultados?",options:["a) Ajustando el Costo de Mercaderías Vendidas","b) No se registran","c) En el Patrimonio Neto","d) Como Ingreso Bruto"],correct:0,explanation:"Dado que los inventarios activos quedan rigurosamente valorizados a costos estándar preestablecidos, la totalidad de los desvíos y variaciones netas del período descargan contra la cuenta Costo de Mercaderías Vendidas para llevar el resultado neto al costo real.",calculation:"CMV Real = CMV Estándar + Variaciones Desfavorables - Variaciones Favorables"},
+                    {context:"QUÍMICA - Variación Rendimiento de Materiales",text:"¿Cuándo surge?",options:["a) Cuando cambia el precio","b) Cuando el insumo total obtenido difiere del peso/volumen esperado de la mezcla","c) Por horas extras","d) Por fletes"],correct:1,explanation:"Aísla el desvío físico entre el volumen o tonelaje de producto terminado finalmente obtenido frente al volumen teórico esperado según el rendimiento técnico de los ingredientes introducidos.",calculation:"Var. Rendimiento = (Rendimiento Real - Rendimiento Estándar Esperado) × Costo Promedio del Insumo"},
+                    {context:"EJERCICIO 11 (BATISTA - GTP) - Producción y Ventas de Enero: 6,000 u vendidas a $84 c/u. Costo Estándar Unitario: $29.95. Variaciones de producción = $0.",text:"¿A cuánto asciende la UTILIDAD BRUTA PROYECTADA en el Estado de Resultados?",options:["a) $504,000","b) $179,700","c) $324,300","d) $356,600"],correct:2,explanation:"Muestra la rentabilidad bruta esperada enfrentando las ventas proyectadas contra el costo estándar industrial de los productos entregados.",calculation:"Ventas Totales = 6,000 u × $84/u = $504,000\nCMV Estándar = 6,000 u × $29.95/u = $179,700\nUtilidad Bruta Proyectada = $504,000 - $179,700 = $324,300"},
+                    {context:"INDUSTRIA TEXTIL - CIF Presupuestados: $100,000 (Base: 20,000 hs máquina). Horas Reales trabajadas: 18,000 hs. CIF Reales incurridos: $98,000.",text:"¿A cuánto asciende la sobre o subaplicación total de CIF?",options:["a) $8,000 Subaplicados","b) $8,000 Sobreaplicados","c) $2,000 Sobreaplicados","d) $10,000 Subaplicados"],correct:0,explanation:"Se compara la carga fehacientemente aplicada al proceso versus el egreso/devengamiento real contable del rubro CIF.",calculation:"Tasa Predeterminada CIF = $100,000 / 20,000 hs = $5.00 por hr máquina\nCIF Aplicados = 18,000 hs reales × $5.00/hr = $90,000\nDesvío Neto = CIF Reales ($98,000) - CIF Aplicados ($90,000) = $8,000 SUBAPLICADOS (Desfavorable)"},
+                    {context:"VALORACIÓN DE INVENTARIOS EN ESTÁNDAR - Empresa produce 1,000 u. Inv. Final PT: 200 u. Costo Estándar Unitario: $50. Variación Neta Desfavorable del período: $5,000.",text:"¿A qué valor se activa el Inventario Final de Productos Terminados en el Balance General?",options:["a) $10,000","b) $11,000","c) $9,000","d) $15,000"],correct:0,explanation:"Bajo la doctrina contable del Costo Estándar, las existencias finales de productos en stock quedan activadas en el Estado de Situación Patrimonial exclusivamente a su tarifa estándar pura. Todas las ineficiencias o variaciones del período descargan directamente en el Estado de Resultados.",calculation:"Valor Activo Inv. Final PT = 200 unidades × $50 (Costo Estándar Unitario) = $10,000\n(Las variaciones de $5,000 van íntegras al CMV)"}
+                ]
+            },
+            3: {
+                1: [
+                    {context:"EMPRESA 'COMERCIAL' - Precio Venta $100, Costo Variable $60, Costos Fijos $200,000.",text:"¿PUNTO DE EQUILIBRIO en Unidades?",options:["a) 2,000 u","b) 3,333 u","c) 5,000 u","d) 8,000 u"],correct:2,explanation:"Calcula el número de unidades necesarias para cubrir exactamente los costos fijos mediante la contribución marginal unitaria generada.",calculation:"Contribución Marginal Unitaria (MCU) = Precio - CVU = $100 - $60 = $40/u\nPunto de Equilibrio = Costos Fijos / MCU = $200,000 / $40 = 5,000 unidades"},
+                    {context:"EMPRESA 'MUEBLES'",text:"¿Qué es el MARGEN DE CONTRIBUCIÓN?",options:["a) Ventas - Costos Fijos","b) VENTAS - COSTOS VARIABLES","c) Utilidad Neta","d) Precio * Cantidad"],correct:1,explanation:"Es el excedente resultante de deducir todos los costos variables a los ingresos de explotación. Representa la porción de los ingresos destinada prioritariamente a absorber la estructura fija y, una vez cubierta esta, a generar la utilidad de la empresa.",calculation:"Margen de Contribución Total = Ingresos Totales - Costos Variables Totales"},
+                    {context:"DISTRIBUIDORA - Ventas Actuales 10,000 u. Punto de Equilibrio 7,000 u.",text:"¿MARGEN DE SEGURIDAD?",options:["a) 30%","b) 3,000 u (30%)","c) 70%","d) 17,000 u"],correct:1,explanation:"El margen de seguridad representa el volumen límite en que pueden caer las ventas reales o proyectadas antes de comenzar a incurrir en pérdidas operativas.",calculation:"Margen de Seguridad = Ventas Actuales - Ventas en Equilibrio\nMS = 10,000 u - 7,000 u = 3,000 unidades (% MS = 3,000 / 10,000 = 30%)"},
+                    {context:"FÁBRICA - Si los Costos Fijos AUMENTAN...",text:"¿Qué sucede con el Punto de Equilibrio?",options:["a) Disminuye","b) AUMENTA","c) Permanece igual","d) Se vuelve cero"],correct:1,explanation:"Al incrementarse la carga o estructura de costos fijos, la empresa requiere vender mayor volumen físico para recolectar la masa de margen de contribución necesaria para no perder dinero.",calculation:"PE = CF / MCU → Si la variable CF sube, el resultado PE se incrementa proporcionalmente"},
+                    {context:"SERVICIOS - Ratio de Margen de Contribución = 40%. Costos Fijos $80,000.",text:"¿PUNTO DE EQUILIBRIO en PESOS?",options:["a) $200,000","b) $320,000","c) $80,000","d) $120,000"],correct:0,explanation:"Calcula las ventas monetarias requeridas dividiendo los costos fijos totales por la Razón o Ratio de Margen de Contribución ($1 - Ratio CV$).",calculation:"PE en Monetario ($) = Costos Fijos / Ratio Margen de Contribución\nPE ($) = $80,000 / 0.40 = $200,000 en ventas"},
+                    {context:"FÁBRICA DE POPCORN - Precio de venta: $50/u. Costo variable unitario: $20/u. Costos fijos mensuales: $60,000.",text:"¿Cuál es la Razón/Ratio de Margen de Contribución?",options:["a) 60%","b) 40%","c) 30%","d) 150%"],correct:0,explanation:"El ratio de margen de contribución expresa el porcentaje de cada peso de venta que queda disponible para la absorción de los costos fijos de la organización.",calculation:"MCU = $50 - $20 = $30 por unidad\nRatio MC = MCU / Precio = $30 / $50 = 0.60 (60%)"},
+                    {context:"EMPRESA DE CALZADOS - Ventas actuales: 2,000 pares a $100 c/u. Punto de equilibrio: 1,500 pares.",text:"¿A cuánto asciende el Margen de Seguridad Expresado en PESOS?",options:["a) $50,000","b) $150,000","c) $200,000","d) 500 pares"],correct:0,explanation:"Calcula el colchón de seguridad expresándolo en términos monetarios multiplicando el margen en unidades físicas por su valor de venta.",calculation:"MS en unidades = 2,000 pares - 1,500 pares = 500 pares\nMS en Pesos ($) = 500 pares × $100/par = $50,000"},
+                    {context:"COMERCIO MINORISTA - Costos Fijos: $150,000. Precio de venta: $250. Costo variable unitario: $100.",text:"¿Cuántas unidades se deben vender para lograr una UTILIDAD OPERATIVA de $90,000?",options:["a) 1,000 u","b) 1,600 u","c) 2,400 u","d) 1,500 u"],correct:1,explanation:"Para incorporar un objetivo explícito de ganancia operativa, se adiciona el monto de la utilidad deseada a la masa de costos fijos a cubrir.",calculation:"MCU = $250 - $100 = $150 por unidad\nUnidades Requeridas = (Costos Fijos + Utilidad Meta) / MCU\nQ = ($150,000 + $90,000) / $150 = $240,000 / $150 = 1,600 unidades"}
+                ],
+                2: [
+                    {context:"EMPRESA MULTIPRODUCTO - Prod A: MC $20 (60% mezcla), Prod B: MC $50 (40% mezcla). CF = $320,000.",text:"¿PUNTO DE EQUILIBRIO PONDERADO en Unidades Totales?",options:["a) 10,000 u","b) 8,000 u","c) 12,000 u","d) 6,400 u"],correct:0,explanation:"En empresas multiproducto, el punto de equilibrio se evalúa obteniendo el Margen de Contribución Unitaria Ponderado en función de la combinación de ventas habitual.",calculation:"MCU Ponderado = (MC_A × %Mix_A) + (MC_B × %Mix_B)\nMCU Ponderado = ($20 × 0.60) + ($50 × 0.40) = $12 + $20 = $32/u\nPE Global = $320,000 / $32 = 10,000 unidades totales"},
+                    {context:"EMPRESA 'IND' - Utilidad Objetivo deseada = $60,000. CF = $120,000. MCU = $30. Tax = 0%.",text:"¿Ventas requeridas en UNIDADES?",options:["a) 4,000 u","b) 6,000 u","c) 2,000 u","d) 8,000 u"],correct:1,explanation:"Proyección de volumen operativo para absorción de carga fija más beneficio perseguido en ausencia de carga impositiva.",calculation:"Ventas Unidades = (CF + Utilidad Target) / MCU\nUnidades = ($120,000 + $60,000) / $30 = $180,000 / $30 = 6,000 unidades"},
+                    {context:"TECNOLÓGICA - Apalancamiento Operativo (GAO) = 4. Ventas aumentan 10%.",text:"¿Porcentaje de incremento en la UTILIDAD OPERATIVA?",options:["a) 10%","b) 40%","c) 4%","d) 25%"],correct:1,explanation:"El Grado de Apalancamiento Operativo (GAO) actúa como un multiplicador del impacto porcentual que un incremento en las ventas físicas produce sobre el resultado operativo.",calculation:"% Δ Utilidad Operativa = GAO × % Δ Ventas en Unidades\n% Δ Utilidad = 4 × 10% = 40% de incremento"},
+                    {context:"TEXTIL - Precio $200, CV $120, CF $300,000. Impuesto a las ganancias = 30%. Utilidad Neta deseada = $70,000.",text:"¿UNIDADES a vender?",options:["a) 5,000 u","b) 4,000 u","c) 3,750 u","d) 6,000 u"],correct:0,explanation:"Cuando se especifica una utilidad neta después de impuestos, debe convertirse primeramente a Utilidad Antes de Impuestos (UAI) dividiendo por (1 - t).",calculation:"UAI = Utilidad Neta / (1 - 0.30) = $70,000 / 0.70 = $100,000\nMCU = $200 - $120 = $80/u\nQ = ($300,000 + $100,000) / $80 = $400,000 / $80 = 5,000 unidades"},
+                    {context:"EMPRESA - Alto Grado de Apalancamiento Operativo (GAO)",text:"¿Qué indica sobre su estructura de costos?",options:["a) Predominio de Costos Variables","b) PREDOMINIO DE COSTOS FIJOS","c) Bajos costos totales","d) Alto margen de seguridad"],correct:1,explanation:"Un GAO elevado refleja una estructura de negocios intensiva en costos fijos en comparación a sus costos variables. Esto incrementa el riesgo operativo ante bajas en ventas pero acelera la ganancia ante subas.",calculation:"Estructura Rígida (CF Altos / CV Bajos) → GAO Elevado → Mayor Riesgo Operativo"},
+                    {context:"EMPRESA MULTIPRODUCTO 'ALFA' - Vende Prod 1 (Precio $100, CV $60, Mezcla 70%) y Prod 2 (Precio $200, CV $100, Mezcla 30%). CF Totales = $232,000.",text:"¿Cuántas unidades del PRODUCTO 1 se venderán en el punto de equilibrio global?",options:["a) 4,000 u","b) 2,800 u","c) 1,200 u","d) 5,800 u"],correct:1,explanation:"Se calcula primero el PE global ponderado y luego se desglosa la participación específica de la línea en cuestión.",calculation:"MCU_1 = $40; MCU_2 = $100\nMCU Ponderado = ($40 × 0.70) + ($100 × 0.30) = $28 + $30 = $58\nPE Global = $232,000 / $58 = 4,000 unidades totales\nUnidades Producto 1 en equilibrio = 4,000 u × 70% = 2,800 unidades"},
+                    {context:"DISTRIBUIDORA 'BETA' - Ventas Totales: $500,000. Costos Variables: $300,000. Costos Fijos: $120,000. Utilidad Operativa: $80,000.",text:"¿Cuál es el GRADO DE APALANCAMIENTO OPERATIVO (GAO)?",options:["a) 2.5","b) 1.67","c) 4.0","d) 2.0"],correct:0,explanation:"El GAO se define analíticamente como la relación existente entre el Margen de Contribución Total y la Utilidad Operativa actual de la empresa.",calculation:"Margen de Contribución Total = $500,000 - $300,000 = $200,000\nGAO = Margen de Contribución / Utilidad Operativa\nGAO = $200,000 / $80,000 = 2.5"},
+                    {context:"EMPRESA DE SERVICIOS - Punto de equilibrio actual: 1,000 servicios. Si los costos fijos se incrementan en un 20% y el margen de contribución unitario aumenta en un 10%...",text:"¿Cuál es el NUEVO punto de equilibrio en unidades?",options:["a) 1,200 u","b) 1,091 u","c) 1,100 u","d) 1,000 u"],correct:1,explanation:"Muestra la sensibilidad analítica del punto de equilibrio frente a variaciones porcentuales simultáneas en la estructura fija y en la rentabilidad marginal unitaria.",calculation:"Nuevo PE = (CF × 1.20) / (MCU × 1.10) = PE Anterior × (1.20 / 1.10)\nNuevo PE = 1,000 u × 1.0909 = 1,090.91 ≈ 1,091 servicios"}
+                ],
+                3: [
+                    {context:"EMPRESA 'BIENESTAR' - Vende 2 productos (A y B). Si la mezcla cambia desplazándose hacia el producto con MENOR Margen de Contribución...",text:"¿Qué ocurre con el Punto de Equilibrio Global?",options:["a) Disminuye","b) AUMENTA","c) Permanece constante","d) Se vuelve negativo"],correct:1,explanation:"Al derivar las ventas hacia productos de menor contribución unitaria, el Margen de Contribución Ponderado promedio cae, por lo que la empresa requerirá colocar mayor volumen total para financiar la misma estructura fija.",calculation:"Mix hacia producto con menor MC → MCU Ponderado baja → PE Global Aumenta"},
+                    {context:"MODELO CVU - Supuestos restrictivos del modelo tradicional",text:"¿Cuál de los siguientes es un SUPUESTO del modelo?",options:["a) El precio varía según el volumen","b) Los costos variables unitarios cambian por economías de escala","c) El comportamiento de ingresos y costos es LINEAL en el rango relevante","d) Existen inventarios finales crecientes"],correct:2,explanation:"El modelo de Costo-Volumen-Utilidad asume la linealidad de las funciones de costo e ingreso dentro de un determinado rango relevante de operación, imposibilitando curvas no lineales de economías de escala.",calculation:"Pilar del Modelo CVU = Comportamiento Lineal dentro del Rango Relevante"},
+                    {context:"EMPRESA 'METAL' - Punto de Cierre Financiero (PE de Caja)",text:"¿Diferencia con el Punto de Equilibrio Económico?",options:["a) Excluye Costos Variables","b) EXCLUYE EROGACIONES NO DESEMBOLSABLES (ej. Depreciaciones)","c) Incluye Utilidad Deseada","d) Es siempre mayor"],correct:1,explanation:"El punto de cierre o equilibrio de caja determina el nivel mínimo de ventas necesario para no incurrir en déficit operativo de tesorería, descontando de los costos fijos aquellos cargos no erogables como amortizaciones y depreciaciones.",calculation:"PE Financiero (Caja) = (Costos Fijos - Erogaciones No Desembolsables) / MCU"},
+                    {context:"EMPRESA - Ventas $1,000,000, CV $600,000, CF $300,000. Utilidad $100,000.",text:"¿Calcular el GRADO DE APALANCAMIENTO OPERATIVO (GAO)?",options:["a) 4.0","b) 2.5","c) 3.0","d) 1.5"],correct:0,explanation:"Evaluación puntual de la elasticidad de los resultados netos operativos ante variaciones en el volumen de ventas.",calculation:"Margen Contribución Total = $1,000,000 - $600,000 = $400,000\nUtilidad Operativa = $400,000 - $300,000 = $100,000\nGAO = $400,000 / $100,000 = 4.0"},
+                    {context:"EMPRESA 'FARMACÉUTICA' - Análisis de Sensibilidad CVU",text:"¿Si el precio disminuye 10% y el volumen aumenta 15%?",options:["a) La utilidad siempre sube","b) Depende de la magnitud del Margen de Contribución original","c) El punto de equilibrio disminuye","d) Los costos fijos bajan"],correct:1,explanation:"El resultado neto definitivo dependerá de la estructura de margen de contribución previa. Si la contribución marginal unitaria inicial era delgada, una baja del 10% en precio deteriora fuertemente la masa ganada, haciendo insuficiente la suba del 15% en cantidad.",calculation:"Impacto Neto = f(MC previo, Grado de elasticidad precio-demanda)"},
+                    {context:"EMPRESA INDUSTRIAL - Costos Fijos Totales: $500,000 (incluye $100,000 de Depreciaciones de planta). Precio: $200. Costo Variable Unitario: $120.",text:"¿A cuánto asciende el PUNTO DE CIERRE FINANCIERO (Caja) en unidades?",options:["a) 6,250 u","b) 5,000 u","c) 2,500 u","d) 3,750 u"],correct:1,explanation:"Aísla las cargas que no exigen salidas líquidas de efectivo para determinar el volumen de subsistencia operativa de tesorería.",calculation:"CF Erogables = $500,000 - $100,000 = $400,000\nMCU = $200 - $120 = $80/u\nPE Cierre Financiero = $400,000 / $80 = 5,000 unidades"},
+                    {context:"ANÁLISIS DE SENSIBILIDAD CVU - Una empresa opera con un GAO de 5.0 y un Margen de Seguridad del 20%. Si las ventas físicas caen un 1",text:"¿Qué cambio esperarías en los resultados?",options:["a) Sin impacto","b) Reducción en utilidad","c) Mayor beneficio","d) Nulo"],correct:1,explanation:"Analiza la alta sensibilidad operativa ante caídas de ventas en empresas con alto nivel de apalancamiento.",calculation:"Impacto = GAO x % Variación de Ventas"}
+                ]
+            }
+        };
+    </script>
+</body>
+</html>
