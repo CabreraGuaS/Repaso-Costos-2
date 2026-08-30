@@ -3,31 +3,37 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aventura de Contabilidad de Gestión</title>
+    <title>Contabilidad de Gestión - Plataforma Académica</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     <style>
         :root {
-            --bg-primary: #0f172a;
-            --bg-secondary: #1e293b;
-            --bg-card: #334155;
-            --text-main: #f8fafc;
-            --text-muted: #94a3b8;
-            --accent: #38bdf8;
-            --accent-hover: #0284c7;
-            --success: #22c55e;
-            --error: #ef4444;
-            --warning: #f59e0b;
+            /* Paleta de colores basada en la referencia visual */
+            --bg-canvas: #f3f5f8;
+            --brand-dark: #122c2d;
+            --brand-card: #1c3b3d;
+            --accent-mint: #ccf281;
+            --accent-mint-hover: #b9e36b;
+            --accent-lavender: #d8cefc;
+            --accent-soft-bg: #eef2f6;
+            --text-dark: #122c2d;
+            --text-light: #ffffff;
+            --text-muted: #64748b;
+            --card-white: #ffffff;
+            --border-subtle: #e2e8f0;
+            --success-color: #22c55e;
+            --error-color: #ef4444;
         }
 
         * {
             box-sizing: border-box;
             margin: 0;
             padding: 0;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-family: 'Plus Jakarta Sans', -apple-system, sans-serif;
         }
 
         body {
-            background-color: var(--bg-primary);
-            color: var(--text-main);
+            background-color: var(--bg-canvas);
+            color: var(--text-dark);
             min-height: 100vh;
             display: flex;
             justify-content: center;
@@ -35,292 +41,461 @@
             padding: 20px;
         }
 
-        .container {
+        .app-container {
             width: 100%;
-            max-width: 800px;
-            background-color: var(--bg-secondary);
-            border-radius: 16px;
-            padding: 30px;
-            box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+            max-width: 440px; /* Estilo Mobile/App nativa */
+            min-height: 750px;
+            background-color: var(--card-white);
+            border-radius: 36px;
+            box-shadow: 0 20px 40px rgba(18, 44, 45, 0.08);
             position: relative;
             overflow: hidden;
+            display: flex;
+            flex-direction: column;
         }
 
         .screen {
             display: none;
-            animation: fadeIn 0.3s ease-in-out;
+            flex-direction: column;
+            height: 100%;
+            padding: 28px;
+            flex: 1;
+            animation: fadeIn 0.3s ease-out;
         }
 
         .screen.active {
-            display: block;
+            display: flex;
         }
 
         @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(10px); }
+            from { opacity: 0; transform: translateY(8px); }
             to { opacity: 1; transform: translateY(0); }
         }
 
-        h1, h2, h3 {
-            margin-bottom: 20px;
-            color: var(--text-main);
-            text-align: center;
+        /* --- PANTALLA 1: WELCOME / LOGIN --- */
+        #login-screen {
+            background-color: var(--brand-dark);
+            color: var(--text-light);
+            justify-content: space-between;
+            position: relative;
         }
 
-        p {
-            color: var(--text-muted);
-            margin-bottom: 20px;
-            line-height: 1.6;
-        }
-
-        /* Form Controls */
-        .form-group {
-            margin-bottom: 20px;
-        }
-
-        label {
-            display: block;
-            margin-bottom: 8px;
-            color: var(--text-main);
-        }
-
-        input[type="text"] {
-            width: 100%;
-            padding: 12px;
-            border-radius: 8px;
-            border: 1px solid var(--bg-card);
-            background-color: var(--bg-primary);
-            color: var(--text-main);
-            font-size: 16px;
-        }
-
-        .avatar-selection {
+        .graphic-header {
+            position: relative;
+            height: 220px;
+            margin: -28px -28px 0 -28px;
+            background-color: var(--brand-dark);
+            overflow: hidden;
             display: flex;
-            justify-content: space-around;
-            margin-bottom: 25px;
+            align-items: center;
+            justify-content: center;
         }
 
-        .avatar-option {
-            font-size: 2.5rem;
+        .shape-circle-large {
+            position: absolute;
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            background-color: var(--accent-lavender);
+            top: 20px;
+            left: 20px;
+        }
+
+        .shape-circle-small {
+            position: absolute;
+            width: 90px;
+            height: 90px;
+            border-radius: 50%;
+            background-color: var(--accent-mint);
+            top: 15px;
+            right: 25px;
+        }
+
+        .login-title {
+            font-size: 2rem;
+            font-weight: 700;
+            line-height: 1.2;
+            color: var(--text-light);
+            margin-bottom: 12px;
+        }
+
+        .login-subtitle {
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 0.95rem;
+            line-height: 1.5;
+            margin-bottom: 24px;
+        }
+
+        .form-label {
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 8px;
+            display: block;
+            color: rgba(255, 255, 255, 0.9);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .custom-input {
+            width: 100%;
+            padding: 16px;
+            border-radius: 16px;
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            background-color: var(--brand-card);
+            color: var(--text-light);
+            font-size: 1rem;
+            outline: none;
+            margin-bottom: 20px;
+        }
+
+        .custom-input::placeholder {
+            color: rgba(255, 255, 255, 0.4);
+        }
+
+        .avatar-selector {
+            display: flex;
+            gap: 12px;
+            margin-bottom: 30px;
+        }
+
+        .avatar-item {
+            flex: 1;
+            height: 54px;
+            background-color: var(--brand-card);
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.4rem;
             cursor: pointer;
             border: 2px solid transparent;
-            border-radius: 50%;
-            padding: 10px;
             transition: all 0.2s;
         }
 
-        .avatar-option.selected {
-            border-color: var(--accent);
-            background-color: var(--bg-card);
-            transform: scale(1.1);
+        .avatar-item.selected {
+            border-color: var(--accent-mint);
+            background-color: rgba(204, 242, 129, 0.15);
         }
 
-        .btn {
-            background-color: var(--accent);
-            color: var(--bg-primary);
-            font-weight: bold;
+        .btn-primary {
+            background-color: var(--accent-mint);
+            color: var(--brand-dark);
+            font-weight: 700;
             border: none;
-            padding: 12px 24px;
-            border-radius: 8px;
+            padding: 18px;
+            border-radius: 18px;
+            font-size: 1rem;
             cursor: pointer;
             width: 100%;
-            font-size: 16px;
             transition: background-color 0.2s;
         }
 
-        .btn:hover {
-            background-color: var(--accent-hover);
+        .btn-primary:hover {
+            background-color: var(--accent-mint-hover);
         }
 
-        .btn:disabled {
-            background-color: var(--bg-card);
-            color: var(--text-muted);
-            cursor: not-allowed;
+        /* --- PANTALLA 2: DASHBOARD --- */
+        .dashboard-header {
+            background-color: var(--brand-dark);
+            margin: -28px -28px 20px -28px;
+            padding: 32px 28px 24px 28px;
+            color: var(--text-light);
+            border-bottom-left-radius: 28px;
+            border-bottom-right-radius: 28px;
         }
 
-        /* Header / Stats */
-        .user-header {
+        .user-profile-row {
             display: flex;
             justify-content: space-between;
             align-items: center;
-            padding-bottom: 15px;
-            border-bottom: 1px solid var(--bg-card);
             margin-bottom: 20px;
         }
 
-        .user-info {
+        .user-details {
             display: flex;
             align-items: center;
-            gap: 10px;
+            gap: 12px;
         }
 
-        .progress-bar-container {
-            width: 100%;
-            background-color: var(--bg-primary);
-            border-radius: 10px;
-            height: 12px;
-            margin-top: 5px;
-            overflow: hidden;
+        .avatar-badge {
+            width: 48px;
+            height: 48px;
+            background-color: var(--brand-card);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
         }
 
-        .progress-bar {
-            height: 100%;
-            background-color: var(--accent);
-            width: 0%;
-            transition: width 0.3s;
+        .user-name {
+            font-size: 1.1rem;
+            font-weight: 700;
         }
 
-        /* Level Grid */
-        .level-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-            gap: 15px;
-            margin-top: 20px;
+        .user-role {
+            font-size: 0.8rem;
+            color: var(--accent-mint);
+            font-weight: 600;
+        }
+
+        .xp-pill {
+            background-color: rgba(255, 255, 255, 0.1);
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-weight: 700;
+            font-size: 0.85rem;
+            color: var(--accent-mint);
+        }
+
+        .section-title {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--brand-dark);
+            margin-bottom: 16px;
+        }
+
+        .level-list {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            overflow-y: auto;
+            flex: 1;
         }
 
         .level-card {
-            background-color: var(--bg-card);
-            border-radius: 12px;
-            padding: 20px;
-            text-align: center;
+            background-color: var(--accent-soft-bg);
+            border-radius: 20px;
+            padding: 18px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
             cursor: pointer;
-            transition: transform 0.2s;
-            border: 2px solid transparent;
+            transition: transform 0.2s, background-color 0.2s;
+            border: 1px solid transparent;
         }
 
         .level-card:hover:not(.locked) {
-            transform: translateY(-5px);
-            border-color: var(--accent);
+            transform: translateX(4px);
+            background-color: #e2e8f0;
         }
 
         .level-card.locked {
-            opacity: 0.5;
+            opacity: 0.55;
             cursor: not-allowed;
         }
 
-        /* Quiz area */
-        .options-grid {
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 10px;
-            margin: 20px 0;
+        .level-card-info {
+            display: flex;
+            align-items: center;
+            gap: 14px;
         }
 
-        .option-btn {
-            background-color: var(--bg-card);
-            color: var(--text-main);
-            border: 1px solid transparent;
-            padding: 15px;
-            border-radius: 8px;
-            text-align: left;
+        .level-number {
+            width: 40px;
+            height: 40px;
+            border-radius: 12px;
+            background-color: var(--card-white);
+            color: var(--brand-dark);
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .level-name {
+            font-weight: 600;
+            font-size: 0.95rem;
+            color: var(--brand-dark);
+        }
+
+        .level-req {
+            font-size: 0.75rem;
+            color: var(--text-muted);
+        }
+
+        /* --- PANTALLA 3: QUIZ --- */
+        .quiz-topbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 24px;
+        }
+
+        .btn-back {
+            background: none;
+            border: none;
+            font-size: 1.2rem;
             cursor: pointer;
-            font-size: 15px;
+            color: var(--brand-dark);
+        }
+
+        .quiz-badge {
+            font-size: 0.8rem;
+            font-weight: 700;
+            background-color: var(--accent-lavender);
+            color: var(--brand-dark);
+            padding: 6px 12px;
+            border-radius: 12px;
+        }
+
+        .question-box {
+            margin-bottom: 24px;
+        }
+
+        .question-text {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--brand-dark);
+            line-height: 1.4;
+        }
+
+        .options-list {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .option-item {
+            background-color: var(--accent-soft-bg);
+            border: 2px solid transparent;
+            padding: 16px;
+            border-radius: 16px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: var(--brand-dark);
+            cursor: pointer;
+            text-align: left;
             transition: all 0.2s;
         }
 
-        .option-btn:hover {
-            border-color: var(--accent);
+        .option-item:hover {
+            border-color: var(--brand-dark);
         }
 
-        .option-btn.correct {
-            background-color: var(--success);
-            color: white;
+        .option-item.correct {
+            background-color: #dcfce7;
+            border-color: var(--success-color);
+            color: #14532d;
+            font-weight: 600;
         }
 
-        .option-btn.wrong {
-            background-color: var(--error);
-            color: white;
+        .option-item.wrong {
+            background-color: #fee2e2;
+            border-color: var(--error-color);
+            color: #7f1d1d;
         }
 
-        .feedback-box {
-            background-color: var(--bg-primary);
-            padding: 15px;
-            border-radius: 8px;
-            margin-top: 15px;
+        .academic-feedback {
+            margin-top: 18px;
+            background-color: var(--brand-dark);
+            color: var(--text-light);
+            padding: 18px;
+            border-radius: 18px;
+            font-size: 0.85rem;
             display: none;
         }
 
-        .calculation-box {
-            background-color: #00000033;
+        .academic-feedback h4 {
+            color: var(--accent-mint);
+            margin-bottom: 6px;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .academic-calc {
+            background-color: rgba(255, 255, 255, 0.08);
             padding: 10px;
-            font-family: monospace;
-            border-radius: 4px;
+            border-radius: 8px;
             margin-top: 10px;
+            font-family: monospace;
             white-space: pre-line;
+            font-size: 0.8rem;
+            color: var(--accent-lavender);
         }
     </style>
 </head>
 <body>
 
-<div class="container">
-    <!-- Pantalla Login -->
+<div class="app-container">
+    
+    <!-- PANTALLA 1: LOGIN -->
     <div id="login-screen" class="screen active">
-        <h1>Contabilidad de Gestión</h1>
-        <p style="text-align: center;">Configura tu perfil para comenzar el entrenamiento.</p>
-        
-        <div class="form-group">
-            <label for="username">Nombre de Usuario:</label>
-            <input type="text" id="username" placeholder="Escribe tu nombre..." autocomplete="off">
-        </div>
-
-        <label>Elige tu Avatar:</label>
-        <div class="avatar-selection">
-            <div class="avatar-option selected" data-avatar="📊">📊</div>
-            <div class="avatar-option" data-avatar="📈">📈</div>
-            <div class="avatar-option" data-avatar="💼">💼</div>
-            <div class="avatar-option" data-avatar="🧠">🧠</div>
-        </div>
-
-        <button class="btn" onclick="iniciarSesion()">Iniciar Aventura</button>
-    </div>
-
-    <!-- Pantalla Dashboard / Niveles -->
-    <div id="dashboard-screen" class="screen">
-        <div class="user-header">
-            <div class="user-info">
-                <span id="display-avatar" style="font-size: 2rem;">📊</span>
-                <div>
-                    <h3 id="display-username" style="margin:0; text-align:left;">Usuario</h3>
-                    <small id="display-level" style="color: var(--accent);">Nivel 1 - Novato</small>
-                </div>
+        <div>
+            <div class="graphic-header">
+                <div class="shape-circle-large"></div>
+                <div class="shape-circle-small"></div>
             </div>
-            <div style="text-align: right;">
-                <span id="display-xp" style="font-weight: bold; font-size: 1.2rem;">0 XP</span>
-                <div class="progress-bar-container" style="width: 100px;">
-                    <div id="xp-bar" class="progress-bar"></div>
-                </div>
+            <h1 class="login-title">Aprende Gestión Financiera</h1>
+            <p class="login-subtitle">Plataforma interactiva para el análisis de costos y la toma de decisiones estratégicas.</p>
+            
+            <label class="form-label">Nombre del Estudiante</label>
+            <input type="text" id="username" class="custom-input" placeholder="Ej. Ana Martínez" autocomplete="off">
+
+            <label class="form-label">Selecciona tu Perfil</label>
+            <div class="avatar-selector">
+                <div class="avatar-item selected" data-avatar="📊">📊</div>
+                <div class="avatar-item" data-avatar="📈">📈</div>
+                <div class="avatar-item" data-avatar="💼">💼</div>
+                <div class="avatar-item" data-avatar="🎓">🎓</div>
             </div>
         </div>
 
-        <h2>Selecciona un Nivel</h2>
-        <div class="level-grid" id="level-grid">
-            <!-- Renderizado dinámico de niveles -->
-        </div>
-        <button class="btn" style="margin-top: 20px; background-color: var(--bg-card);" onclick="cerrarSesion()">Cerrar Sesión</button>
+        <button class="btn-primary" onclick="iniciarSesion()">Comenzar Módulo</button>
     </div>
 
-    <!-- Pantalla Quiz -->
+    <!-- PANTALLA 2: DASHBOARD -->
+    <div id="dashboard-screen" class="screen" style="padding: 0 28px 28px 28px;">
+        <div class="dashboard-header">
+            <div class="user-profile-row">
+                <div class="user-details">
+                    <div class="avatar-badge" id="display-avatar">📊</div>
+                    <div>
+                        <div class="user-name" id="display-username">Estudiante</div>
+                        <div class="user-role" id="display-level">Nivel 1 - Principiante</div>
+                    </div>
+                </div>
+                <div class="xp-pill" id="display-xp">0 XP</div>
+            </div>
+        </div>
+
+        <div class="section-title">Módulos de Aprendizaje</div>
+        <div class="level-list" id="level-grid">
+            <!-- Cargado dinámicamente -->
+        </div>
+
+        <button onclick="cerrarSesion()" style="margin-top: 16px; background: none; border: none; color: var(--text-muted); font-size: 0.85rem; cursor: pointer; text-align: center;">Cerrar sesión actual</button>
+    </div>
+
+    <!-- PANTALLA 3: QUIZ -->
     <div id="quiz-screen" class="screen">
-        <div class="user-header">
-            <button onclick="volverDashboard()" style="background:none; border:none; color:var(--accent); cursor:pointer; font-weight:bold;">← Volver</button>
-            <span id="quiz-level-title" style="font-weight: bold;">Nivel X</span>
-            <span id="quiz-progress">1 / 5</span>
+        <div class="quiz-topbar">
+            <button class="btn-back" onclick="volverDashboard()">✕</button>
+            <div class="quiz-badge" id="quiz-level-title">Módulo 1</div>
+            <div style="font-size: 0.85rem; font-weight: 700; color: var(--text-muted);" id="quiz-progress">1/2</div>
         </div>
 
-        <h3 id="question-text" style="text-align: left; margin-top: 10px;">Pregunta...</h3>
-        <div class="options-grid" id="options-container">
-            <!-- Renderizado dinámico de opciones -->
+        <div class="question-box">
+            <div class="question-text" id="question-text">Pregunta...</div>
         </div>
 
-        <div id="feedback-box" class="feedback-box">
+        <div class="options-list" id="options-container">
+            <!-- Opciones cargadas dinámicamente -->
+        </div>
+
+        <div id="feedback-box" class="academic-feedback">
+            <h4>Explicación Académica</h4>
             <div id="feedback-text"></div>
-            <div id="calculation-text" class="calculation-box"></div>
-            <button class="btn" id="next-btn" style="margin-top: 15px;" onclick="siguientePregunta()">Siguiente Pregunta</button>
+            <div id="calculation-text" class="academic-calc"></div>
+            <button class="btn-primary" id="next-btn" style="margin-top: 14px; padding: 12px; font-size: 0.9rem;" onclick="siguientePregunta()">Siguiente Ejercicio</button>
         </div>
     </div>
+
 </div>
 
 <script>
-    // ESTADO GLOBAL Y PERSISTENCIA
+    // ESTADO DE LA APLICACIÓN
     let usuario = {
         nombre: '',
         avatar: '📊',
@@ -335,87 +510,63 @@
         respondido: false
     };
 
-    // BANCO DE PREGUNTAS
+    // BANCO DE PREGUNTAS MEJORADO Y ACADÉMICO
     const PREGUNTAS_PRACTICAS = {
         1: [
             {
-                pregunta: "Una empresa fabrica sillas. El alquiler de la fábrica es de $2,000/mes y la madera cuesta $10 por silla. Si produce 100 sillas, ¿cuál es el Costo Total?",
-                opciones: ["$1,000", "$2,000", "$3,000", "$2,010"],
-                correcta: 2,
-                explicacion: "El costo total es la suma de los costos fijos y los costos variables totales.",
-                calculo: "CF = $2,000\nCV = $10 * 100 = $1,000\nCT = $2,000 + $1,000 = $3,000"
+                pregunta: "Una planta industrial reporta Arrendamiento de Fábrica de $5,000/mes y Materia Prima Directa de $12 por unidad. Si la producción del periodo es de 500 unidades, ¿cuál es el Costo Total de Producción?",
+                opciones: ["$6,000", "$11,000", "$5,000", "$12,000"],
+                correcta: 1,
+                explicacion: "El Costo Total de Producción combina los Costos Fijos (no varían con el volumen) y los Costos Variables Totales (proporcionales a la producción).",
+                calculo: "CF = $5,000\nCVT = $12 × 500 = $6,000\nCT = $5,000 + $6,000 = $11,000"
             },
             {
-                pregunta: "Si el precio de venta unitario es $50 y el costo variable unitario es $30, ¿cuál es el margen de contribución unitario?",
-                opciones: ["$80", "$20", "$1.66", "$1500"],
-                correcta: 1,
-                explicacion: "El Margen de Contribución Unitario se calcula restando el Costo Variable Unitario del Precio de Venta.",
-                calculo: "MCU = Precio - CVU\nMCU = $50 - $30 = $20"
+                pregunta: "Si el Precio de Venta Unitario es $80 y el Costo Variable Unitario es $50, ¿cuál es el Margen de Contribución Unitario y su Ratio respecto a las ventas?",
+                opciones: ["MCU = $30 | Ratio = 37.5%", "MCU = $130 | Ratio = 62.5%", "MCU = $30 | Ratio = 62.5%", "MCU = $50 | Ratio = 37.5%"],
+                correcta: 0,
+                explicacion: "El Margen de Contribución Unitario mide cuánto aporta cada unidad a cubrir Costos Fijos. El Ratio de Margen mide ese aporte como porcentaje del precio.",
+                calculo: "MCU = $80 - $50 = $30\nRatio MC = $30 / $80 = 0.375 (37.5%)"
             }
         ],
         2: [
             {
-                pregunta: "Costos Fijos = $10,000. Precio = $100. Costo Variable = $60. ¿Cuántas unidades debe vender para alcanzar el Punto de Equilibrio?",
-                opciones: ["100 unidades", "250 unidades", "166 unidades", "400 unidades"],
+                pregunta: "Una línea de producción tiene Costos Fijos de $18,000. Precio de Venta Unitario = $150. Costo Variable Unitario = $90. Determine el Punto de Equilibrio en Unidades.",
+                opciones: ["200 unidades", "300 unidades", "120 unidades", "150 unidades"],
                 correcta: 1,
-                explicacion: "Punto de Equilibrio (unidades) = Costos Fijos / Margen de Contribución Unitario.",
-                calculo: "MCU = $100 - $60 = $40\nPE = $10,000 / $40 = 250 unidades"
+                explicacion: "El Punto de Equilibrio Físico determina el nivel de ventas donde el resultado operativo es cero (Ingresos Totales = Costos Totales).",
+                calculo: "MCU = $150 - $90 = $60\nPE = $18,000 / $60 = 300 unidades"
             }
         ],
         3: [
             {
-                pregunta: "Una empresa asigna $50,000 de Costos Indirectos de Fabricación (CIF) basándose en Horas Máquina (HM). Total HM = 2,500 hrs. El Producto A usó 500 HM. ¿Cuánto CIF se asigna a A?",
-                opciones: ["$10,000", "$20,000", "$5,000", "$25,000"],
+                pregunta: "La empresa presupuesta $60,000 de Gastos Indirectos (CIF) usando 3,000 horas-hombre (HH) como base de asignación. Si el Lote A consumió 400 HH, ¿cuánto CIF debe asignársele?",
+                opciones: ["$8,000", "$12,000", "$6,000", "$10,000"],
                 correcta: 0,
-                explicacion: "Primero calcula la tasa CIF por hora máquina y multiplícala por las horas consumidas por el producto.",
-                calculo: "Tasa CIF = $50,000 / 2,500 HM = $20/HM\nCIF Producto A = $20 * 500 HM = $10,000"
+                explicacion: "Mediante el método tradicional de coste, se calcula primero la tasa predeterminada de asignación CIF por hora y luego se aplica al objeto de costo.",
+                calculo: "Tasa CIF = $60,000 / 3,000 HH = $20/HH\nCIF Asignado = $20 × 400 HH = $8,000"
             }
         ],
         4: [
             {
-                pregunta: "Una empresa produce la pieza X a un costo variable de $12 y un costo fijo asignado de $5. Un proveedor externo la ofrece a $14. ¿Debe comprarla si los costos fijos se mantienen iguales?",
+                pregunta: "Un componente tiene Costo Variable Interno de $15 y Fijo Asignado de $6. Un proveedor ofrece venderlo a $18. Si los Costos Fijos no cambian, ¿cuál es la decisión financieramente óptima?",
                 opciones: [
-                    "Sí, ahorra $3 por unidad",
-                    "No, el costo relevante interno ($12) es menor que la oferta ($14)",
-                    "Da igual ambas opciones cuestan lo mismo",
-                    "Sí, reduce los costos fijos en $5"
-                ],
-                correcta: 1,
-                explicacion: "Los costos fijos asignados son irrelevantes si no cambian. El costo relevante para producir es solo el costo variable ($12), el cual es menor que el precio de compra externo ($14).",
-                calculo: "Costo Relevante de Fabricar = $12 (CVU)\nCosto de Comprar = $14\nDiferencia = $2 a favor de Fabricar"
-            },
-            {
-                pregunta: "Un cliente solicita un pedido especial de 500 unidades a $18 cada una. El costo variable de producción es de $12 por unidad y la empresa tiene capacidad ociosa. ¿Cuál es el impacto en la utilidad?",
-                opciones: [
-                    "Aumenta la utilidad en $3,000",
-                    "Disminuye la utilidad en $3,000",
-                    "Aumenta la utilidad en $9,000",
-                    "No afecta la utilidad"
+                    "Fabricar internamente (Ahorro de $3 por unidad)",
+                    "Comprar externamente (Ahorro de $3 por unidad)",
+                    "Indiferente (Ambas opciones cuestan $21)",
+                    "Comprar externamente (Ahorro de $6 por unidad)"
                 ],
                 correcta: 0,
-                explicacion: "Al haber capacidad ociosa, los costos fijos no aumentan. La contribución incremental es la diferencia entre el precio especial y el costo variable unitario multiplicada por la cantidad.",
-                calculo: "Margen Incremental Unitario = $18 - $12 = $6\nImpacto Total = $6 * 500 = +$3,000"
+                explicacion: "En decisiones de Fabricar o Comprar a corto plazo, los costos fijos asignados son irrelevantes por ser no evitables. Se comparan únicamente los costos incrementales/relevantes.",
+                calculo: "Costo Relevante de Fabricar = $15\nCosto Relevante de Comprar = $18\nVentaja Financiera de Fabricar = $3/unidad"
             }
         ],
         5: [
             {
-                pregunta: "Un proyecto requiere una inversión inicial de $10,000 y generará un flujo de efectivo constante de $3,000 al año durante 4 años. Sin aplicar descuento de tasa, ¿cuál es el Período de Recuperación (Payback)?",
-                opciones: ["2.5 años", "3.33 años", "4 años", "3 años"],
+                pregunta: "Un proyecto requiere una Inversión Inicial de $20,000 y genera flujos de caja anuales constantes de $5,000. ¿Cuál es el Período de Recuperación de la Inversión (Payback)?",
+                opciones: ["5 años", "4 años", "2.5 años", "3.5 años"],
                 correcta: 1,
-                explicacion: "El período de recuperación es el tiempo necesario para recuperar la inversión inicial dividiendo la inversión entre el flujo anual.",
-                calculo: "Payback = Inversión Inicial / Flujo de Efectivo Anual\nPayback = $10,000 / $3,000 = 3.33 años"
-            },
-            {
-                pregunta: "Se evalúa un proyecto con una inversión de $50,000 y un Valor Actual Neto (VAN) calculado al 10% de +$4,500. ¿Cuál es la decisión recomendada?",
-                opciones: [
-                    "Rechazar el proyecto porque el VAN es bajo",
-                    "Aceptar el proyecto porque el VAN es positivo",
-                    "Rechazar el proyecto porque la TIR será inferior a la tasa exigida",
-                    "Indiferente, el VAN debió ser igual a cero"
-                ],
-                correcta: 1,
-                explicacion: "Un Valor Actual Neto (VAN) mayor a cero indica que la inversión rinde por encima de la tasa de descuento exigida, creando valor para la empresa.",
-                calculo: "VAN = +$4,500 > 0  ==>  El proyecto es financieramente viable y se acepta."
+                explicacion: "El Payback mide el tiempo exacto necesario para amortizar la inversión inicial mediante los flujos de caja netos generados.",
+                calculo: "Payback = Inversión Inicial / Flujo Anual\nPayback = $20,000 / $5,000 = 4 años"
             }
         ]
     };
@@ -423,19 +574,19 @@
     const NIVELES_CONFIG = [
         { id: 1, nombre: "Fundamentos de Costos", xpRequerido: 0 },
         { id: 2, nombre: "Análisis CVP y Equilibrio", xpRequerido: 100 },
-        { id: 3, nombre: "Sistemas de Costeo", xpRequerido: 250 },
-        { id: 4, nombre: "Decisiones a Corto Plazo", xpRequerido: 450 },
-        { id: 5, nombre: "Decisiones a Largo Plazo", xpRequerido: 700 }
+        { id: 3, nombre: "Sistemas de Costeo", xpRequerido: 200 },
+        { id: 4, nombre: "Decisiones a Corto Plazo", xpRequerido: 300 },
+        { id: 5, nombre: "Decisiones de Inversión", xpRequerido: 400 }
     ];
 
     // INICIALIZACIÓN
     window.onload = () => {
-        const avatarOptions = document.querySelectorAll('.avatar-option');
-        avatarOptions.forEach(opt => {
-            opt.addEventListener('click', (e) => {
-                avatarOptions.forEach(o => o.classList.remove('selected'));
-                e.target.classList.add('selected');
-                usuario.avatar = e.target.dataset.avatar;
+        const avatarItems = document.querySelectorAll('.avatar-item');
+        avatarItems.forEach(item => {
+            item.addEventListener('click', (e) => {
+                avatarItems.forEach(i => i.classList.remove('selected'));
+                item.classList.add('selected');
+                usuario.avatar = item.dataset.avatar;
             });
         });
 
@@ -443,7 +594,7 @@
     };
 
     function cargarDatosGuardados() {
-        const data = localStorage.getItem('contabilidad_app_user');
+        const data = localStorage.getItem('contabilidad_app_academic');
         if (data) {
             usuario = JSON.parse(data);
             mostrarPantalla('dashboard-screen');
@@ -452,10 +603,9 @@
     }
 
     function guardarDatos() {
-        localStorage.setItem('contabilidad_app_user', JSON.stringify(usuario));
+        localStorage.setItem('contabilidad_app_academic', JSON.stringify(usuario));
     }
 
-    // NAVEGACIÓN Y PANTALLAS
     function mostrarPantalla(idPantalla) {
         document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
         document.getElementById(idPantalla).classList.add('active');
@@ -464,7 +614,7 @@
     function iniciarSesion() {
         const nombreInput = document.getElementById('username').value.trim();
         if (!nombreInput) {
-            alert("Por favor ingresa un nombre válido");
+            alert("Por favor ingresa tu nombre de estudiante");
             return;
         }
         usuario.nombre = nombreInput;
@@ -474,7 +624,7 @@
     }
 
     function cerrarSesion() {
-        localStorage.removeItem('contabilidad_app_user');
+        localStorage.removeItem('contabilidad_app_academic');
         usuario = { nombre: '', avatar: '📊', xp: 0, nivelActual: 1 };
         mostrarPantalla('login-screen');
     }
@@ -484,24 +634,14 @@
         document.getElementById('display-avatar').innerText = usuario.avatar;
         document.getElementById('display-xp').innerText = `${usuario.xp} XP`;
         
-        // Calcular nivel actual según XP
         let nivelCalculado = 1;
         NIVELES_CONFIG.forEach(n => {
             if (usuario.xp >= n.xpRequerido) nivelCalculado = n.id;
         });
         usuario.nivelActual = nivelCalculado;
         
-        document.getElementById('display-level').innerText = `Nivel ${usuario.nivelActual} - ${NIVELES_CONFIG[usuario.nivelActual-1].nombre}`;
+        document.getElementById('display-level').innerText = `Módulo ${usuario.nivelActual} - ${NIVELES_CONFIG[usuario.nivelActual-1].nombre}`;
 
-        // Barra de XP (hacia el próximo nivel)
-        const SiguienteNivel = NIVELES_CONFIG[usuario.nivelActual] || NIVELES_CONFIG[NIVELES_CONFIG.length - 1];
-        const BaseXP = NIVELES_CONFIG[usuario.nivelActual - 1].xpRequerido;
-        const Progreso = usuario.nivelActual === NIVELES_CONFIG.length ? 100 : 
-            Math.min(100, Math.max(0, ((usuario.xp - BaseXP) / (SiguienteNivel.xpRequerido - BaseXP)) * 100));
-        
-        document.getElementById('xp-bar').style.width = `${Progreso}%`;
-
-        // Renderizar Grid de Niveles
         const grid = document.getElementById('level-grid');
         grid.innerHTML = '';
 
@@ -510,9 +650,14 @@
             const card = document.createElement('div');
             card.className = `level-card ${desbloqueado ? '' : 'locked'}`;
             card.innerHTML = `
-                <h3>Nivel ${nivel.id}</h3>
-                <p style="font-size: 0.9rem; margin-bottom: 5px;">${nivel.nombre}</p>
-                <small>${desbloqueado ? 'Desbloqueado' : `Requiere ${nivel.xpRequerido} XP`}</small>
+                <div class="level-card-info">
+                    <div class="level-number">${nivel.id}</div>
+                    <div>
+                        <div class="level-name">${nivel.nombre}</div>
+                        <div class="level-req">${desbloqueado ? 'Disponible' : `Requiere ${nivel.xpRequerido} XP`}</div>
+                    </div>
+                </div>
+                <div style="font-weight: 700; color: var(--brand-dark);">${desbloqueado ? '→' : '🔒'}</div>
             `;
             if (desbloqueado) {
                 card.onclick = () => iniciarNivel(nivel.id);
@@ -521,10 +666,9 @@
         });
     }
 
-    // LÓGICA DE TRIVIA / QUIZ
     function iniciarNivel(nivelId) {
         if (!PREGUNTAS_PRACTICAS[nivelId] || PREGUNTAS_PRACTICAS[nivelId].length === 0) {
-            alert("Contenido en preparación para este nivel.");
+            alert("Módulo práctico en desarrollo.");
             return;
         }
 
@@ -532,7 +676,7 @@
         quizEstado.preguntaActualIdx = 0;
         quizEstado.preguntas = PREGUNTAS_PRACTICAS[nivelId];
         
-        document.getElementById('quiz-level-title').innerText = `Nivel ${nivelId}: ${NIVELES_CONFIG[nivelId-1].nombre}`;
+        document.getElementById('quiz-level-title').innerText = `Módulo ${nivelId}`;
         mostrarPantalla('quiz-screen');
         cargarPregunta();
     }
@@ -541,7 +685,7 @@
         quizEstado.respondido = false;
         const q = quizEstado.preguntas[quizEstado.preguntaActualIdx];
         
-        document.getElementById('quiz-progress').innerText = `${quizEstado.preguntaActualIdx + 1} / ${quizEstado.preguntas.length}`;
+        document.getElementById('quiz-progress').innerText = `${quizEstado.preguntaActualIdx + 1}/${quizEstado.preguntas.length}`;
         document.getElementById('question-text').innerText = q.pregunta;
         document.getElementById('feedback-box').style.display = 'none';
 
@@ -549,8 +693,8 @@
         container.innerHTML = '';
 
         q.opciones.forEach((opt, idx) => {
-            const btn = document.createElement('button');
-            btn.className = 'option-btn';
+            const btn = document.createElement('div');
+            btn.className = 'option-item';
             btn.innerText = opt;
             btn.onclick = () => responder(idx);
             container.appendChild(btn);
@@ -562,18 +706,17 @@
         quizEstado.respondido = true;
 
         const q = quizEstado.preguntas[quizEstado.preguntaActualIdx];
-        const opciones = document.querySelectorAll('.option-btn');
+        const opciones = document.querySelectorAll('.option-item');
 
         if (idxSeleccionado === q.correcta) {
             opciones[idxSeleccionado].classList.add('correct');
-            usuario.xp += 50; // Recompensa
+            usuario.xp += 50;
             guardarDatos();
         } else {
             opciones[idxSeleccionado].classList.add('wrong');
             opciones[q.correcta].classList.add('correct');
         }
 
-        // Mostrar Realimentación
         const feedbackBox = document.getElementById('feedback-box');
         const feedbackText = document.getElementById('feedback-text');
         const calcText = document.getElementById('calculation-text');
@@ -588,7 +731,7 @@
         if (quizEstado.preguntaActualIdx < quizEstado.preguntas.length) {
             cargarPregunta();
         } else {
-            alert("¡Has completado las preguntas de este nivel!");
+            alert("¡Has completado exitosamente las unidades de este módulo!");
             volverDashboard();
         }
     }
